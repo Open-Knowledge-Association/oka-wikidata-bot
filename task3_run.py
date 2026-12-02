@@ -46,6 +46,33 @@ crawled = lambda work: W3 / f"crawl_done_{work}"
 reader = lambda work: importlib.import_module(f"readers3.{work}")
 
 
+def memory_mb():
+    """The run's resident memory in MB (Linux; 0 elsewhere)."""
+    try:
+        with open("/proc/self/status") as f:
+            return next((int(line.split()[1]) // 1024 for line in f if line.startswith("VmRSS:")), 0)
+    except OSError:
+        return 0
+
+
+def memory_limit_mb():
+    """The job's memory limit in MB (its cgroup), or None when there is none."""
+    for path in ("/sys/fs/cgroup/memory.max", "/sys/fs/cgroup/memory/memory.limit_in_bytes"):
+        try:
+            v = Path(path).read_text().strip()
+        except OSError:
+            continue
+        if v.isdigit() and int(v) < 1 << 50:
+            return int(v) // 2 ** 20
+    return None
+
+
+# Memory grows over a long run, and a job over its limit is killed without a word: task3-run-7 vanished at 1 GiB after
+# 87,100 entries (27 November 2026), in the middle of a batch whose edits were saved but not logged. Above 60% of the
+# limit, the run now starts itself afresh between two batches (same job, memory freed), and goes on where it was.
+RESTART_AT = int((memory_limit_mb() or 2000) * 0.6)
+
+
 def works_named(args):
     named = [a for a in args if not a.startswith("--")]
     unknown = set(named) - set(s.WORKS3)
@@ -363,7 +390,12 @@ def run():
             failures = 0
             dr.append(LOG, ("time", "work", "kind", "entry", "item", "revid", "changes"), log)
             dr.append(LEFT, ("work", "entry", "item", "title", "note"), left)
-            d.out(f"{b + len(batch)} of {len(todo)}: {sum(1 for r in log if r[5])} saved in this batch")
+            mem = memory_mb()
+            d.out(f"{b + len(batch)} of {len(todo)}: {sum(1 for r in log if r[5])} saved in this batch ({mem} MB)")
+            if mem > RESTART_AT:
+                d.out(f"memory at {mem} MB (restart at {RESTART_AT} MB): the run starts afresh to free it")
+                publish()
+                os.execv(sys.executable, [sys.executable, "-u", str(Path(__file__).resolve()), "run"])
             if b == 0 or (b // 50) % 10 == 9 or b + 50 >= len(todo):    # User:OKA bot, then the logs
                 try:
                     plans = {w: sum(1 for _ in open(plan_file(w), encoding="utf-8")) for w in s.WORKS3
