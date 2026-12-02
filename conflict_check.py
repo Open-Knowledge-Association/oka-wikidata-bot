@@ -34,8 +34,10 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
+from itertools import zip_longest
 from pathlib import Path
 
 import dictionaries as d
@@ -43,8 +45,10 @@ from common import ROOT, WORK, only_import_refs
 
 API = "https://api.anthropic.com/v1"
 MODEL = os.environ.get("CONFLICT_MODEL", "claude-sonnet-5-5")      # e.g. claude-haiku-5-5, to compare cost and quality
-LEFT = ROOT / "dictionary_left_alone.csv"
-LOG = ROOT / os.environ.get("CONFLICT_LOG", "conflict_checks.csv")
+TASK3 = os.environ.get("CONFLICT_TASK") == "3"     # task 3's works, notes and logs (run in the clone of task 3's run)
+LEFT = ROOT / ("task3_left_alone.csv" if TASK3 else "dictionary_left_alone.csv")
+LOG = ROOT / os.environ.get("CONFLICT_LOG", "conflict_checks_task3.csv" if TASK3 else "conflict_checks.csv")
+LANGS = ("en", "mul", "nb", "de", "sv", "da", "fi", "nl", "sl", "fr")   # for names and labels in the prompt
 SAME_AS = os.environ.get("CONFLICT_SAME_AS")     # another log: check exactly its cases again (a model comparison)
 LABELS = {"date of birth": "P569", "date of death": "P570", "place of birth": "P19", "place of death": "P20"}
 WORK_NAMES = {"snl": "Store norske leksikon", "nkl": "Norsk kunstnerleksikon", "sml": "Store medisinske leksikon",
@@ -59,6 +63,34 @@ USER_EDITED = re.compile(r"geni\.com|wikitree\.com|familysearch\.org|myheritage\
                          r"|facebook\.com|reddit\.com|quora\.com|prabook\.com", re.I)   # family trees, forums: anyone edits
 WORK_SITES = {"snl": r"//(www\.)?snl\.no/", "nkl": r"//nkl\.snl\.no/", "sml": r"//sml\.snl\.no/",
               "hds": r"hls-dhs-dss\.ch/"}   # the work itself (NBL, NKL and SML on snl.no are other works and count)
+PLANS = d.WORK2
+
+
+def task3_works():
+    """Task 3's works: their names, entry URLs (the identifier's formatter URL on Wikidata) and the site that is the
+    work itself (its host: a work does not confirm itself), and where their plans are."""
+    import sources3 as s3
+    props = d.items(sorted({pid for _, pid, _ in s3.WORKS3.values()}))
+    names, urls, sites = {}, {}, {}
+    for w, (_, pid, name) in s3.WORKS3.items():
+        fmts = sorted(props.get(pid, {}).get("claims", {}).get("P1630", []), key=lambda c: c["rank"] != "preferred")
+        fmt = next((c["mainsnak"]["datavalue"]["value"] for c in fmts if c["mainsnak"].get("datavalue")), "")
+        prefix = re.search(r"url_prefix=([^&]+)", fmt)       # a redirector on Toolforge: the work's own address
+        if prefix:
+            fmt = urllib.parse.unquote(prefix.group(1)) + "$1"
+        names[w] = name[4:] if name.startswith("the ") else name
+        urls[w] = fmt.replace("$1", "{}")
+        host = urllib.parse.urlsplit(fmt).netloc.removeprefix("www.")
+        sites[w] = SELF_SITES.get(w) or (rf"//(www\.)?{re.escape(host)}/" if host else r"^$")
+    return names, urls, sites, s3.WORK3
+
+
+SELF_SITES = {"sbl": r"sok\.riksarkivet\.se/sbl/",         # Riksarkivet's other registers (censuses, church records) count
+              "hessbio": r"lagis-?\.?hessen\.de/.*(hessische-biografie|/bio/)"}   # LAGIS's other collections count
+
+
+if TASK3:
+    WORK_NAMES, URLS, WORK_SITES, PLANS = task3_works()
 
 
 def call(path, body=None, raw=False):
@@ -96,7 +128,7 @@ def show(v):
         return t[1:5] if p == 9 else t[1:8] if p == 10 else t[1:11]
     q = v["value"]["id"]
     e = d.items([q]).get(q, {})
-    label = next((e["labels"][l]["value"] for l in ("en", "nb", "mul", "de", "fr") if l in e.get("labels", {})), q)
+    label = next((e["labels"][l]["value"] for l in LANGS if l in e.get("labels", {})), q)
     return f"{label} ({q})"
 
 
@@ -108,15 +140,24 @@ def open_cases(sourced=False, log=None):
     done = {(r["work"], r["entry"], r["property"]) for r in csv.DictReader(open(log, encoding="utf-8"))} if log.exists() else set()
     only = {(r["work"], r["entry"], r["property"]) for r in csv.DictReader(open(ROOT / SAME_AS, encoding="utf-8"))} \
         if SAME_AS else None
-    plans = {}
-    for w in WORK_NAMES:
-        p = d.WORK2 / f"full_plan_{w}.jsonl"
+    only_entries = {k[:2] for k in only or ()}
+    left = [(r["work"], r["entry"]) for r in csv.DictReader(open(LEFT, encoding="utf-8"))
+            if "different value" in r["note"] and r["note"].split(":")[0] in LABELS and r["work"] in WORK_NAMES
+            and (only is None or (r["work"], r["entry"]) in only_entries)]
+    wanted, plans = set(left), {}
+    for w in WORK_NAMES:            # only the entries needed: task 3's plans together do not fit in a job's memory
+        p = PLANS / f"full_plan_{w}.jsonl"
         if p.exists():
-            plans.update({(w, e["id"]): e for e in map(json.loads, open(p, encoding="utf-8"))})
-    keys = list(dict.fromkeys((r["work"], r["entry"]) for r in csv.DictReader(open(LEFT, encoding="utf-8"))
-                              if "different value" in r["note"] and r["note"].split(":")[0] in LABELS
-                              and (r["work"], r["entry"]) in plans
-                              and (only is None or any(k[:2] == (r["work"], r["entry"]) for k in only))))
+            for line in open(p, encoding="utf-8"):
+                e = json.loads(line)
+                if (w, e["id"]) in wanted:
+                    plans[(w, e["id"])] = e
+    keys = list(dict.fromkeys(k for k in left if k in plans))
+    if TASK3:                       # the works in turn, so that the first cases (a test) cover all of them
+        by_work = {}
+        for k in keys:
+            by_work.setdefault(k[0], []).append(k)
+        keys = [k for group in zip_longest(*by_work.values()) for k in group if k]
     today = datetime.datetime.now(datetime.timezone.utc).strftime("+%Y-%m-%dT00:00:00Z")
     for i in range(0, len(keys), 50):
         batch = [plans[k] for k in keys[i:i + 50]]
@@ -217,8 +258,8 @@ TOOLS = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 5}]
 
 def prompt_for(r, label, ours, claims, refs, e):
     """The case's prompt, and what the log keeps about the case."""
-    name = next((e["labels"][l]["value"] for l in ("en", "nb", "mul", "de") if l in e.get("labels", {})), r["qid"])
-    desc = next((e["descriptions"][l]["value"] for l in ("en", "nb") if l in e.get("descriptions", {})), "")
+    name = next((e["labels"][l]["value"] for l in LANGS if l in e.get("labels", {})), r["qid"])
+    desc = next((e["descriptions"][l]["value"] for l in LANGS if l in e.get("descriptions", {})), "")
     theirs = "; ".join(show(c["mainsnak"]["datavalue"]) for c in claims)
     entry = show(ours)
     url = URLS[r["work"]].format(r["entry"])
@@ -298,7 +339,7 @@ def check(*case):
 
 
 BATCHES = WORK / "conflicts"
-SOURCED = ROOT / "conflict_sourced.csv"
+SOURCED = ROOT / ("conflict_sourced_task3.csv" if TASK3 else "conflict_sourced.csv")
 
 
 def cited_as(claims):
