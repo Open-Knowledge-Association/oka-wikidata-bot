@@ -422,6 +422,21 @@ def swiss_municipality(raw):
     return place_or_alias(name, SWISS_PLACES, CH_LANGS, "Q39")
 
 
+def origin_places(text):
+    """An HDS 'von' list as (place, year acquired or None). 'ab 1770 von Genf' is Geneva from 1770 (25 November 2026;
+    before, these 785 places were left out as unmatched names), and the year holds for the places joined to it by
+    'und': 'von Schiers, ab 1817 von Altnau und Romanshorn' is Schiers, then Altnau and Romanshorn from 1817."""
+    out = []
+    for group in re.split(r",\s*", text):
+        year = None
+        for name in re.split(r"\s+und\s+", group.strip()):
+            since = re.fullmatch(r"(?:ab|seit)\s+(\d{4})\s+(?:von\s+)?(.+)", name.strip())
+            if since:
+                year, name = int(since.group(1)), since.group(2)
+            out.append((name.strip(), year))
+    return out
+
+
 def norwegian_place(raw):
     """SNL place values: a link to an SNL article; 'Madrid, Spania', 'Lombard, Illinois, USA', 'Venezia (Italia)' or
     'Wroclaw i Polen': a town of that country or region; 'Aker (Oslo)' or 'Skafså i Tokke': the first place, which
@@ -819,14 +834,11 @@ def hds_facts(hid, kind):
         # People who died before 1848 get it too: P1321 covers citizenship of a commune before the federal state
         # (Property talk:P1321, 16 November 2026; the HDS "von" is the source the usage note asks for).
         if m:
-            for name in re.split(r",\s*|\s+und\s+", m.group(1)):
-                # 'ab 1770 von Genf': citizen of Geneva from 1770, with that year as the start time (25 November 2026;
-                # before, these 785 places were left out as unmatched names)
-                since = re.fullmatch(r"(?:ab|seit)\s+(\d{4})\s+(?:von\s+)?(.+)", name.strip())
-                q = swiss_municipality(since.group(2) if since else name)
+            for name, year in origin_places(m.group(1)):
+                q = swiss_municipality(name)
                 if q:
                     facts.append(fact("P1321", item_value(q), "place of origin",
-                                      {"P580": [time_value(int(since.group(1)))]} if since else None))
+                                      {"P580": [time_value(year)]} if year else None))
                 else:
                     notes.append(f"place of origin '{name}' not matched to one place item")
     elif kind == "place":                              # (families get no place of origin: P1321 is for people only)
