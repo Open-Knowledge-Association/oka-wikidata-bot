@@ -130,6 +130,13 @@ DROP = {
     "Q3031001": "Giessen: the Dutch village or the German city",
     "Q2583540": "Halle: which one",
     "Q200999": "Victoria: which one",
+    # third round (2 December 2026): Dodis
+    "Q14537915": "Waldhausen: the hamlet of Fisibach or the Austrian municipality",
+    "Q2253008": "Schwanden: the settlement in Schüpfen or Schwanden (GL)",
+    "Q141853331": "Rosenheim: the hamlet in Luthern or the Bavarian city",
+}
+REPLACE_FOR = {   # one work's bare name, clear for that work only
+    "dodis": {"Q667757": "Q1034"},   # Biel: Swiss diplomats' Biel is Biel/Bienne (Leuenberger, Felber, Hayek...)
 }
 
 
@@ -142,9 +149,10 @@ def fix(entry):
     facts, changed = [], []
     for f in entry["facts"]:
         q = f["value"]["value"].get("id") if f["pid"] in PLACE_PIDS and f["value"]["type"] == "wikibase-entityid" else None
-        if q in REPLACE:
-            f = {**f, "value": item(REPLACE[q])}
-            changed.append(f"{f['label']} {q} -> {REPLACE[q]}")
+        replace = {**REPLACE, **REPLACE_FOR.get(entry.get("work"), {})}
+        if q in replace:
+            f = {**f, "value": item(replace[q])}
+            changed.append(f"{f['label']} {q} -> {replace[q]}")
         elif q in DROP:
             changed.append(f"{f['label']} {q} left out ({DROP[q]})")
             continue
