@@ -107399,3 +107399,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-04T06:30:43Z,lex,person,Hieronymus,Q44248,2577623186,other names; source for date of birth; source for place of death
 2026-12-04T06:30:44Z,ndb,person,117509671,Q19296053,2577623189,source for date of birth; source for date of death; source for place of birth; source for place of death; religion
 2026-12-04T06:30:45Z,oebl,person,N/Natorp_Maria-Anna_1773_1847,Q55847958,2577623192,source for date of death; source for place of birth; source for occupation
+2026-12-04T06:31:06Z,wgw,person,39733,Q59653794,2577623267,source for date of birth; place of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:31:07Z,hessbio,person,2435,Q131768826,2577623271,source for date of birth; source for date of death
+2026-12-04T06:31:08Z,saebi,person,29231,Q1337234,2577623275,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:09Z,bpn,person,26411521,Q2688631,2577623280,source for place of death
+2026-12-04T06:31:09Z,dodis,person,P23105,Q43249281,,no change
+2026-12-04T06:31:10Z,lex,person,Hieronymus_Bosch,Q130531,2577623291,other names; source for date of birth
+2026-12-04T06:31:11Z,ndb,person,117509760,Q62411,2577623295,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; sibling
+2026-12-04T06:31:12Z,oebl,person,N/Natosevic_Djordje_1821_1887,Q12747503,2577623301,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:13Z,wgw,person,39734,Q1029433,2577623303,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:14Z,hessbio,person,24350,Q1506542,2577623305,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; religion
+2026-12-04T06:31:15Z,saebi,person,29232,Q94757956,2577623312,date of baptism; source for place of birth; source for occupation
+2026-12-04T06:31:15Z,bpn,person,26414432,Q110082194,,no change
+2026-12-04T06:31:15Z,dodis,person,P23136,Q49086,,no change
+2026-12-04T06:31:15Z,lex,person,Hieronymus_Cock,Q640361,,no change
+2026-12-04T06:31:16Z,ndb,person,117509825,Q86963,2577623316,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; occupation; source for father
+2026-12-04T06:31:17Z,oebl,person,N/Natter_Heinrich_1844_1892,Q877638,2577623321,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:31:18Z,wgw,person,39738,Q216205,2577623325,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:19Z,hessbio,person,24352,Q55674309,2577623328,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:31:20Z,saebi,person,29233,Q1133992,2577623333,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:21Z,bpn,person,26415562,Q110083089,2577623336,source for place of birth; source for place of death
+2026-12-04T06:31:22Z,dodis,person,P23149,Q41165690,2577623341,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:23Z,lex,person,Hieronymus_Georg_Zeuthen,Q335116,2577623345,source for date of birth; source for date of death
+2026-12-04T06:31:24Z,ndb,person,117509884,Q2140685,2577623346,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation; sibling
+2026-12-04T06:31:25Z,oebl,person,N/Natterer_Johann-August_1821_1900,Q6215598,2577623351,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:31:26Z,wgw,person,39740,Q89932,2577623353,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:27Z,hessbio,person,24353,Q52158611,2577623357,source for place of birth; source for occupation
+2026-12-04T06:31:28Z,saebi,person,29234,Q102087,2577623361,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:29Z,bpn,person,26418190,Q1869440,2577623366,source for place of birth; source for place of death
+2026-12-04T06:31:30Z,dodis,person,P23152,Q15451942,2577623371,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:31:30Z,lex,person,Hieronymus_Praetorius,Q565543,,no change
+2026-12-04T06:31:31Z,ndb,person,117510149,Q55044826,2577623377,source for date of birth; source for date of death; place of birth; place of death; religion; source for occupation
+2026-12-04T06:31:32Z,oebl,person,N/Natterer_Johann_1787_1843,Q78618,2577623382,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:31:33Z,wgw,person,39744,Q1091960,2577623385,source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:31:34Z,hessbio,person,24354,Q215326,2577623387,source for place of birth; source for place of death; occupation; religion
+2026-12-04T06:31:35Z,saebi,person,29235,Q1714229,2577623392,source for place of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:31:36Z,bpn,person,26418829,Q110081125,2577623395,source for place of birth; source for place of death
+2026-12-04T06:31:37Z,dodis,person,P23156,Q2062236,2577623401,source for place of birth; source for place of death
+2026-12-04T06:31:38Z,lex,person,Hieronymus_Theodor_Richter,Q77308,2577623406,source for date of birth; source for date of death
+2026-12-04T06:31:39Z,ndb,person,117510181,Q28537213,2577623408,source for occupation
+2026-12-04T06:31:40Z,oebl,person,N/Natterer_Josef_1786_1852,Q1705352,2577623412,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:31:41Z,wgw,person,39745,Q90424201,2577623417,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:42Z,hessbio,person,24355,Q96382,2577623420,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:31:43Z,saebi,person,29236,Q1539862,2577623425,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:31:44Z,bpn,person,26419508,Q657515,2577623430,source for place of birth; source for place of death
+2026-12-04T06:31:45Z,dodis,person,P23170,Q122147,2577623434,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:31:46Z,lex,person,Hieronymus_fra_Prag,Q434550,2577623440,source for date of death
+2026-12-04T06:31:47Z,ndb,person,117510327,Q1608348,2577623444,source for date of death; place of birth (more precise); source for place of death; occupation; source for occupation; father; source for spouse; source for child
+2026-12-04T06:31:48Z,oebl,person,N/Natterer_Konrad_1860_1901,Q55845199,2577623448,source for place of death; source for occupation
+2026-12-04T06:31:49Z,wgw,person,39746,Q450670,2577623450,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:31:50Z,hessbio,person,24356,Q156890,2577623453,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:32:29Z,saebi,person,29237,Q22861813,2577623593,source for date of death; source for occupation; occupation
+2026-12-04T06:32:31Z,bpn,person,26420491,Q19904365,2577623598,source for place of death
+2026-12-04T06:32:31Z,dodis,person,P23176,Q120794,2577623603,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:32:32Z,lex,person,Hifikepunye_Pohamba,Q57469,2577623608,source for date of birth
+2026-12-04T06:32:33Z,ndb,person,117510548,Q213754,2577623611,source for date of death; source for place of birth; source for place of death; religion; occupation; father
+2026-12-04T06:32:34Z,oebl,person,N/Natzler_Leopold_1860_1926,Q2755963,2577623616,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:32:35Z,wgw,person,39747,Q1609266,2577623619,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:32:36Z,hessbio,person,24357,Q135399521,2577623622,source for date of birth; source for date of death; place of death; occupation; source for occupation; religion
+2026-12-04T06:32:37Z,saebi,person,29239,Q1733792,2577623626,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:32:38Z,bpn,person,26420784,Q41273201,2577623629,source for place of birth; source for place of death
+2026-12-04T06:32:38Z,dodis,person,P23185,Q204338,,no change
+2026-12-04T06:32:39Z,lex,person,Higuchi_Ichiyo,Q237948,2577623633,LEX ID Higuchi_Ichiyo deprecated (now LEX Ichiyo_Higuchi); LEX ID Ichiyo_Higuchi
+2026-12-04T06:32:40Z,ndb,person,117510890,Q62772,2577623637,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-04T06:32:41Z,oebl,person,N/Natzler_Siegmund_1862_1913,Q2800731,2577623641,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:32:42Z,wgw,person,39748,Q84633,2577623645,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:32:43Z,hessbio,person,24358,Q1895696,2577623648,source for date of birth; source for place of birth; source for place of death; source for occupation; religion
+2026-12-04T06:32:45Z,saebi,person,2924,Q76095,2577623652,source for date of birth; date of death (more precise); source for place of death; occupation
+2026-12-04T06:32:45Z,bpn,person,26421526,Q110314297,2577623655,place of birth; place of death
+2026-12-04T06:32:45Z,dodis,person,P23211,Q65121,,no change
+2026-12-04T06:32:47Z,lex,person,Hilary_Hahn,Q235406,2577623658,source for date of birth
+2026-12-04T06:32:47Z,ndb,person,117511048,Q1707756,2577623664,source for occupation
+2026-12-04T06:32:48Z,oebl,person,N/Naufock_Albert_1878_1937,Q21503028,2577623667,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:32:49Z,wgw,person,3975,Q2038173,2577623672,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation
+2026-12-04T06:32:50Z,hessbio,person,24359,Q6699192,2577623676,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:32:51Z,saebi,person,29240,Q141692670,2577623680,occupation
+2026-12-04T06:32:52Z,bpn,person,26422536,Q13138635,2577623682,source for place of birth; place of death
+2026-12-04T06:32:53Z,dodis,person,P23219,Q87348,2577623686,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:32:55Z,lex,person,Hilary_Mantel,Q465700,2577623690,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:32:55Z,ndb,person,117511110,Q1579356,2577623693,source for date of birth; source for date of death; source for place of death; religion; source for occupation; sibling; source for child
+2026-12-04T06:32:56Z,oebl,person,N/Nauheimer_Stefanie_1868_1946,Q1659479,2577623695,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:32:57Z,wgw,person,39750,Q1003629,2577623698,source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:32:57Z,hessbio,person,2436,Q27055382,,no change
+2026-12-04T06:32:57Z,saebi,person,29241,Q141692671,,no change
+2026-12-04T06:32:58Z,bpn,person,26427565,Q29422100,2577623704,source for place of birth
+2026-12-04T06:32:59Z,dodis,person,P23226,Q317016,2577623710,source for date of birth; source for date of death; source for sibling
+2026-12-04T06:32:59Z,lex,person,Hilary_Putnam,Q221697,,no change
+2026-12-04T06:33:00Z,ndb,person,117511145,Q3499335,2577623716,source for date of birth; source for place of death; religion; source for occupation
+2026-12-04T06:33:01Z,oebl,person,N/Nava_Alexander_1835_1913,Q60818998,2577623720,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:33:02Z,wgw,person,39751,Q1515418,2577623725,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:37:22Z,hessbio,person,24360,Q69436712,2577624491,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:37:23Z,saebi,person,29242,Q132695234,2577624498,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-04T06:37:24Z,bpn,person,26428583,Q27077668,2577624502,source for place of birth; source for place of death
+2026-12-04T06:37:25Z,dodis,person,P23250,Q1358977,2577624509,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:37:26Z,lex,person,Hilda_Doolittle,Q236469,2577624518,source for date of birth; source for date of death
+2026-12-04T06:37:27Z,ndb,person,117511161,Q99397,2577624521,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father
+2026-12-04T06:37:28Z,oebl,person,N/Nava_Antonio-Maria_1755_1826,Q3619944,2577624528,source for date of death; source for occupation
+2026-12-04T06:37:29Z,wgw,person,39752,Q2033635,2577624536,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:37:30Z,hessbio,person,24361,Q137129754,2577624545,source for date of birth; source for place of birth; source for date of death; place of death; occupation
+2026-12-04T06:37:31Z,saebi,person,29243,Q95190847,2577624549,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:37:32Z,bpn,person,26429429,Q2442740,2577624557,source for place of death
+2026-12-04T06:38:13Z,dodis,person,P23252,Q57137,,no change
+2026-12-04T06:38:14Z,lex,person,Hilda_Hilst,Q3135589,2577624743,other names; source for date of death
+2026-12-04T06:38:15Z,ndb,person,117511226,Q1339449,2577624750,source for date of birth; source for place of birth; religion; occupation; sibling; source for child
+2026-12-04T06:38:16Z,oebl,person,N/Nava_Davide_1813_1861,Q60819001,2577624756,source for place of death; source for occupation; occupation
+2026-12-04T06:38:17Z,wgw,person,39753,Q2150867,2577624764,source for date of birth; source for place of death; occupation; source for occupation
+2026-12-04T06:38:18Z,hessbio,person,24362,Q131769726,2577624769,source for place of birth; source for occupation
+2026-12-04T06:38:19Z,saebi,person,29244,Q20769422,2577624773,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:38:20Z,bpn,person,26436026,Q2512370,2577624777,source for place of birth; source for place of death
+2026-12-04T06:38:20Z,dodis,person,P23254,Q1235562,,no change
+2026-12-04T06:38:21Z,lex,person,Hilda_Sehested,Q1618184,2577624784,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:38:22Z,ndb,person,117511315,Q1289820,2577624789,source for occupation
+2026-12-04T06:38:23Z,oebl,person,N/Nava_Gabrio-Maria_1758_1831,Q3094152,2577624797,source for date of birth; source for date of death; source for place of birth; occupation
+2026-12-04T06:38:24Z,wgw,person,39754,Q595218,2577624804,source for date of birth; source for occupation
+2026-12-04T06:38:25Z,hessbio,person,24363,Q124569,2577624808,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:38:26Z,saebi,person,29245,Q56753126,2577624813,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:38:27Z,bpn,person,26438877,Q19802260,2577624819,source for place of death
+2026-12-04T06:38:27Z,dodis,person,P23266,Q1893072,,no change
+2026-12-04T06:38:28Z,lex,person,Hilde_Benjamin,Q276069,2577624824,other names; source for date of birth; source for date of death
+2026-12-04T06:38:29Z,ndb,person,117511528,Q18333332,2577624829,source for occupation
+2026-12-04T06:38:30Z,oebl,person,N/Navarini_Octavius_1836_1908,Q60819004,2577624836,place of birth; source for place of death; occupation
+2026-12-04T06:38:31Z,wgw,person,39755,Q1313743,2577624842,source for date of birth; source for date of death; source for occupation
+2026-12-04T06:38:32Z,hessbio,person,24364,Q63974785,2577624850,source for place of death; occupation; source for occupation; source for religion
+2026-12-04T06:38:33Z,saebi,person,29246,Q105332693,2577624859,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:38:34Z,bpn,person,26440522,Q110083269,2577624864,place of birth; place of death
+2026-12-04T06:38:35Z,dodis,person,P23272,Q3188714,2577624871,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:38:36Z,lex,person,Hilde_Güden,Q87955,2577624881,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:38:37Z,ndb,person,117511633,Q95238,2577624886,source for date of birth; source for date of death; source for place of birth; religion
+2026-12-04T06:38:38Z,oebl,person,N/Nave_Johann_1831_1864,Q21522010,2577624892,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:38:39Z,wgw,person,39756,Q95874658,2577624897,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:38:40Z,hessbio,person,24365,Q15453816,2577624902,source for place of death; occupation
+2026-12-04T06:38:41Z,saebi,person,29247,Q105007057,2577624905,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:38:42Z,bpn,person,26441343,Q97396531,2577624912,source for date of birth; source for date of death; source for place of birth
+2026-12-04T06:38:42Z,dodis,person,P23281,Q58645,,no change
+2026-12-04T06:38:43Z,lex,person,Hilde_Levi,Q5761527,2577624921,source for date of birth; source for date of death; source for place of birth
+2026-12-04T06:38:44Z,ndb,person,117511706,Q22669684,2577624927,source for date of birth; source for date of death; source for occupation; occupation; child
+2026-12-04T06:38:45Z,oebl,person,N/Navrat_Vinzenz_1864_1942,Q60819008,2577624936,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:38:46Z,wgw,person,39766,Q94529130,2577624943,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:38:47Z,hessbio,person,24366,Q55674257,2577624946,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:38:48Z,saebi,person,29248,Q139240806,2577624952,source for date of birth; source for date of death; place of death (more precise)
+2026-12-04T06:38:48Z,bpn,person,26446104,Q104635660,,no change
+2026-12-04T06:38:48Z,dodis,person,P23309,Q3903357,,no change
+2026-12-04T06:38:49Z,lex,person,Hildegard_Behrens,Q237801,2577624958,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:38:50Z,ndb,person,117511722,Q1597151,2577624962,source for date of death; source for place of death; religion; occupation
+2026-12-04T06:38:51Z,oebl,person,N/Navratil-Szalok_Imre_1834_1919,Q1215939,2577624969,source for place of death; occupation
+2026-12-04T06:38:52Z,wgw,person,39768,Q1694592,2577624974,source for date of birth; source for occupation; occupation
+2026-12-04T06:38:53Z,hessbio,person,24368,Q1417518,2577624982,source for place of death; occupation; source for occupation; religion
+2026-12-04T06:38:54Z,saebi,person,29249,Q2141469,2577624990,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:38:55Z,bpn,person,26452645,Q106420608,2577625001,source for date of birth; source for date of death; place of birth; source for place of death
+2026-12-04T06:38:56Z,dodis,person,P23311,Q116519,2577625010,source for place of birth; source for place of death
+2026-12-04T06:38:57Z,lex,person,Hildegard_af_Bingen,Q70991,2577625021,other names; source for date of birth; source for date of death
+2026-12-04T06:39:36Z,ndb,person,11751201X,Q55675412,2577625211,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-04T06:39:37Z,oebl,person,N/Navratil_Ivan_1825_1896,Q12791612,2577625219,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:39:38Z,wgw,person,39769,Q700592,2577625225,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:39:39Z,hessbio,person,24369,Q1519014,2577625230,source for date of birth; source for place of birth; source for date of death; occupation; source for occupation
+2026-12-04T06:39:39Z,saebi,person,2925,Q141691993,,no change
+2026-12-04T06:39:40Z,bpn,person,26455053,Q11299996,2577625237,source for place of birth; place of death
+2026-12-04T06:39:40Z,dodis,person,P23347,Q3724470,,no change
+2026-12-04T06:39:40Z,lex,person,Hilding_Linnqvist,Q5959542,,no change
+2026-12-04T06:39:41Z,ndb,person,117512222,Q69448498,2577625242,source for date of birth; source for date of death; source for place of birth; occupation
+2026-12-04T06:39:42Z,oebl,person,N/Navratil_Johann_1868_1932,Q98835766,2577625246,source for place of death; source for occupation
+2026-12-04T06:39:43Z,wgw,person,39771,Q28062181,2577625251,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:39:44Z,hessbio,person,2437,Q76263856,2577625256,source for date of death; source for spouse
+2026-12-04T06:39:45Z,saebi,person,29250,Q110292,2577625261,source for date of birth; source for place of birth; source for place of death; occupation
+2026-12-04T06:39:46Z,bpn,person,26458089,Q114246453,2577625268,source for date of birth; source for date of death; source for place of birth
+2026-12-04T06:39:46Z,dodis,person,P23350,Q98921772,,no change
+2026-12-04T06:39:47Z,lex,person,Hilding_Rosenberg,Q959391,2577625274,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:39:48Z,ndb,person,117512508,Q5732799,2577625283,source for date of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:39:49Z,oebl,person,N/Navratil_Josef_1789_1865,Q1369852,2577625288,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:39:50Z,wgw,person,39773,Q1280349,2577625293,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:39:51Z,hessbio,person,24372,Q55684746,2577625296,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; sibling; child
+2026-12-04T06:39:52Z,saebi,person,29251,Q1687066,2577625302,source for place of birth; source for occupation
+2026-12-04T06:39:52Z,bpn,person,26463077,Q21013646,,no change
+2026-12-04T06:39:53Z,dodis,person,P23351,Q1581440,2577625309,source for date of birth; source for date of death
+2026-12-04T06:39:54Z,lex,person,Hilla_Limann,Q50997,2577625319,source for date of birth; source for date of death
+2026-12-04T06:39:55Z,ndb,person,117512567,Q1912474,2577625325,source for date of birth; source for date of death; source for place of birth; source for place of death; religion
+2026-12-04T06:39:56Z,oebl,person,N/Navratil_Karel_1830_1887,Q12028417,2577625333,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-04T06:39:57Z,wgw,person,39775,Q106940910,2577625339,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:39:58Z,hessbio,person,24373,Q29076441,2577625345,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:39:59Z,saebi,person,29252,Q141692672,2577625348,occupation
+2026-12-04T06:39:59Z,bpn,person,26466610,Q110314327,,no change
+2026-12-04T06:40:00Z,dodis,person,P23355,Q72292,2577625356,source for date of birth; source for date of death
+2026-12-04T06:40:01Z,lex,person,Hillary_Clinton,Q6294,2577625359,source for date of birth
+2026-12-04T06:40:02Z,ndb,person,117512656,Q69246,2577625362,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:03Z,oebl,person,N/Navratil_Karl_1866_1917,Q98907989,2577625365,place of birth; place of death; occupation
+2026-12-04T06:40:04Z,wgw,person,39776,Q113565,2577625372,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:40:05Z,hessbio,person,24374,Q491610,2577625377,source for date of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-04T06:40:06Z,saebi,person,29253,Q141692673,2577625383,source for place of birth; source for occupation
+2026-12-04T06:40:07Z,bpn,person,26469145,Q4308895,2577625385,source for place of birth; source for place of death
+2026-12-04T06:40:08Z,dodis,person,P23373,Q94902152,2577625387,source for date of birth; source for date of death; occupation
+2026-12-04T06:40:09Z,lex,person,Hillary_Swank,Q93187,2577625393,source for date of birth
+2026-12-04T06:40:10Z,ndb,person,117512869,Q100277,2577625398,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-04T06:40:11Z,oebl,person,N/Navratil_Michal_1861_1931,Q15831247,2577625401,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:12Z,wgw,person,39777,Q106940923,2577625405,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:40:13Z,hessbio,person,24375,Q109412,2577625411,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-04T06:40:14Z,saebi,person,29254,Q136634430,2577625416,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:40:15Z,bpn,person,26469264,Q2428653,2577625418,source for place of death
+2026-12-04T06:40:15Z,dodis,person,P23384,Q5650568,,no change
+2026-12-04T06:40:16Z,lex,person,Hilma_af_Klint,Q436267,2577625424,source for date of birth; source for date of death
+2026-12-04T06:40:17Z,ndb,person,117513172,Q1618070,2577625429,source for place of birth; religion; occupation
+2026-12-04T06:40:18Z,oebl,person,N/Navrockyj_Volodymyr_1847_1882,Q12131963,2577625436,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:29Z,wgw,person,39780,Q1685602,2577625483,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-04T06:40:30Z,hessbio,person,24376,Q1629785,2577625485,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion
+2026-12-04T06:40:30Z,saebi,person,29255,Q141692674,,no change
+2026-12-04T06:40:30Z,bpn,person,26470120,Q2676237,2577625488,place of birth; place of death
+2026-12-04T06:40:30Z,dodis,person,P23387,Q3082226,,no change
+2026-12-04T06:40:32Z,lex,person,Hilmar_Baunsgaard,Q727237,2577625493,source for date of birth; source for date of death
+2026-12-04T06:40:33Z,ndb,person,117513369,Q34639419,2577625497,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:34Z,oebl,person,N/Nawiasky_Eduard_1854_1925,Q55845208,2577625506,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:35Z,wgw,person,39781,Q1586864,2577625512,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:36Z,hessbio,person,24377,Q135399586,2577625518,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:37Z,saebi,person,29256,Q141692675,2577625524,source for place of birth; source for occupation
+2026-12-04T06:40:37Z,bpn,person,26474213,Q21553152,,no change
+2026-12-04T06:40:37Z,dodis,person,P23390,Q930679,,no change
+2026-12-04T06:40:38Z,lex,person,Hilmar_Thate,Q89787,2577625529,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:40:39Z,ndb,person,117513539,Q2638287,2577625535,source for date of birth; source for date of death; religion; source for occupation
+2026-12-04T06:40:39Z,oebl,person,N/Nazari_Giovan-Battista_1791_1871,Q23847086,,no change
+2026-12-04T06:40:40Z,wgw,person,39784,Q2575590,2577625538,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:41Z,hessbio,person,24378,Q113759882,2577625545,source for date of birth; occupation; source for occupation; religion
+2026-12-04T06:40:42Z,saebi,person,29257,Q141692676,2577625552,source for occupation
+2026-12-04T06:40:43Z,bpn,person,26475162,Q57152121,2577625557,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:40:43Z,dodis,person,P23397,Q78067961,,no change
+2026-12-04T06:40:44Z,lex,person,Hilmar_Wulff,Q6247714,2577625562,source for date of birth; source for date of death; source for place of birth
+2026-12-04T06:40:45Z,ndb,person,117513962,Q1960612,2577625567,source for occupation
+2026-12-04T06:40:46Z,oebl,person,N/Nebehay_Gustav_1881_1935,Q45909558,2577625574,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:47Z,wgw,person,39786,Q108886848,2577625579,source for date of birth; source for place of birth; source for date of death; place of death; source for occupation; occupation
+2026-12-04T06:40:48Z,hessbio,person,24379,Q2575146,2577625585,source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-04T06:40:49Z,saebi,person,29258,Q1733150,2577625590,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:50Z,bpn,person,26475560,Q1796639,2577625593,source for place of death
+2026-12-04T06:40:51Z,dodis,person,P234,Q2897483,2577625600,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:40:52Z,lex,person,Hilmar_Ødum,Q94845553,2577625605,source for date of birth; source for date of death
+2026-12-04T06:40:53Z,ndb,person,117514039,Q55842774,2577625613,religion; occupation
+2026-12-04T06:40:54Z,oebl,person,N/Nebesky_Jan_1880_1944,Q15830154,2577625620,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:40:54Z,wgw,person,39787,Q1264903,2577625623,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:40:56Z,hessbio,person,2438,Q131768784,2577625629,source for date of birth; source for date of death; spouse
+2026-12-04T06:40:57Z,saebi,person,29259,Q363429,2577625634,source for date of birth; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:40:58Z,bpn,person,26478172,Q1679327,2577625639,source for place of birth; source for place of death
+2026-12-04T06:40:59Z,dodis,person,P23400,Q2847922,2577625644,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:41:00Z,lex,person,Hinrich_Johannes_Rink,Q1619503,2577625650,source for date of birth; source for date of death; source for place of birth
+2026-12-04T06:41:01Z,ndb,person,117514047,Q24068714,2577625656,source for date of death; religion
+2026-12-04T06:41:02Z,oebl,person,N/Nebesky_Vaclav-Bolemir_1818_1882,Q713848,2577625660,source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:03Z,wgw,person,39791,Q1445854,2577625665,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:41:04Z,hessbio,person,24380,Q15456568,2577625673,place of death; source for occupation
+2026-12-04T06:41:05Z,saebi,person,2926,Q214737,2577625680,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:06Z,bpn,person,26479311,Q24264134,2577625690,place of death
+2026-12-04T06:41:07Z,dodis,person,P23403,Q55718343,2577625697,source for date of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:41:08Z,lex,person,Hinrich_Lohse,Q77426,2577625703,source for date of birth; source for date of death
+2026-12-04T06:41:09Z,ndb,person,117514950,Q15979728,2577625710,source for date of birth; source for place of birth; source for place of death; source for occupation; source for sibling
+2026-12-04T06:41:10Z,oebl,person,N/Nebuschka_Franz-Josef_1857_1917,Q59601851,2577625717,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-04T06:41:11Z,wgw,person,39792,Q363139,2577625724,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:12Z,hessbio,person,24381,Q113773803,2577625727,source for date of birth; source for place of birth; place of death; occupation; religion
+2026-12-04T06:41:20Z,saebi,person,29260,Q1150153,2577625751,source for date of birth; source for place of birth; source for place of death; occupation
+2026-12-04T06:41:20Z,bpn,person,26480083,Q99852267,,no change
+2026-12-04T06:41:20Z,dodis,person,P23408,Q99214369,,no change
+2026-12-04T06:41:22Z,lex,person,Hinrich_Medau,Q10294294,2577625755,source for date of birth; source for date of death
+2026-12-04T06:41:23Z,ndb,person,117515035,Q2568675,2577625758,source for date of birth; source for date of death; religion; source for occupation; source for father
+2026-12-04T06:41:24Z,oebl,person,N/Necasek_Frantisek_1811_1889,Q12017351,2577625766,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:25Z,wgw,person,39794,Q694658,2577625772,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-04T06:41:26Z,hessbio,person,24382,Q2546664,2577625777,source for date of birth; source for place of death; source for occupation
+2026-12-04T06:41:27Z,saebi,person,29261,Q2562721,2577625780,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:28Z,bpn,person,26483830,Q2096310,2577625785,place of birth
+2026-12-04T06:41:29Z,dodis,person,P23413,Q3851409,2577625793,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:29Z,lex,person,Hippodamos_fra_Milet,Q298071,,no change
+2026-12-04T06:41:30Z,ndb,person,117515140,Q4525694,2577625798,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; source for sibling
+2026-12-04T06:41:31Z,oebl,person,N/Nechansky_Arnold_1888_1938,Q47972297,2577625806,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:31Z,wgw,person,39795,Q95007880,2577625810,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:41:33Z,hessbio,person,24383,Q340393,2577625815,source for date of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:41:34Z,saebi,person,29262,Q28804160,2577625821,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:34Z,bpn,person,26493607,Q60029192,2577625825,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:41:34Z,dodis,person,P2343,Q2043675,,no change
+2026-12-04T06:41:36Z,lex,person,Hippokrates,Q5264,2577625831,source for date of birth; source for date of death
+2026-12-04T06:41:37Z,ndb,person,117515191,Q63036,2577625834,religion; source for occupation; occupation
+2026-12-04T06:41:38Z,oebl,person,N/Necker_Moritz_1857_1915,Q55674895,2577625838,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:39Z,wgw,person,39796,Q1328621,2577625842,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:41:40Z,hessbio,person,24384,Q1579936,2577625848,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:40Z,saebi,person,29263,Q28746228,2577625854,source for place of death; source for occupation
+2026-12-04T06:41:42Z,bpn,person,26495343,Q2430560,2577625862,source for place of birth
+2026-12-04T06:41:43Z,dodis,person,P23436,Q124591,2577625871,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:43Z,lex,person,Hippolyte_Bayard,Q559668,,no change
+2026-12-04T06:41:44Z,ndb,person,117515256,Q16404185,2577625879,source for occupation
+2026-12-04T06:41:45Z,oebl,person,N/Neckheim_Hans_1844_1930,Q59601852,2577625885,source for date of birth; source for date of death; source for place of birth; occupation; source for occupation
+2026-12-04T06:41:46Z,wgw,person,39797,Q94786540,2577625892,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:41:47Z,hessbio,person,24385,Q95288343,2577625898,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:41:48Z,saebi,person,29264,Q2159034,2577625905,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:41:49Z,bpn,person,26503490,Q27443343,2577625910,place of death
+2026-12-04T06:41:50Z,dodis,person,P23448,Q433615,2577625917,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:41:51Z,lex,person,Hippolyte_Fizeau,Q216814,2577625926,source for date of birth; source for date of death
+2026-12-04T06:41:52Z,ndb,person,117515450,Q2063128,2577625928,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-04T06:41:53Z,oebl,person,N/Necsey_Istvan_1870_1902,Q1220433,2577625932,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:54Z,wgw,person,39798,Q1912525,2577625935,source for place of birth; source for occupation
+2026-12-04T06:41:55Z,hessbio,person,24386,Q1871471,2577625937,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:41:56Z,saebi,person,29265,Q1305296,2577625945,source for place of death; source for occupation; occupation
+2026-12-04T06:41:57Z,bpn,person,26507358,Q65850506,2577625953,place of birth; place of death
+2026-12-04T06:41:57Z,dodis,person,P23452,Q122545,,no change
+2026-12-04T06:41:58Z,lex,person,Hippolyte_Flandrin,Q472235,2577625958,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:41:59Z,ndb,person,117515752,Q55126335,2577625963,religion; source for occupation; occupation
+2026-12-04T06:42:00Z,oebl,person,N/Nedbal_Oskar_1874_1930,Q920997,2577625968,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:42:01Z,wgw,person,398,Q21528957,2577625973,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:02Z,hessbio,person,24387,Q1904343,2577625977,source for place of birth; place of death; source for occupation
+2026-12-04T06:42:03Z,saebi,person,29266,Q16220779,2577625980,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:42:04Z,bpn,person,26510319,Q19758679,2577625986,place of death
+2026-12-04T06:42:15Z,dodis,person,P23456,Q1545145,,no change
+2026-12-04T06:42:16Z,lex,person,Hippolyte_Taine,Q297726,2577626041,source for date of birth; source for date of death
+2026-12-04T06:42:16Z,ndb,person,117515833,Q91100,2577626045,occupation
+2026-12-04T06:42:17Z,oebl,person,N/Nedeljko_Fran_1858_1931,Q12789008,2577626050,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:42:18Z,wgw,person,3980,Q55130950,2577626054,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:19Z,hessbio,person,24388,Q2562644,2577626060,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:42:20Z,saebi,person,29267,Q15433128,2577626067,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:42:22Z,bpn,person,26511706,Q41688,2577626075,source for place of birth; source for place of death
+2026-12-04T06:42:22Z,dodis,person,P23457,Q84266,2577626080,source for date of birth; source for date of death
+2026-12-04T06:42:22Z,lex,person,Hipponax,Q367377,,no change
+2026-12-04T06:42:23Z,ndb,person,117515965,Q89570,2577626083,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; source for sibling
+2026-12-04T06:42:24Z,oebl,person,N/Nedelkowitsch_Ernst_1846_1896,Q61198081,2577626090,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:42:25Z,wgw,person,39802,Q59653672,2577626092,source for date of birth; place of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:42:26Z,hessbio,person,24389,Q1556390,2577626098,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:27Z,saebi,person,29268,Q94919205,2577626101,source for date of birth; source for date of death; source for occupation
+2026-12-04T06:42:28Z,bpn,person,26512848,Q4692199,2577626107,source for place of birth; source for place of death
+2026-12-04T06:42:29Z,dodis,person,P2346,Q123603,2577626113,source for date of birth; source for date of death
+2026-12-04T06:42:30Z,lex,person,Hiram_Johnson,Q143644,2577626118,source for date of birth; source for date of death
+2026-12-04T06:42:31Z,ndb,person,117516090,Q72003,2577626124,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:32Z,oebl,person,N/Neder_Emil_1867_1939,Q60819014,2577626130,source for date of birth; source for date of death; source for place of birth; place of death; source for occupation
+2026-12-04T06:42:33Z,wgw,person,39803,Q221130,2577626135,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-04T06:42:34Z,hessbio,person,24390,Q105016655,2577626139,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:42:35Z,saebi,person,29269,Q136637129,2577626147,source for date of birth; occupation; source for occupation
+2026-12-04T06:42:36Z,bpn,person,26516318,Q2070324,2577626154,source for place of birth
+2026-12-04T06:42:37Z,dodis,person,P2347,Q62330,2577626160,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:42:37Z,lex,person,Hiram_Powers,Q2572996,,no change
+2026-12-04T06:42:38Z,ndb,person,117516376,Q62240,2577626164,source for date of birth; source for date of death; religion; source for occupation
+2026-12-04T06:42:39Z,oebl,person,N/Neder_Johann-Michael_1807_1882,Q1695575,2577626171,source for place of death; source for occupation
+2026-12-04T06:42:40Z,wgw,person,39804,Q4105915,2577626177,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:41Z,hessbio,person,24394,Q1307136,2577626184,source for place of birth; source for occupation; source for spouse
+2026-12-04T06:42:42Z,saebi,person,2927,Q21415920,2577626190,source for occupation
+2026-12-04T06:42:42Z,bpn,person,26521330,Q122848036,,no change
+2026-12-04T06:42:43Z,dodis,person,P2348,Q121970,2577626197,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:42:44Z,lex,person,Hiram_Stevens_Maxim,Q315601,2577626203,other names; source for date of birth; source for date of death; source for place of death
+2026-12-04T06:42:45Z,ndb,person,117516740,Q16321412,2577626207,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-04T06:42:46Z,oebl,person,N/Nedic_Martin_1810_1895,Q12636397,2577626213,source for date of birth; source for date of death; occupation; source for occupation
+2026-12-04T06:42:47Z,wgw,person,39805,Q26945337,2577626218,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:48Z,hessbio,person,24395,Q94761408,2577626225,source for place of death; source for occupation; religion
+2026-12-04T06:42:49Z,saebi,person,29270,Q1609311,2577626233,source for place of birth; occupation; source for occupation
+2026-12-04T06:42:50Z,bpn,person,26521880,Q55684464,2577626238,source for place of death
+2026-12-04T06:42:51Z,dodis,person,P23487,Q76883,2577626245,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:42:52Z,lex,person,Hirohito,Q34479,2577626252,other names
+2026-12-04T06:42:53Z,ndb,person,117516767,Q55842867,2577626260,date of birth (more precise); date of death (more precise); place of birth
+2026-12-04T06:42:54Z,oebl,person,N/Nedoma_Jan_1846_1916,Q24003692,2577626266,source for date of death; source for place of birth; source for place of death; occupation
+2026-12-04T06:42:55Z,wgw,person,39806,Q2550097,2577626273,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:42:56Z,hessbio,person,24397,Q18747023,2577626280,source for place of death; source for occupation
+2026-12-04T06:42:57Z,saebi,person,29271,Q107166455,2577626284,source for date of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:42:58Z,bpn,person,26522962,Q98120893,2577626288,date of birth (more precise); date of death (more precise); place of birth; place of death; sex or gender
+2026-12-04T06:42:59Z,dodis,person,P23488,Q57144,2577626292,source for date of birth; source for date of death
+2026-12-04T06:43:00Z,lex,person,Hiroki_Ito,Q30933054,2577626297,source for date of birth
+2026-12-04T06:43:09Z,ndb,person,117516899,Q563306,2577626343,source for date of birth; source for occupation; child
+2026-12-04T06:43:10Z,oebl,person,N/Nedopil_Leopold_1819_1883,Q60819017,2577626345,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:43:11Z,wgw,person,39808,Q60528,2577626355,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:43:13Z,hessbio,person,24398,Q164961,2577626358,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:43:13Z,saebi,person,29272,Q1081479,2577626360,source for place of birth; place of death; source for occupation
+2026-12-04T06:43:14Z,bpn,person,26530870,Q7370152,2577626368,source for place of birth
+2026-12-04T06:43:15Z,dodis,person,P23489,Q1076524,2577626373,source for date of birth
+2026-12-04T06:43:16Z,lex,person,Hiromi_Itō,Q293259,2577626380,other names; source for date of birth; source for place of birth
+2026-12-04T06:43:17Z,ndb,person,117517348,Q94845097,2577626384,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; father
+2026-12-04T06:43:18Z,oebl,person,N/Nedopil_Mauric_1847_1900,Q60819021,2577626389,source for place of death; source for occupation
+2026-12-04T06:43:18Z,wgw,person,39809,Q111579938,,no change
+2026-12-04T06:43:19Z,hessbio,person,24399,Q124085,2577626398,source for date of birth; source for occupation; occupation
+2026-12-04T06:43:20Z,saebi,person,29273,Q94886935,2577626404,source for date of birth; place of birth; source for date of death; source for occupation
+2026-12-04T06:43:21Z,bpn,person,26532161,Q44154162,2577626410,source for place of birth; source for place of death
+2026-12-04T06:43:22Z,dodis,person,P23490,Q12789608,2577626416,source for date of birth; source for date of death; occupation
+2026-12-04T06:43:23Z,lex,person,Hiromi_Kawakami,Q286701,2577626424,source for date of birth; source for place of birth
+2026-12-04T06:43:24Z,ndb,person,117517844,Q1598746,2577626426,source for date of birth; source for occupation
+2026-12-04T06:43:25Z,oebl,person,N/Nedved_Anton_1829_1896,Q12784848,2577626430,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:43:26Z,wgw,person,39810,Q331334,2577626438,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:43:26Z,hessbio,person,2440,Q24567567,,no change
+2026-12-04T06:43:27Z,saebi,person,29275,Q139000770,2577626443,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:43:28Z,bpn,person,26534940,Q109481171,2577626446,source for date of birth; source for date of death; place of birth
+2026-12-04T06:43:29Z,dodis,person,P23502,Q121155,2577626452,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:43:31Z,lex,person,Hiroshige,Q200798,2577626456,source for date of birth; source for date of death
+2026-12-04T06:43:31Z,ndb,person,117517895,Q1693067,2577626459,religion; occupation
+2026-12-04T06:43:32Z,oebl,person,N/Nedved_Milos_1908_1943,Q60819024,2577626463,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:43:33Z,wgw,person,39811,Q1404997,2577626467,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:43:34Z,hessbio,person,24404,Q94787439,2577626471,source for date of birth; place of birth; source for date of death; place of death; occupation; source for occupation
+2026-12-04T06:43:35Z,saebi,person,29276,Q1598243,2577626474,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:43:36Z,bpn,person,26540236,Q2512767,2577626479,source for place of birth
+2026-12-04T06:43:37Z,dodis,person,P23504,Q35248060,2577626483,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:43:37Z,lex,person,Hirota_Koki,Q351652,,no change
+2026-12-04T06:43:38Z,ndb,person,117517909,Q23928943,2577626487,religion; occupation
+2026-12-04T06:43:39Z,oebl,person,N/Neeb_Johann-Philipp_1806_1892,Q60819027,2577626493,source for place of death; source for occupation
+2026-12-04T06:43:40Z,wgw,person,39813,Q2034093,2577626498,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:43:41Z,hessbio,person,24405,Q60836026,2577626504,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:43:42Z,saebi,person,29277,Q111401,2577626511,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:43:43Z,bpn,person,26542382,Q3806937,2577626519,source for place of birth; source for place of death
+2026-12-04T06:43:44Z,dodis,person,P23507,Q3084778,2577626525,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:43:44Z,lex,person,Hisham_1.,Q348593,,no change
+2026-12-04T06:43:45Z,ndb,person,117517984,Q106376,2577626530,source for date of birth; source for date of death; source for place of death; religion; source for occupation; father
+2026-12-04T06:43:46Z,oebl,person,N/Neefe_Hermann-Josef_1790_1854,Q1612241,2577626537,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:43:47Z,wgw,person,39829,Q2691932,2577626541,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-04T06:43:48Z,hessbio,person,24406,Q65028016,2577626546,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:43:49Z,saebi,person,29278,Q254289,2577626551,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:43:50Z,bpn,person,26546075,Q109650816,2577626556,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:43:51Z,dodis,person,P23512,Q99305232,2577626561,source for date of birth; source for date of death; source for occupation
+2026-12-04T06:43:52Z,lex,person,Hisham_ibn_Abd_al-Malik,Q128332,2577626569,source for date of birth
+2026-12-04T06:43:53Z,ndb,person,117518506,Q92225,2577626573,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-04T06:43:54Z,oebl,person,N/Neelmeyer_Ludwig_1814_1870,Q1874821,2577626577,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:52:10Z,wgw,person,39831,Q1354177,2577628265,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-04T06:52:11Z,hessbio,person,24407,Q4523032,2577628273,source for place of birth; place of death; source for occupation; father
+2026-12-04T06:52:12Z,saebi,person,29279,Q105363,2577628278,source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:52:13Z,bpn,person,26546444,Q2390185,2577628283,source for date of birth; source for place of birth; source for place of death
+2026-12-04T06:52:14Z,dodis,person,P23513,Q1126778,2577628288,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-04T06:52:15Z,lex,person,Hissène_Habré,Q310886,2577628298,source for date of birth; source for date of death
+2026-12-04T06:52:16Z,ndb,person,117518743,Q1262795,2577628310,source for date of birth; source for place of birth; religion; occupation
+2026-12-04T06:52:17Z,oebl,person,N/Neffat_Anton_1893_1950,Q12784853,2577628316,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:52:18Z,wgw,person,39832,Q5338602,2577628322,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:52:19Z,hessbio,person,24409,Q59192582,2577628327,source for place of birth; source for occupation
+2026-12-04T06:52:20Z,saebi,person,2928,Q15031311,2577628333,place of birth (more precise); source for occupation; occupation
+2026-12-04T06:52:21Z,bpn,person,26547219,Q2380824,2577628340,source for place of birth
+2026-12-04T06:52:21Z,dodis,person,P23521,Q1904837,,no change
+2026-12-04T06:52:22Z,lex,person,Hjalmar_Bergman,Q506829,2577628345,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:52:23Z,ndb,person,117519006,Q924522,2577628348,source for occupation
+2026-12-04T06:52:24Z,oebl,person,N/Neffzern_Karl_1876_1928,Q61198083,2577628354,source for place of birth; source for place of death; occupation
+2026-12-04T06:52:25Z,wgw,person,39833,Q59653508,2577628360,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:52:26Z,hessbio,person,24410,Q360873,2577628367,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-04T06:52:27Z,saebi,person,29280,Q15051046,2577628373,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:52:28Z,bpn,person,26548729,Q111334079,2577628377,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:52:29Z,dodis,person,P23533,Q2700333,2577628382,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:52:30Z,lex,person,Hjalmar_Bergstrøm,Q5573399,2577628386,other names; source for date of birth; source for date of death
+2026-12-04T06:52:31Z,ndb,person,11751926X,Q1407858,2577628388,source for date of birth; source for occupation
+2026-12-04T06:52:32Z,oebl,person,N/Negrelli-Moldelbe_Alois_1799_1858,Q78836,2577628390,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-04T06:52:33Z,wgw,person,39834,Q235679,2577628396,source for date of birth; source for occupation
+2026-12-04T06:52:34Z,hessbio,person,24411,Q136865964,2577628400,source for place of birth; source for date of death; occupation
+2026-12-04T06:52:35Z,saebi,person,29281,Q31191856,2577628403,source for place of birth; source for place of death
+2026-12-04T06:52:35Z,bpn,person,26558395,Q2022408,,no change
+2026-12-04T06:52:36Z,dodis,person,P23534,Q193672,2577628406,source for date of birth; source for date of death
+2026-12-04T06:52:38Z,lex,person,Hjalmar_Branting,Q53620,2577628413,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:52:38Z,ndb,person,117519626,Q96137,2577628419,occupation
+2026-12-04T06:52:39Z,oebl,person,N/Negri_Cristoforo_1808_1896,Q622162,2577628425,source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-04T06:52:40Z,wgw,person,39837,Q89436,2577628430,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:52:41Z,hessbio,person,24414,Q1620051,2577628435,source for date of birth; source for place of death; source for occupation
+2026-12-04T06:52:42Z,saebi,person,29282,Q64176,2577628440,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:52:43Z,bpn,person,26566324,Q2509716,2577628443,source for place of birth; source for place of death
+2026-12-04T06:52:44Z,dodis,person,P23539,Q3764143,2577628449,source for date of birth; source for date of death; occupation
+2026-12-04T06:52:45Z,lex,person,Hjalmar_Clausen,Q26243709,2577628455,source for date of birth; source for date of death
+2026-12-04T06:52:46Z,ndb,person,117520071,Q55842775,2577628460,source for date of birth; source for date of death; religion
+2026-12-04T06:52:47Z,oebl,person,N/Negri_Gaetano_1838_1902,Q3757067,2577628464,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-04T06:52:48Z,wgw,person,39838,Q106427418,2577628472,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:52:49Z,hessbio,person,24415,Q69552,2577628479,source for date of birth; source for place of birth; source for place of death; occupation
+2026-12-04T06:52:50Z,saebi,person,29284,Q95193854,2577628485,source for date of birth; source for place of birth; source for date of death; place of death; source for occupation
+2026-12-04T06:52:51Z,bpn,person,26568785,Q14284421,2577628491,source for place of birth; source for place of death
+2026-12-04T06:52:52Z,dodis,person,P23545,Q116353,2577628498,source for date of birth; source for place of birth; source for date of death; source for place of death; source for father
+2026-12-04T06:52:52Z,lex,person,Hjalmar_Falk,Q1778596,,no change
+2026-12-04T06:52:53Z,ndb,person,117520101,Q108589,2577628501,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation
+2026-12-04T06:52:54Z,oebl,person,N/Negri_Giambattista_1858_1923,Q60819032,2577628509,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:52:55Z,wgw,person,39839,Q2441572,2577628517,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-04T06:52:56Z,hessbio,person,24416,Q136634385,2577628522,place of birth; place of death
+2026-12-04T06:53:04Z,saebi,person,29285,Q1244506,2577628557,source for date of death; source for place of death; source for occupation
+2026-12-04T06:53:05Z,bpn,person,26569090,Q113681109,2577628562,place of birth
+2026-12-04T06:53:05Z,dodis,person,P23571,Q112669408,,no change
+2026-12-04T06:53:05Z,lex,person,Hjalmar_Gullberg,Q291194,,no change
+2026-12-04T06:53:06Z,ndb,person,11752011X,Q1694588,2577628565,source for date of birth; source for date of death; source for place of birth; occupation
+2026-12-04T06:53:07Z,oebl,person,N/Negyesy_Laszlo_1861_1933,Q859946,2577628569,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-04T06:53:08Z,wgw,person,39840,Q21666938,2577628574,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:53:09Z,hessbio,person,24417,Q131836078,2577628580,source for place of birth; source for occupation; religion
+2026-12-04T06:53:10Z,saebi,person,29286,Q57315241,2577628585,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:53:11Z,bpn,person,26574936,Q15877683,2577628588,source for date of death; source for place of birth; source for place of death
+2026-12-04T06:53:12Z,dodis,person,P23585,Q130632971,2577628595,source for date of birth; source for occupation
+2026-12-04T06:53:13Z,lex,person,Hjalmar_Hammarskjöld,Q53300,2577628600,other names; source for date of birth; source for date of death
+2026-12-04T06:53:14Z,ndb,person,117520543,Q92010,2577628605,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-04T06:53:15Z,oebl,person,N/Nehajev_Milutin_1880_1931,Q12636982,2577628612,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:53:16Z,wgw,person,39841,Q1580338,2577628618,source for date of birth; source for place of birth
+2026-12-04T06:53:17Z,hessbio,person,24418,Q104212089,2577628623,place of death; source for occupation; occupation; religion
+2026-12-04T06:53:18Z,saebi,person,29287,Q11735878,2577628626,source for place of birth; source for place of death; source for occupation
+2026-12-04T06:53:18Z,bpn,person,26579711,Q2609493,,no change
+2026-12-04T06:53:19Z,dodis,person,P23588,Q123902,2577628632,source for date of birth; source for place of birth; source for occupation
+2026-12-04T06:53:20Z,lex,person,Hjalmar_Helweg,Q5800164,2577628641,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:53:21Z,ndb,person,117520578,Q55124862,2577628645,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-04T06:53:22Z,oebl,person,N/Nehr_Alexander_1855_1928,Q1492520,2577628652,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-04T06:53:23Z,wgw,person,39842,Q95220972,2577628657,date of birth (more precise); place of birth
+2026-12-04T06:53:24Z,hessbio,person,24419,Q94821919,2577628665,source for date of birth; place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:53:25Z,saebi,person,29288,Q141692677,2577628671,place of birth; place of death; occupation
+2026-12-04T06:53:26Z,bpn,person,26581330,Q106363110,2577628679,source for place of birth; source for place of death
+2026-12-04T06:53:27Z,dodis,person,P23589,Q381185,2577628685,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-04T06:53:28Z,lex,person,Hjalmar_Holmquist,Q5811777,2577628691,source for date of birth; source for date of death
+2026-12-04T06:53:29Z,ndb,person,117520683,Q1255609,2577628695,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation
+2026-12-04T06:53:30Z,oebl,person,N/Nehr_Johann-Josef_1757_1820,Q23700485,2577628702,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:53:31Z,wgw,person,39843,Q1464417,2577628707,source for date of birth; place of birth; source for occupation; occupation; GND ID
+2026-12-04T06:53:32Z,hessbio,person,24420,Q96599,2577628709,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-04T06:53:33Z,saebi,person,29289,Q322069,2577628716,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-04T06:53:34Z,bpn,person,26586750,Q2094188,2577628723,source for place of birth
+2026-12-04T06:53:35Z,dodis,person,P23599,Q1668160,2577628727,source for date of birth; source for date of death; source for occupation
+2026-12-04T06:53:36Z,lex,person,Hjalmar_Pettersen,Q5873166,2577628732,source for date of birth; source for date of death
+2026-12-04T06:53:37Z,ndb,person,11752140X,Q98028,2577628734,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:53:38Z,oebl,person,N/Neidhart_Alois_1856_1935,Q60819036,2577628740,place of birth; place of death; occupation
+2026-12-04T06:53:39Z,wgw,person,39844,Q1912431,2577628745,source for date of birth; source for place of birth; occupation
+2026-12-04T06:53:40Z,hessbio,person,24421,Q119498676,2577628753,source for place of birth; source for place of death; occupation; religion
+2026-12-04T06:53:41Z,saebi,person,2929,Q213632,2577628758,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-04T06:53:42Z,bpn,person,26588513,Q15877077,2577628762,source for place of birth; source for place of death
+2026-12-04T06:53:42Z,dodis,person,P23606,Q283451,,no change
+2026-12-04T06:53:43Z,lex,person,Hjalmar_Rechnitzer,Q12316860,2577628767,source for date of birth; source for date of death; source for place of death
+2026-12-04T06:53:44Z,ndb,person,117521507,Q5494672,2577628773,source for occupation
+2026-12-04T06:53:45Z,oebl,person,N/Neidl_Franz_1858_1926,Q55679850,2577628781,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-04T06:53:46Z,wgw,person,39845,Q970219,2577628787,source for place of birth; source for occupation
+2026-12-04T06:53:47Z,hessbio,person,24428,Q1715377,2577628795,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-04T06:53:48Z,saebi,person,29290,Q1511543,2577628803,source for place of birth; source for occupation
+2026-12-04T06:53:49Z,bpn,person,26590173,Q18516645,2577628812,source for place of birth
