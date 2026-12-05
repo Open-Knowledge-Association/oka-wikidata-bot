@@ -358,20 +358,39 @@ def quantity_value(amount, unit):
     return {"type": "quantity", "value": {"amount": f"+{amount}", "unit": f"http://www.wikidata.org/entity/{unit}"}}
 
 
-def marked_wrong(claims, f):
+def marked_wrong(claims, f, live_id=False):
     """Whether the item has the entry's value with deprecated rank: an editor (or a check) marked it wrong, and the bot
     never adds it again. Pallor, User talk:7804j, 5 December 2026: on Q60818915 the bot had added 'politician' and
     'pastor' at normal rank beside the same values deprecated as misinformation, because only statements of normal
     or preferred rank were compared with the entry."""
     norm = lambda q: SAME_PLACE.get(q, q)
+    fq = f.get("qualifiers") or {}
     for c in claims:
         if c["rank"] != "deprecated" or c["mainsnak"]["snaktype"] != "value":
             continue
+        quals = c.get("qualifiers", {})
+        reasons = {q.get("datavalue", {}).get("value", {}).get("id") for q in quals.get("P2241", [])}
+        if reasons and reasons <= NOT_WRONG:
+            continue                                # deprecated as a duplicate statement: nothing against the value
+        if live_id and reasons and reasons <= STALE_ID:
+            continue                                # the work's own ID, read live just now: no longer withdrawn or
+                                                    # a redirect (SNL Bjørn_Krzywinski, Else-May_Botten, 5 Dec 2026)
+        if any(fq.get(p) and quals.get(p) and not any(same(a, q.get("datavalue", {})) for a in fq[p] for q in quals[p])
+               for p in ("P585", "P580", "P582")):
+            continue                                # another time: the same award in another year
         v = c["mainsnak"]["datavalue"]
-        if same(v, f["value"]) or (f["pid"] in PLACE_PROPS and v.get("type") == "wikibase-entityid" == f["value"]["type"]
-                                   and norm(v["value"].get("id")) == norm(f["value"]["value"]["id"])):
+        if v.get("type") == "string":               # identifiers exactly: a renamed entry's old ID differs in case only
+            if v["value"].strip() == str(f["value"]["value"]).strip():
+                return True
+        elif same(v, f["value"]) or (f["pid"] in PLACE_PROPS and v.get("type") == "wikibase-entityid" == f["value"]["type"]
+                                     and norm(v["value"].get("id")) == norm(f["value"]["value"]["id"])):
             return True
     return False
+
+
+NOT_WRONG = {"Q1263068"}                            # reasons for deprecated rank that say nothing against the value:
+                                                    # duplicate entry
+STALE_ID = {"Q45403344", "Q21441764"}               # redirect, withdrawn identifier value: may be out of date
 
 
 def same(a, b):
@@ -1639,7 +1658,7 @@ def build(ent, entry, today, labels=None):
         seen.add(key)
         existing = [c for c in claims.get(f["pid"], []) if c["mainsnak"]["snaktype"] == "value" and c["rank"] != "deprecated"]
         equal = [c for c in existing if same(c["mainsnak"]["datavalue"], f["value"])]
-        if not equal and marked_wrong(claims.get(f["pid"], []), f):
+        if not equal and marked_wrong(claims.get(f["pid"], []), f, live_id=f["pid"] == idp):
             v = f["value"]["value"]
             shown = v.get("id") or v.get("time", "")[1:11] if isinstance(v, dict) else v
             notes.append(f"{f['label']}: the item has {shown} with deprecated rank (marked wrong); not added again")

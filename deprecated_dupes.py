@@ -83,14 +83,22 @@ def main():
                         if c["rank"] == "deprecated" or c["mainsnak"]["snaktype"] != "value" or not c.get("references") \
                                 or not all(bot_ref(r, works) for r in c["references"]):
                             continue
-                        f = {"pid": pid, "value": c["mainsnak"]["datavalue"]}
-                        twins = [x for x in dep if d.marked_wrong([x], f)]
+                        f = {"pid": pid, "value": c["mainsnak"]["datavalue"],
+                             "qualifiers": {p: [x["datavalue"] for x in xs if "datavalue" in x]
+                                            for p, xs in c.get("qualifiers", {}).items()}}
+                        cited = {s.get("datavalue", {}).get("value", {}).get("id") for r in c["references"]
+                                 for s in r.get("snaks", {}).get("P248", [])}
+                        live_id = any(works.get(w) == pid for w in cited)     # the work's own ID, read live
+                        twins = [x for x in dep if d.marked_wrong([x], f, live_id=live_id)]
                         if not twins:
                             continue
                         remove.append({"id": c["id"], "remove": ""})
                         what.append(f"{pid} {shown(c['mainsnak']['datavalue'])}")
                         own = all(x.get("references") and all(bot_ref(r, works) for r in x["references"]) for x in twins)
-                        whose.add("the bot (error in the work)" if own else "an editor")
+                        why = sorted({q.get("datavalue", {}).get("value", {}).get("id", "?")
+                                      for x in twins for q in x.get("qualifiers", {}).get("P2241", [])}) or ["no reason"]
+                        whose.add(("a statement citing one of the bot's works" if own else "an editor")
+                                  + f" ({', '.join(why)})")
                 if not remove:
                     continue
                 found += 1
