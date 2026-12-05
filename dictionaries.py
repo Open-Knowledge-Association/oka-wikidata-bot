@@ -358,6 +358,22 @@ def quantity_value(amount, unit):
     return {"type": "quantity", "value": {"amount": f"+{amount}", "unit": f"http://www.wikidata.org/entity/{unit}"}}
 
 
+def marked_wrong(claims, f):
+    """Whether the item has the entry's value with deprecated rank: an editor (or a check) marked it wrong, and the bot
+    never adds it again. Pallor, User talk:7804j, 5 December 2026: on Q60818915 the bot had added 'politician' and
+    'pastor' at normal rank beside the same values deprecated as misinformation, because only statements of normal
+    or preferred rank were compared with the entry."""
+    norm = lambda q: SAME_PLACE.get(q, q)
+    for c in claims:
+        if c["rank"] != "deprecated" or c["mainsnak"]["snaktype"] != "value":
+            continue
+        v = c["mainsnak"]["datavalue"]
+        if same(v, f["value"]) or (f["pid"] in PLACE_PROPS and v.get("type") == "wikibase-entityid" == f["value"]["type"]
+                                   and norm(v["value"].get("id")) == norm(f["value"]["value"]["id"])):
+            return True
+    return False
+
+
 def same(a, b):
     va, vb = a.get("value"), b.get("value")
     if a.get("type") != b.get("type"):
@@ -1623,6 +1639,11 @@ def build(ent, entry, today, labels=None):
         seen.add(key)
         existing = [c for c in claims.get(f["pid"], []) if c["mainsnak"]["snaktype"] == "value" and c["rank"] != "deprecated"]
         equal = [c for c in existing if same(c["mainsnak"]["datavalue"], f["value"])]
+        if not equal and marked_wrong(claims.get(f["pid"], []), f):
+            v = f["value"]["value"]
+            shown = v.get("id") or v.get("time", "")[1:11] if isinstance(v, dict) else v
+            notes.append(f"{f['label']}: the item has {shown} with deprecated rank (marked wrong); not added again")
+            continue
         if f["value"]["type"] == "time" and not equal and any(        # a fuller date that agrees: nothing to do
                 c["mainsnak"]["datavalue"]["value"]["time"][:5] == f["value"]["value"]["time"][:5]
                 and c["mainsnak"]["datavalue"]["value"]["precision"] > f["value"]["value"]["precision"] for c in existing):
