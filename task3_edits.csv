@@ -119349,3 +119349,453 @@ time,work,kind,entry,item,revid,changes
 2026-12-09T06:32:50Z,dodis,person,P334,Q57129,2579800527,source for date of birth; source for date of death
 2026-12-09T06:32:52Z,lex,person,Jean-François_Marmontel,Q379923,2579800533,source for date of birth; source for date of death; source for place of birth
 2026-12-09T06:32:52Z,ndb,person,11851640X,Q1696381,2579800540,source for date of birth; religion; source for occupation; source for father
+2026-12-09T06:33:20Z,oebl,person,P/Piskacek_Ludwig_1854_1932,Q6699310,2579800848,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:33:21Z,wgw,person,4777,Q361119,2579800865,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:33:22Z,hessbio,person,2757,Q27339750,2579800881,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-09T06:33:23Z,saebi,person,4074,Q1693698,2579800896,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation
+2026-12-09T06:33:24Z,bpn,person,30908781,Q60238101,2579800912,source for date of birth; source for date of death
+2026-12-09T06:33:24Z,dodis,person,P33403,Q78059537,,no change
+2026-12-09T06:33:25Z,lex,person,Jean-François_Millet,Q148458,2579800928,source for date of birth; source for date of death
+2026-12-09T06:33:26Z,ndb,person,118516418,Q708961,2579800943,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; occupation; source for child
+2026-12-09T06:33:27Z,oebl,person,P/Pisko_Franz-Josef_1827_1888,Q55973178,2579800952,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:33:28Z,wgw,person,47770,Q1662199,2579800964,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:33:29Z,hessbio,person,2758,Q26700436,2579800981,source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-09T06:33:30Z,saebi,person,4075,Q18575694,2579800993,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:33:31Z,bpn,person,30908807,Q110083110,2579801004,place of birth; place of death
+2026-12-09T06:33:31Z,dodis,person,P33404,Q15621605,,no change
+2026-12-09T06:33:32Z,lex,person,Jean-François_Papillon,Q3165416,2579801016,other names
+2026-12-09T06:33:33Z,ndb,person,118516469,Q124405,2579801028,religion; source for occupation; child
+2026-12-09T06:33:34Z,oebl,person,P/Pisko_Ignaz_1828_1905,Q60819965,2579801046,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:33:35Z,wgw,person,47771,Q807631,2579801062,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:33:36Z,hessbio,person,2759,Q55851567,2579801075,place of birth; place of death; source for occupation; religion
+2026-12-09T06:33:37Z,saebi,person,4076,Q77095,2579801089,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:33:37Z,bpn,person,30916287,Q108859003,,no change
+2026-12-09T06:33:38Z,dodis,person,P33407,Q15433629,2579801101,source for date of birth; source for place of birth; source for place of death; source for occupation; source for sibling; source for father
+2026-12-09T06:33:38Z,lex,person,Jean-François_Regnard,Q732695,,no change
+2026-12-09T06:33:39Z,ndb,person,118516493,Q1007175,2579801118,source for occupation
+2026-12-09T06:33:40Z,oebl,person,P/Pisko_Oskar_1876_1939,Q60819968,2579801130,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:33:41Z,wgw,person,47772,Q1704085,2579801145,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:33:42Z,hessbio,person,2760,Q102461,2579801156,source for date of birth; source for place of birth; source for place of death; occupation; mother
+2026-12-09T06:33:43Z,saebi,person,4077,Q124639973,2579801165,source for place of death; source for occupation
+2026-12-09T06:33:44Z,bpn,person,30920235,Q3396155,2579801176,source for place of birth; source for place of death
+2026-12-09T06:33:45Z,dodis,person,P33408,Q66493,2579801186,source for date of birth; source for date of death; source for place of death; source for child
+2026-12-09T06:33:45Z,lex,person,Jean-François_Rewbell,Q1685535,,no change
+2026-12-09T06:33:46Z,ndb,person,118516507,Q318622,2579801201,source for date of birth; source for occupation
+2026-12-09T06:33:47Z,oebl,person,P/Pisling_Theophil_1834_1916,Q55674247,2579801209,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:33:48Z,wgw,person,47773,Q1663396,2579801218,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:33:49Z,hessbio,person,2761,Q131545221,2579801226,source for date of birth; place of birth; source for date of death; source for place of death; religion; child
+2026-12-09T06:33:50Z,saebi,person,4078,Q15428306,2579801233,source for date of birth; source for place of death; occupation
+2026-12-09T06:33:50Z,bpn,person,30926414,Q107048333,,no change
+2026-12-09T06:33:51Z,dodis,person,P33409,Q15837959,2579801239,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:33:51Z,lex,person,Jean-Frédéric_Phélypeaux_de_Maurepas,Q1684865,,no change
+2026-12-09T06:33:52Z,ndb,person,118516604,Q361072,2579801248,source for date of birth; source for date of death; source for place of death; religion; occupation; source for occupation
+2026-12-09T06:33:53Z,oebl,person,P/Pistek_Franciszek_1786_1846,Q976197,2579801261,source for date of birth; source for date of death; occupation
+2026-12-09T06:33:53Z,wgw,person,47774,Q111579686,,no change
+2026-12-09T06:33:54Z,hessbio,person,2762,Q27764326,2579801269,source for place of birth; source for place of death; occupation; source for occupation; religion; father; sibling
+2026-12-09T06:33:55Z,saebi,person,4079,Q1875157,2579801278,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:33:56Z,bpn,person,30926422,Q21549933,2579801287,source for date of birth; source for place of birth; source for place of death
+2026-12-09T06:33:57Z,dodis,person,P33412,Q215874,2579801294,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:33:58Z,lex,person,Jean-Gaspard_Deburau,Q723338,2579801303,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:33:59Z,ndb,person,118516663,Q106147,2579801308,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-09T06:34:00Z,oebl,person,P/Pistor_Betty_1802_1877,Q61198160,2579801321,source for place of death; source for occupation
+2026-12-09T06:34:00Z,wgw,person,47775,Q111579733,,no change
+2026-12-09T06:34:10Z,hessbio,person,2763,Q55674841,2579801412,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion; father; child
+2026-12-09T06:34:11Z,saebi,person,408,Q2086572,2579801425,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:34:12Z,bpn,person,30932352,Q5708250,2579801434,source for place of birth
+2026-12-09T06:34:13Z,dodis,person,P33413,Q284294,2579801444,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:13Z,lex,person,Jean-Georges_Noverre,Q365581,,no change
+2026-12-09T06:34:14Z,ndb,person,118516884,Q77643,2579801456,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:15Z,oebl,person,P/Pistor_Felix_1888_1937,Q28076732,2579801466,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:34:15Z,wgw,person,47777,Q111579884,,no change
+2026-12-09T06:34:16Z,hessbio,person,2764,Q21035289,2579801482,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-09T06:34:16Z,saebi,person,4080,Q18334973,,no change
+2026-12-09T06:34:17Z,bpn,person,30936142,Q457517,2579801495,source for place of birth; source for place of death
+2026-12-09T06:34:17Z,dodis,person,P33414,Q274977,,no change
+2026-12-09T06:34:19Z,lex,person,Jean-Honoré_Fragonard,Q127171,2579801511,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:34:20Z,ndb,person,118516906,Q154014,2579801525,source for date of birth; source for date of death; source for place of death; religion; source for occupation; occupation; source for sibling
+2026-12-09T06:34:20Z,oebl,person,P/Pistor_Karl_1780_1863,Q88387650,2579801535,source for date of death; source for place of birth; source for place of death; occupation
+2026-12-09T06:34:21Z,wgw,person,47786,Q15812048,2579801550,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:34:22Z,hessbio,person,2765,Q108245,2579801567,source for date of birth; source for date of death; source for occupation; occupation; religion
+2026-12-09T06:34:23Z,saebi,person,4081,Q2546706,2579801580,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:34:24Z,bpn,person,30941912,Q21506281,2579801594,date of birth (more precise); source for place of birth; source for place of death
+2026-12-09T06:34:25Z,dodis,person,P33416,Q215778,2579801612,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-09T06:34:25Z,lex,person,Jean-Jacques_Annaud,Q154490,,no change
+2026-12-09T06:34:26Z,ndb,person,118516922,Q66538,2579801627,source for place of death; source for religion; source for father
+2026-12-09T06:34:27Z,oebl,person,P/Pisztory_Mor_1841_1906,Q1236801,2579801640,source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:28Z,wgw,person,47789,Q1308536,2579801652,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:34:29Z,hessbio,person,2766,Q94781888,2579801662,source for place of birth; source for occupation; source for religion
+2026-12-09T06:34:30Z,saebi,person,4082,Q70690,2579801677,source for date of death; source for occupation
+2026-12-09T06:34:31Z,bpn,person,30942763,Q20031805,2579801689,source for date of birth
+2026-12-09T06:34:32Z,dodis,person,P33423,Q601609,2579801706,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:34:33Z,lex,person,Jean-Jacques_Beineix,Q505626,2579801720,source for date of birth; source for date of death; source for place of birth
+2026-12-09T06:34:34Z,ndb,person,118517023,Q60113,2579801733,source for date of birth; source for date of death; source for place of death; source for religion; source for father
+2026-12-09T06:34:35Z,oebl,person,P/Pitacco_Giorgio_1866_1945,Q3765681,2579801743,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:34:36Z,wgw,person,4779,Q78824,2579801761,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:37Z,hessbio,person,2767,Q16649869,2579801774,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion; father
+2026-12-09T06:34:38Z,saebi,person,4083,Q1086068,2579801790,source for place of death; source for occupation
+2026-12-09T06:34:39Z,bpn,person,30951731,Q459665,2579801805,date of baptism; source for place of death
+2026-12-09T06:34:40Z,dodis,person,P33425,Q674393,2579801820,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:41Z,lex,person,Jean-Jacques_Dessalines,Q212068,2579801837,source for date of birth; source for date of death
+2026-12-09T06:34:42Z,ndb,person,118517031,Q120963,2579801848,source for date of birth; source for date of death; source for place of death; religion; source for occupation; occupation
+2026-12-09T06:34:43Z,oebl,person,P/Pitha_Franz_1810_1875,Q442053,2579801857,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:34:44Z,wgw,person,47792,Q1695649,2579801870,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:45Z,hessbio,person,2768,Q1696629,2579801884,source for place of birth; source for place of death; occupation; source for occupation; religion; source for child; child
+2026-12-09T06:34:46Z,saebi,person,4084,Q1082247,2579801893,source for place of birth; source for date of death; occupation; source for occupation
+2026-12-09T06:34:47Z,bpn,person,30954923,Q2524713,2579801907,source for place of birth
+2026-12-09T06:34:48Z,dodis,person,P33427,Q2341785,2579801918,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:34:50Z,lex,person,Jean-Jacques_Henner,Q665818,2579801938,source for date of death
+2026-12-09T06:34:50Z,ndb,person,11851704X,Q111464,,no change
+2026-12-09T06:34:50Z,oebl,person,P/Pitha_Vaclav_1865_1922,Q60819970,2579801946,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-09T06:34:51Z,wgw,person,47796,Q1083694,2579801959,source for date of birth; source for occupation
+2026-12-09T06:34:52Z,hessbio,person,2769,Q55900117,2579801967,source for date of birth; source for place of birth; source for place of death; religion; father
+2026-12-09T06:34:53Z,saebi,person,4085,Q1432743,2579801978,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:35:03Z,bpn,person,30956172,Q108219582,,no change
+2026-12-09T06:35:04Z,dodis,person,P33429,Q107000526,2579802101,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:35:05Z,lex,person,Jean-Jacques_Rousseau,Q6527,2579802117,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:35:06Z,ndb,person,118517058,Q109393,2579802130,source for occupation
+2026-12-09T06:35:07Z,oebl,person,P/Pitner_Franz_1826_1892,Q42429754,2579802142,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-09T06:35:08Z,wgw,person,47797,Q88728,2579802152,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:35:09Z,hessbio,person,2770,Q1635306,2579802165,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; source for father; source for sibling
+2026-12-09T06:35:10Z,saebi,person,4086,Q55133348,2579802178,source for place of death; source for occupation
+2026-12-09T06:35:11Z,bpn,person,30959202,Q27645518,2579802187,place of death
+2026-12-09T06:35:12Z,dodis,person,P33431,Q40427,2579802200,source for date of birth; source for date of death
+2026-12-09T06:35:12Z,lex,person,Jean-Jacques_Régis_de_Cambacérès,Q290045,,no change
+2026-12-09T06:35:13Z,ndb,person,118517082,Q104253,2579802215,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for father
+2026-12-09T06:35:14Z,oebl,person,P/Pitner_Maximilian_1833_1911,Q60819972,2579802225,source for place of birth; source for place of death; occupation
+2026-12-09T06:35:15Z,wgw,person,478,Q2157433,2579802236,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:35:16Z,hessbio,person,2772,Q5394945,2579802250,source for place of birth; source for place of death; source for occupation; occupation; religion; father; source for child
+2026-12-09T06:35:17Z,saebi,person,4087,Q52154785,2579802263,source for place of birth; source for occupation
+2026-12-09T06:35:18Z,bpn,person,30960797,Q19756280,2579802278,place of burial
+2026-12-09T06:35:19Z,dodis,person,P33436,Q5805995,2579802288,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:35:20Z,lex,person,Jean-Jacques_Servan-Schreiber,Q431565,2579802302,source for date of birth; source for date of death
+2026-12-09T06:35:21Z,ndb,person,118517104,Q213675,2579802316,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-09T06:35:22Z,oebl,person,P/Pitra_Franz_1858_1932,Q60819975,2579802328,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:35:23Z,wgw,person,4780,Q18916756,2579802341,source for place of birth; source for date of death; source for occupation
+2026-12-09T06:35:24Z,hessbio,person,2773,Q105509,2579802356,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion; source for father; child; source for sibling
+2026-12-09T06:35:25Z,saebi,person,4088,Q55136709,2579802371,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:35:26Z,bpn,person,30962938,Q27306810,2579802385,source for place of birth; source for place of death
+2026-12-09T06:35:26Z,dodis,person,P33443,Q2590860,,no change
+2026-12-09T06:35:27Z,lex,person,Jean-Joseph_Mondonville,Q371862,2579802405,source for date of birth
+2026-12-09T06:35:28Z,ndb,person,118517155,Q70722,2579802419,source for date of birth; source for date of death; religion; source for occupation; child
+2026-12-09T06:35:29Z,oebl,person,P/Pitreich_Anton_1838_1907,Q55858908,2579802434,source for place of birth; source for occupation
+2026-12-09T06:35:30Z,wgw,person,47801,Q107021192,2579802449,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:35:31Z,hessbio,person,2775,Q55843376,2579802462,source for father
+2026-12-09T06:35:32Z,saebi,person,4089,Q77397,2579802474,source for place of death; source for occupation
+2026-12-09T06:35:33Z,bpn,person,30966306,Q19898915,2579802486,source for place of birth; source for place of death
+2026-12-09T06:35:34Z,dodis,person,P33449,Q725266,2579802500,source for date of death; source for occupation
+2026-12-09T06:35:34Z,lex,person,Jean-Lambert_Tallien,Q464513,,no change
+2026-12-09T06:35:35Z,ndb,person,118517287,Q77260,2579802509,source for date of birth; source for date of death; source for occupation; occupation; source for child
+2026-12-09T06:35:36Z,oebl,person,P/Pitreich_Anton_1870_1939,Q55858906,2579802521,occupation
+2026-12-09T06:35:37Z,wgw,person,47802,Q1129116,2579802533,source for date of birth; source for occupation
+2026-12-09T06:35:38Z,hessbio,person,2777,Q1041346,2579802541,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; religion; source for father; source for mother; source for sibling; source for child
+2026-12-09T06:35:39Z,saebi,person,409,Q101860,2579802554,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:35:40Z,bpn,person,30968193,Q28123914,2579802563,source for place of birth; source for place of death
+2026-12-09T06:35:41Z,dodis,person,P33451,Q1348231,2579802574,source for date of birth; source for place of death; occupation
+2026-12-09T06:35:42Z,lex,person,Jean-Louis_Barrault,Q309898,2579802588,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:35:43Z,ndb,person,118517384,Q123839,2579802594,source for date of birth; source for date of death; source for place of death
+2026-12-09T06:35:44Z,oebl,person,P/Pitreich_Heinrich_1841_1920,Q698652,2579802605,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:35:45Z,wgw,person,47807,Q1097796,2579802616,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:35:46Z,hessbio,person,2778,Q506216,2579802626,source for date of birth; source for place of birth; source for date of death; source for place of death; source for father; source for mother; source for child; source for sibling
+2026-12-09T06:35:47Z,saebi,person,4090,Q817515,2579802633,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:35:48Z,bpn,person,30970366,Q19754085,2579802645,date of birth (more precise); date of death (more precise)
+2026-12-09T06:35:49Z,dodis,person,P33460,Q96299472,2579802658,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:36:01Z,lex,person,Jean-Louis_Forain,Q719614,,no change
+2026-12-09T06:36:01Z,ndb,person,11851749X,Q1010365,2579802817,religion; source for occupation
+2026-12-09T06:36:02Z,oebl,person,P/Pitreich_Maximilian_1877_1945,Q55845702,2579802835,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:36:03Z,wgw,person,47809,Q1584758,2579802847,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:36:04Z,hessbio,person,2779,Q2166423,2579802857,source for date of birth; source for date of death; source for place of death; religion
+2026-12-09T06:36:05Z,saebi,person,4091,Q817517,2579802875,source for date of birth; source for date of death; source for occupation
+2026-12-09T06:36:05Z,bpn,person,30974663,Q1619441,,no change
+2026-12-09T06:36:05Z,dodis,person,P33464,Q122124,,no change
+2026-12-09T06:36:06Z,lex,person,Jean-Louis_Tixier-Vignancour,Q364377,2579802890,source for date of birth; source for date of death
+2026-12-09T06:36:08Z,ndb,person,11851752X,Q59945,2579802908,source for date of birth; source for date of death; source for occupation; source for father
+2026-12-09T06:36:08Z,oebl,person,P/Pitsch_Karl-Franz_1786_1858,Q723286,2579802921,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:36:09Z,wgw,person,47810,Q59653763,2579802935,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:36:10Z,hessbio,person,2780,Q78597,2579802952,source for date of birth; source for place of birth; source for date of death; source for occupation; source for father; source for mother; source for sibling
+2026-12-09T06:36:11Z,saebi,person,4092,Q711889,2579802966,source for place of birth; occupation
+2026-12-09T06:36:11Z,bpn,person,30978255,Q1665895,,no change
+2026-12-09T06:36:12Z,dodis,person,P33469,Q356711,2579802985,source for date of birth; source for date of death
+2026-12-09T06:36:14Z,lex,person,Jean-Louis_Trintignant,Q106204,2579803004,source for date of birth; source for date of death
+2026-12-09T06:36:14Z,ndb,person,118517686,Q177330,2579803018,source for date of birth; source for date of death; source for place of birth; religion; source for occupation
+2026-12-09T06:36:15Z,oebl,person,P/Pittani_Antonio_1876_1944,Q60819976,2579803032,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-09T06:36:16Z,wgw,person,47811,Q1525245,2579803048,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-09T06:36:17Z,hessbio,person,2781,Q1289066,2579803066,source for date of birth; source for place of birth; source for date of death; place of death; occupation; religion; source for father
+2026-12-09T06:36:18Z,saebi,person,4093,Q1730385,2579803084,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:36:18Z,bpn,person,30979871,Q2103225,,no change
+2026-12-09T06:36:19Z,dodis,person,P33470,Q361258,2579803103,source for date of birth; source for place of birth; source for date of death; source for place of death; source for child
+2026-12-09T06:36:20Z,lex,person,Jean-Luc_Dehaene,Q15056,2579803121,source for date of birth; source for date of death
+2026-12-09T06:36:21Z,ndb,person,118517872,Q213569,2579803137,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; source for sibling
+2026-12-09T06:36:22Z,oebl,person,P/Pittel_Adolf_1838_1900,Q365604,2579803147,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:36:23Z,wgw,person,47812,Q110415450,2579803159,source for occupation
+2026-12-09T06:36:24Z,hessbio,person,2782,Q55844127,2579803176,source for place of birth; source for place of death; occupation; source for father; source for mother
+2026-12-09T06:36:25Z,saebi,person,4094,Q1082131,2579803193,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:36:26Z,bpn,person,30980880,Q794666,2579803210,source for place of death
+2026-12-09T06:36:26Z,dodis,person,P33474,Q686742,,no change
+2026-12-09T06:36:28Z,lex,person,Jean-Luc_Godard,Q53001,2579803230,source for date of birth; source for date of death
+2026-12-09T06:36:29Z,ndb,person,118517880,Q109540,2579803242,source for date of birth; source for date of death; source for occupation
+2026-12-09T06:36:29Z,oebl,person,P/Pittel_Heinrich_1833_1895,Q55845705,2579803253,source for place of birth; occupation
+2026-12-09T06:36:30Z,wgw,person,47814,Q44733,2579803267,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:36:31Z,hessbio,person,2783,Q55851542,2579803279,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:36:32Z,saebi,person,4095,Q65815,2579803291,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:36:33Z,bpn,person,30988781,Q110941991,2579803306,place of birth; place of death
+2026-12-09T06:36:35Z,dodis,person,P33476,Q82006,2579803322,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:36:35Z,lex,person,Jean-Luc_Mélenchon,Q5829,2579803329,source for date of birth; source for place of birth
+2026-12-09T06:36:36Z,ndb,person,118518011,Q219551,2579803341,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:36:37Z,oebl,person,P/Pitteri_Riccardo_1853_1915,Q60819979,2579803352,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:36:38Z,wgw,person,47815,Q29419156,2579803365,source for date of birth; source for place of birth; place of death; source for occupation
+2026-12-09T06:36:39Z,hessbio,person,2784,Q1875359,2579803381,occupation
+2026-12-09T06:36:40Z,saebi,person,4096,Q215455,2579803394,source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:36:41Z,bpn,person,30989421,Q2444209,2579803407,source for place of birth; source for place of death
+2026-12-09T06:36:42Z,dodis,person,P33489,Q215261,2579803421,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:36:43Z,lex,person,Jean-Léon_Gérôme,Q212499,2579803434,source for date of birth; source for date of death
+2026-12-09T06:36:44Z,ndb,person,11851802X,Q89240,2579803437,source for date of death; religion; source for occupation; child
+2026-12-09T06:36:54Z,oebl,person,P/Pittermann_Emil-Artur_1885_1936,Q1335810,2579803520,source for date of death; source for place of birth; source for occupation
+2026-12-09T06:36:55Z,wgw,person,47816,Q2373567,2579803527,source for date of birth; source for occupation
+2026-12-09T06:36:56Z,hessbio,person,2785,Q24557530,2579803537,source for date of birth; source for place of death; source for occupation
+2026-12-09T06:36:57Z,saebi,person,4097,Q2637760,2579803546,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-09T06:36:58Z,bpn,person,30996744,Q57151277,2579803551,source for date of death; place of birth; place of death
+2026-12-09T06:36:58Z,dodis,person,P33495,Q347336,,no change
+2026-12-09T06:36:59Z,lex,person,Jean-Marc_Ayrault,Q7711,2579803562,source for date of birth
+2026-12-09T06:37:00Z,ndb,person,118518283,Q649722,2579803574,source for date of death; source for religion; source for occupation; occupation
+2026-12-09T06:37:01Z,oebl,person,P/Pittner_Anton_1815_1892,Q60819980,2579803584,source for occupation
+2026-12-09T06:37:02Z,wgw,person,47817,Q1328669,2579803597,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:37:03Z,hessbio,person,2786,Q55851018,2579803613,source for place of birth; occupation; source for father; child
+2026-12-09T06:37:04Z,saebi,person,4098,Q1506348,2579803620,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-09T06:37:05Z,bpn,person,30997670,Q55935310,2579803632,source for place of birth; source for place of death
+2026-12-09T06:37:05Z,dodis,person,P33499,Q1542089,,no change
+2026-12-09T06:37:06Z,lex,person,Jean-Marc_Nattier,Q277738,2579803643,source for date of death; source for place of birth; source for place of death
+2026-12-09T06:37:07Z,ndb,person,118518437,Q62752,2579803654,source for place of death; source for religion; occupation; source for child
+2026-12-09T06:37:08Z,oebl,person,P/Pittner_Wilhelm_1825_1901,Q60819983,2579803666,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:37:09Z,wgw,person,47818,Q110071086,2579803682,place of birth; place of death; source for occupation
+2026-12-09T06:37:10Z,hessbio,person,2787,Q1040075,2579803700,source for place of birth; source for place of death; source for occupation; religion; source for child; child
+2026-12-09T06:37:11Z,saebi,person,4099,Q66284,2579803715,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:12Z,bpn,person,31001340,Q124705521,2579803733,source for date of birth; source for date of death; source for place of birth
+2026-12-09T06:37:13Z,dodis,person,P335,Q59843752,2579803748,source for date of birth; place of birth (more precise); source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:14Z,lex,person,Jean-Marie_Gleize,Q3167679,2579803766,source for date of birth
+2026-12-09T06:37:14Z,ndb,person,118518461,Q128297,,no change
+2026-12-09T06:37:15Z,oebl,person,P/Pittoni_Valentino_1872_1933,Q15980426,2579803782,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:15Z,wgw,person,47820,Q111568992,,no change
+2026-12-09T06:37:16Z,hessbio,person,2788,Q26707883,2579803799,source for date of birth; source for date of death; source for place of death; source for occupation; religion; source for child; child
+2026-12-09T06:37:17Z,saebi,person,410,Q5568327,2579803815,source for place of death; source for occupation; occupation
+2026-12-09T06:37:17Z,bpn,person,31001915,Q384488,,no change
+2026-12-09T06:37:18Z,dodis,person,P33502,Q691905,2579803828,source for date of birth; source for date of death
+2026-12-09T06:37:19Z,lex,person,Jean-Marie_Gustave_Le_Clézio,Q42037,2579803845,source for date of birth; source for place of birth
+2026-12-09T06:37:20Z,ndb,person,11851847X,Q1446433,2579803860,source for date of death; source for place of death; source for religion; occupation; source for occupation
+2026-12-09T06:37:21Z,oebl,person,P/Pitzer_Martin_1803_1877,Q60819984,2579803877,source for place of death; source for occupation
+2026-12-09T06:37:21Z,wgw,person,47821,Q107022724,,no change
+2026-12-09T06:37:22Z,hessbio,person,2789,Q1793014,2579803898,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; source for father; sibling
+2026-12-09T06:37:23Z,saebi,person,4100,Q90798,2579803917,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:24Z,bpn,person,31005952,Q19754732,2579803937,source for place of birth; source for place of death
+2026-12-09T06:37:25Z,dodis,person,P33505,Q959708,2579803949,source for date of birth; source for date of death
+2026-12-09T06:37:26Z,lex,person,Jean-Marie_Le_Pen,Q7177,2579803967,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:37:27Z,ndb,person,118518569,Q64361,2579803981,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for child; child
+2026-12-09T06:37:28Z,oebl,person,P/Pitzinger_Franz_1858_1933,Q22019248,2579803995,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-09T06:37:29Z,wgw,person,47822,Q15821752,2579804013,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:37:30Z,hessbio,person,2790,Q1504198,2579804029,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion
+2026-12-09T06:37:31Z,saebi,person,4101,Q21543790,2579804044,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:32Z,bpn,person,31007342,Q4062842,2579804062,source for place of death
+2026-12-09T06:37:33Z,dodis,person,P33506,Q1459088,2579804075,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:37:33Z,lex,person,Jean-Marie_Leclair,Q348875,,no change
+2026-12-09T06:37:34Z,ndb,person,118518607,Q965102,2579804091,source for occupation
+2026-12-09T06:37:35Z,oebl,person,P/Piuariu-Molnar_Ioan_1749_1815,Q138063,2579804108,source for date of death; source for place of death; source for occupation
+2026-12-09T06:37:35Z,wgw,person,47823,Q111579794,,no change
+2026-12-09T06:38:16Z,hessbio,person,2791,Q94787319,2579804531,source for place of birth; occupation; religion
+2026-12-09T06:38:17Z,saebi,person,4102,Q38782570,2579804540,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:38:17Z,bpn,person,31012124,Q2056667,,no change
+2026-12-09T06:38:19Z,dodis,person,P33513,Q2602696,2579804550,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; source for sibling
+2026-12-09T06:38:20Z,lex,person,Jean-Marie_Lehn,Q107690,2579804563,source for date of birth
+2026-12-09T06:38:21Z,ndb,person,118518658,Q45245,2579804571,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for child
+2026-12-09T06:38:21Z,oebl,person,P/Piva_Giovanni_1798_1855,Q60819987,2579804580,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:38:22Z,wgw,person,47824,Q1733195,2579804592,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:38:23Z,hessbio,person,2792,Q88461717,2579804605,source for place of birth; source for place of death; source for occupation; occupation; religion
+2026-12-09T06:38:24Z,saebi,person,4103,Q21129937,2579804618,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-09T06:38:25Z,bpn,person,31013811,Q15967785,2579804631,source for place of birth
+2026-12-09T06:38:26Z,dodis,person,P33519,Q3056971,2579804647,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:38:28Z,lex,person,Jean-Marie_Straub,Q20747245,2579804666,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:38:28Z,ndb,person,118518666,Q1425007,2579804683,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for sibling
+2026-12-09T06:38:29Z,oebl,person,P/Pivko_Ljudevit_1880_1937,Q16746717,2579804702,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:38:29Z,wgw,person,47825,Q111569046,,no change
+2026-12-09T06:38:31Z,hessbio,person,2793,Q311231,2579804721,source for date of death; source for place of death; source for occupation; source for religion
+2026-12-09T06:38:32Z,saebi,person,4105,Q66165,2579804737,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:38:33Z,bpn,person,31014994,Q3161788,2579804758,source for date of birth; source for date of death; source for place of birth
+2026-12-09T06:38:34Z,dodis,person,P33524,Q317957,2579804780,source for date of birth; source for date of death
+2026-12-09T06:38:34Z,lex,person,Jean-Michel_Alberola,Q3167928,,no change
+2026-12-09T06:38:34Z,ndb,person,118518704,Q69559,2579804794,source for date of birth; source for date of death; source for place of death; religion; source for occupation; sibling; source for sibling
+2026-12-09T06:38:36Z,oebl,person,P/Pivoda_Frantisek_1824_1898,Q12017414,2579804819,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:38:36Z,wgw,person,47826,Q56825781,2579804829,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:38:37Z,hessbio,person,2794,Q48706967,2579804847,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation; source for father
+2026-12-09T06:38:38Z,saebi,person,4106,Q1504385,2579804861,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-09T06:38:39Z,bpn,person,31016031,Q2325378,2579804879,place of birth; place of death
+2026-12-09T06:38:41Z,dodis,person,P33527,Q78278,2579804889,source for date of birth; source for date of death
+2026-12-09T06:38:41Z,lex,person,Jean-Michel_Atlan,Q689646,,no change
+2026-12-09T06:38:42Z,ndb,person,118518755,Q57129,2579804899,source for date of birth; source for occupation; source for sibling
+2026-12-09T06:38:43Z,oebl,person,P/Pixis_Friedrich-Wilhelm_1785_1842,Q1463154,2579804912,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-09T06:38:43Z,wgw,person,47827,Q111579853,,no change
+2026-12-09T06:38:44Z,hessbio,person,2796,Q64049,2579804921,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-09T06:38:44Z,saebi,person,4107,Q55127304,2579804932,place of birth; place of death; occupation
+2026-12-09T06:38:44Z,bpn,person,31018882,Q363992,,no change
+2026-12-09T06:38:45Z,dodis,person,P33530,Q16146170,2579804949,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:38:45Z,lex,person,Jean-Michel_Basquiat,Q155407,,no change
+2026-12-09T06:38:47Z,ndb,person,118518771,Q315803,2579804965,source for place of death; religion; source for occupation
+2026-12-09T06:38:47Z,oebl,person,P/Pixis_Theodor_1831_1856,Q16334240,2579804976,source for date of birth; source for place of birth; place of death; source for occupation; occupation
+2026-12-09T06:38:48Z,wgw,person,47828,Q1584792,2579804992,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:38:50Z,hessbio,person,2797,Q68381,2579805013,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; source for child
+2026-12-09T06:38:51Z,saebi,person,4108,Q379571,2579805026,source for place of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:38:51Z,bpn,person,31028289,Q114245581,2579805042,place of birth; place of death
+2026-12-09T06:38:53Z,dodis,person,P33535,Q297190,2579805062,source for date of birth; source for date of death; source for occupation
+2026-12-09T06:38:54Z,lex,person,Jean-Michel_Charlier,Q715206,2579805078,source for date of birth; source for date of death; source for place of birth
+2026-12-09T06:38:55Z,ndb,person,118518836,Q44624,2579805096,source for date of birth; source for place of death; source for religion
+2026-12-09T06:38:55Z,oebl,person,P/Pizzamano_Josef_1809_1860,Q61198161,2579805114,source for occupation
+2026-12-09T06:38:56Z,wgw,person,47829,Q1725557,2579805133,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:38:57Z,hessbio,person,2798,Q131768904,2579805145,source for place of death; source for occupation; religion
+2026-12-09T06:38:59Z,saebi,person,411,Q77472,2579805159,source for place of birth; source for place of death; occupation; source for occupation
+2026-12-09T06:39:07Z,bpn,person,31029496,Q108873112,2579805237,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:39:07Z,dodis,person,P33536,Q116785,,no change
+2026-12-09T06:39:09Z,lex,person,Jean-Michel_Jarre,Q104326,2579805248,source for date of birth
+2026-12-09T06:39:10Z,ndb,person,118518887,Q76420,2579805259,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; occupation
+2026-12-09T06:39:10Z,oebl,person,P/Pizzighelli_Giuseppe_1849_1912,Q59489735,2579805263,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:39:11Z,wgw,person,47830,Q1281276,2579805273,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:39:12Z,hessbio,person,2800,Q94799357,2579805280,source for date of death; religion; source for child
+2026-12-09T06:39:13Z,saebi,person,4110,Q697259,2579805290,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:39:15Z,bpn,person,31037793,Q20962997,2579805307,source for place of death
+2026-12-09T06:39:15Z,dodis,person,P33538,Q78062470,,no change
+2026-12-09T06:39:15Z,lex,person,Jean-Michel_Moreau,Q321972,,no change
+2026-12-09T06:39:16Z,ndb,person,118518968,Q1368362,2579805317,source for occupation
+2026-12-09T06:39:17Z,oebl,person,P/Pizzini-Daltofonte_Antonio_1834_1898,Q60819988,2579805328,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:39:18Z,wgw,person,47831,Q1944783,2579805339,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:39:19Z,hessbio,person,2801,Q45094719,2579805348,source for occupation; religion; source for child
+2026-12-09T06:39:20Z,saebi,person,4111,Q68815,2579805359,source for occupation
+2026-12-09T06:39:21Z,bpn,person,31040310,Q655190,2579805370,source for place of death
+2026-12-09T06:39:22Z,dodis,person,P33540,Q160852,2579805382,source for date of death
+2026-12-09T06:39:23Z,lex,person,Jean-Paul_Belmondo,Q106255,2579805393,source for date of birth; source for date of death
+2026-12-09T06:39:24Z,ndb,person,11851900X,Q10873,2579805401,occupation
+2026-12-09T06:39:25Z,oebl,person,P/Placek_Boleslav_1846_1908,Q15119808,2579805409,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:39:25Z,wgw,person,47832,Q59653177,2579805418,source for date of birth; place of birth; source for occupation
+2026-12-09T06:39:27Z,hessbio,person,2802,Q45045781,2579805429,source for place of death; occupation; religion
+2026-12-09T06:39:28Z,saebi,person,4112,Q19859349,2579805442,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:39:29Z,bpn,person,31043336,Q41302286,2579805455,source for place of birth
+2026-12-09T06:39:30Z,dodis,person,P33544,Q333749,2579805475,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:39:30Z,lex,person,Jean-Paul_Bignon,Q3168368,,no change
+2026-12-09T06:39:31Z,ndb,person,118519298,Q819197,2579805485,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for sibling
+2026-12-09T06:39:32Z,oebl,person,P/Placek_Frantisek_1809_1888,Q12017415,2579805491,source for date of birth; source for date of death; source for occupation
+2026-12-09T06:39:33Z,wgw,person,47833,Q1601091,2579805504,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-09T06:39:34Z,hessbio,person,2803,Q1503835,2579805516,source for date of birth; source for date of death; occupation; religion; child
+2026-12-09T06:39:35Z,saebi,person,4113,Q139010187,2579805529,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-09T06:39:36Z,bpn,person,31043717,Q41312424,2579805545,source for place of birth
+2026-12-09T06:39:37Z,dodis,person,P33548,Q296083,2579805559,source for date of death
+2026-12-09T06:39:37Z,lex,person,Jean-Paul_Gaultier,Q242868,,no change
+2026-12-09T06:39:38Z,ndb,person,118519352,Q61987,2579805571,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-09T06:39:39Z,oebl,person,P/Plachutta_Josef_1827_1883,Q322818,2579805592,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-09T06:39:39Z,wgw,person,47834,Q107022763,,no change
+2026-12-09T06:39:40Z,hessbio,person,2804,Q1634900,2579805601,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion; father
+2026-12-09T06:39:41Z,saebi,person,4114,Q5240949,2579805617,place of death; source for occupation
+2026-12-09T06:39:42Z,bpn,person,31044064,Q41341890,2579805638,source for place of death
+2026-12-09T06:39:43Z,dodis,person,P33550,Q5775886,2579805661,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-09T06:39:44Z,lex,person,Jean-Paul_Marat,Q122290,2579805671,source for date of birth; source for date of death
+2026-12-09T06:39:44Z,ndb,person,118519468,Q66627,,no change
+2026-12-09T06:39:45Z,oebl,person,P/Plachy_Antonin_1760_1826,Q94506943,2579805682,source for date of birth; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-09T06:39:46Z,wgw,person,47835,Q1479644,2579805692,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:39:47Z,hessbio,person,2805,Q1335947,2579805707,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion; source for child; sibling
+2026-12-09T06:39:48Z,saebi,person,4115,Q55134170,2579805715,source for place of death; source for occupation
+2026-12-09T06:39:49Z,bpn,person,31046226,Q106685725,2579805728,source for date of birth; date of death (more precise)
+2026-12-09T06:39:50Z,dodis,person,P33553,Q21514502,2579805739,date of birth (more precise); date of death (more precise); place of death
+2026-12-09T06:39:59Z,lex,person,Jean-Paul_Riopelle,Q708544,2579805863,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-09T06:40:00Z,ndb,person,118519522,Q57188,2579805880,source for date of birth; source for date of death; religion; source for occupation
+2026-12-09T06:40:01Z,oebl,person,P/Plachy_Vaclav_1785_1858,Q55858918,2579805894,source for occupation; occupation
+2026-12-09T06:40:01Z,wgw,person,47836,Q111580116,,no change
+2026-12-09T06:40:01Z,hessbio,person,2806,Q24040044,2579805906,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; source for child; sibling
+2026-12-09T06:40:02Z,saebi,person,4116,Q111128,2579805924,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-09T06:40:04Z,bpn,person,31048545,Q21288845,2579805943,source for place of birth
+2026-12-09T06:40:04Z,dodis,person,P33555,Q21094833,2579805953,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:40:06Z,lex,person,Jean-Paul_Sartre,Q9364,2579805975,source for date of birth; source for date of death
+2026-12-09T06:40:06Z,ndb,person,118519565,Q919119,2579805984,source for date of birth; source for date of death; occupation
+2026-12-09T06:40:07Z,oebl,person,P/Plaichinger_Karl_1880_1922,Q60819990,2579805997,source for place of birth; source for occupation
+2026-12-09T06:40:08Z,wgw,person,47837,Q22680223,2579806012,source for date of birth; source for occupation
+2026-12-09T06:40:09Z,hessbio,person,2807,Q2156735,2579806027,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; source for father; sibling
+2026-12-09T06:40:10Z,saebi,person,4117,Q1408608,2579806038,source for place of birth; source for place of death; occupation
+2026-12-09T06:40:11Z,bpn,person,31049229,Q2238690,2579806050,source for place of birth
+2026-12-09T06:40:13Z,dodis,person,P33558,Q35686,2579806068,source for date of birth; source for date of death
+2026-12-09T06:40:14Z,lex,person,Jean-Philippe_Rameau,Q1145,2579806079,source for date of death; source for place of birth; source for place of death
+2026-12-09T06:40:15Z,ndb,person,118519891,Q60625,2579806093,source for date of birth; source for date of death; source for place of death; religion; occupation; source for occupation
+2026-12-09T06:40:15Z,oebl,person,P/Plaichinger_Mathilde_1868_1939,Q19609752,2579806107,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-09T06:40:16Z,wgw,person,47839,Q1583874,2579806122,source for date of birth; source for place of birth; occupation
+2026-12-09T06:40:17Z,hessbio,person,2808,Q77415704,2579806134,source for date of birth; source for occupation; sibling
+2026-12-09T06:40:18Z,saebi,person,4118,Q1336988,2579806148,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:40:19Z,bpn,person,31054138,Q2198761,2579806160,source for place of birth; source for place of death
+2026-12-09T06:40:21Z,dodis,person,P33562,Q15713927,2579806179,source for date of birth; source for date of death; source for occupation; source for child
+2026-12-09T06:40:22Z,lex,person,Jean-Philippe_Toussaint,Q430204,2579806189,source for date of birth; source for place of birth
+2026-12-09T06:40:23Z,ndb,person,118520040,Q154782,2579806203,date of baptism; source for date of death; source for place of death; source for occupation
+2026-12-09T06:40:23Z,oebl,person,P/Plakolm_Johann_1827_1896,Q60819992,2579806213,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:40:24Z,wgw,person,47840,Q1713431,2579806227,source for date of birth; source for place of birth; occupation
+2026-12-09T06:40:25Z,hessbio,person,2809,Q133289104,2579806248,source for place of birth; source for place of death; occupation; religion
+2026-12-09T06:40:26Z,saebi,person,4119,Q98226,2579806256,source for place of birth; source for place of death; source for occupation
+2026-12-09T06:40:28Z,bpn,person,31054394,Q1682227,2579806269,source for place of birth; source for place of death
+2026-12-09T06:40:28Z,dodis,person,P33564,Q661989,2579806279,source for date of birth; source for date of death; source for place of death
+2026-12-09T06:40:28Z,lex,person,Jean-Pierre_Abel_Rémusat,Q716743,,no change
+2026-12-09T06:40:28Z,ndb,person,118520458,Q334796,,no change
+2026-12-09T06:40:29Z,oebl,person,P/Plancic_Juraj_1899_1930,Q13566208,2579806289,source for date of death; source for place of death; source for occupation
+2026-12-09T06:40:29Z,wgw,person,47841,Q111579926,,no change
+2026-12-09T06:40:30Z,hessbio,person,2810,Q131768762,2579806298,source for date of birth; source for place of birth; source for date of death; source for occupation; religion; sibling
+2026-12-09T06:40:31Z,saebi,person,412,Q835233,2579806309,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:40:32Z,bpn,person,31060284,Q2475343,2579806318,source for place of birth; place of death
+2026-12-09T06:40:33Z,dodis,person,P33565,Q5806775,2579806326,source for date of birth; source for date of death; source for place of death
+2026-12-09T06:40:35Z,lex,person,Jean-Pierre_Chevènement,Q736502,2579806340,source for date of birth
+2026-12-09T06:40:35Z,ndb,person,118520490,Q213579,2579806350,source for date of birth; source for date of death; religion; source for occupation; source for father
+2026-12-09T06:40:36Z,oebl,person,P/Planck-Planckburg_Franz_1772_1844,Q94529007,2579806360,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-09T06:40:37Z,wgw,person,47844,Q110415410,2579806372,source for occupation
+2026-12-09T06:40:38Z,hessbio,person,2812,Q55675554,2579806384,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for child
+2026-12-09T06:40:39Z,saebi,person,4120,Q55127085,2579806398,source for place of birth; place of death; source for occupation
+2026-12-09T06:40:41Z,bpn,person,31063987,Q27651951,2579806415,source for place of birth; source for place of death
+2026-12-09T06:40:41Z,dodis,person,P33566,Q1360855,2579806424,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-09T06:40:41Z,lex,person,Jean-Pierre_Dardenne,Q13455488,,no change
+2026-12-09T06:40:43Z,ndb,person,118520512,Q696720,2579806435,source for date of birth; source for date of death; source for place of death; religion; source for occupation; occupation; source for sibling; source for child
+2026-12-09T06:41:02Z,oebl,person,P/Planck-Planckburg_Karl-Franz_1833_1880,Q1037838,2579806635,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:03Z,wgw,person,4786,Q1446344,2579806647,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:41:04Z,hessbio,person,2813,Q135399393,2579806664,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:41:05Z,saebi,person,4121,Q1731049,2579806684,source for date of birth; source for place of birth; source for date of death
+2026-12-09T06:41:05Z,bpn,person,31074804,Q76267356,,no change
+2026-12-09T06:41:06Z,dodis,person,P33567,Q1698763,2579806698,source for date of birth; source for date of death
+2026-12-09T06:41:06Z,lex,person,Jean-Pierre_Jeunet,Q217324,,no change
+2026-12-09T06:41:07Z,ndb,person,118520555,Q77925,2579806713,source for place of death; religion; source for occupation
+2026-12-09T06:41:08Z,oebl,person,P/Planckh_Viktor_1904_1941,Q39158988,2579806727,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:09Z,wgw,person,47896,Q1997291,2579806744,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:41:10Z,hessbio,person,2814,Q94879478,2579806760,source for date of birth; source for date of death; source for place of death; religion; source for child
+2026-12-09T06:41:11Z,saebi,person,4122,Q1458262,2579806778,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-09T06:41:11Z,bpn,person,31075267,Q550850,,no change
+2026-12-09T06:41:12Z,dodis,person,P33568,Q214484,2579806795,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-09T06:41:12Z,lex,person,Jean-Pierre_Léaud,Q295834,,no change
+2026-12-09T06:41:13Z,ndb,person,118520636,Q298265,2579806810,religion
+2026-12-09T06:41:14Z,oebl,person,P/Plank_Beda_1741_1830,Q813791,2579806828,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-09T06:41:15Z,wgw,person,47898,Q15810317,2579806840,source for date of birth; source for place of birth; source for date of death; occupation; source for occupation
+2026-12-09T06:41:16Z,hessbio,person,2815,Q1369218,2579806857,source for date of birth; source for date of death; source for place of death; source for occupation; occupation; source for religion; source for spouse; source for child
+2026-12-09T06:41:17Z,saebi,person,4123,Q28045254,2579806870,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:41:18Z,bpn,person,31078832,Q29560072,2579806882,source for place of birth; source for place of death
+2026-12-09T06:41:18Z,dodis,person,P33580,Q380783,,no change
+2026-12-09T06:41:18Z,lex,person,Jean-Pierre_Melville,Q168693,,no change
+2026-12-09T06:41:19Z,ndb,person,118520679,Q58795,2579806901,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:20Z,oebl,person,P/Plank_Josef_1815_1901,Q28605814,2579806913,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:21Z,wgw,person,4792,Q52222588,2579806926,source for date of death; source for place of death; occupation; source for occupation
+2026-12-09T06:41:22Z,hessbio,person,2816,Q55893163,2579806939,source for place of birth; source for date of death; source for place of death; source for occupation; source for father; source for child
+2026-12-09T06:41:23Z,saebi,person,4124,Q98630,2579806951,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:23Z,bpn,person,31081950,Q1961152,,no change
+2026-12-09T06:41:24Z,dodis,person,P33585,Q549462,2579806965,source for date of birth; source for date of death
+2026-12-09T06:41:25Z,lex,person,Jean-Pierre_Raffarin,Q63263,2579806984,source for date of birth
+2026-12-09T06:41:26Z,ndb,person,118520695,Q66602,2579806997,source for date of birth; religion; source for child
+2026-12-09T06:41:27Z,oebl,person,P/Plankensteiner_Arnold_1824_1878,Q20057001,2579807011,source for date of birth; source for date of death; source for occupation
+2026-12-09T06:41:28Z,wgw,person,47924,Q1694264,2579807029,source for date of birth; source for place of birth; source for occupation
+2026-12-09T06:41:29Z,hessbio,person,2817,Q131768135,2579807043,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; source for child
+2026-12-09T06:41:30Z,saebi,person,4125,Q2717087,2579807060,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-09T06:41:31Z,bpn,person,31082535,Q1921272,2579807081,source for place of birth; source for place of death
+2026-12-09T06:41:32Z,dodis,person,P33592,Q54911781,2579807101,source for date of birth; source for date of death
+2026-12-09T06:41:33Z,lex,person,Jean-Pierre_Rampal,Q186359,2579807118,source for date of birth; source for date of death
+2026-12-09T06:41:34Z,ndb,person,118520709,Q76491,2579807132,source for place of death; source for religion; occupation
+2026-12-09T06:41:35Z,oebl,person,P/Planner-Plann_Julius_1827_1881,Q60819994,2579807144,source for place of death; source for occupation
+2026-12-09T06:41:36Z,wgw,person,47930,Q2392770,2579807152,source for date of birth; source for place of birth; occupation; source for occupation
+2026-12-09T06:41:37Z,hessbio,person,2818,Q135410568,2579807163,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; source for father
+2026-12-09T06:41:38Z,saebi,person,4126,Q84744,2579807175,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-09T06:41:39Z,bpn,person,31083157,Q112970004,2579807185,place of birth
+2026-12-09T06:41:39Z,dodis,person,P33596,Q16832486,,no change
+2026-12-09T06:41:40Z,lex,person,Jean-Pierre_Rousselot,Q3100128,2579807198,other names
+2026-12-09T06:41:41Z,ndb,person,118520881,Q698321,2579807208,source for date of death; source for place of death; religion; source for occupation
+2026-12-09T06:41:42Z,oebl,person,P/Plantan_Ivan_1853_1920,Q17166553,2579807218,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-09T06:41:43Z,wgw,person,47947,Q60644,2579807231,source for date of birth; source for date of death; source for occupation
