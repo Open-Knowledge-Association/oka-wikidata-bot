@@ -29,7 +29,9 @@ only in these ways:
   already marks such identifiers, and the current identifier is added;
 - the bot's own mistakes are corrected, and each correction is logged. For example, 139 items it had created on the
   Swiss border got the neighbouring country and a "… on the border between Switzerland and X" description
-  ([corrections.csv](corrections.csv)).
+  ([corrections.csv](corrections.csv)). Until 5 December 2026 tasks 2 and 3 compared an entry only with statements
+  of normal or preferred rank, so a value that editors had deprecated could come back beside the deprecated one; the
+  bot removed those statements of its own on 67 items ([deprecated_dupes.csv](deprecated_dupes.csv)).
 
 The code was written with the help of an AI coding assistant (Claude). The bot itself uses no AI: every edit
 follows the fixed rules below.
@@ -161,7 +163,10 @@ and headquarters. For places: municipality number, demonym, area, administrative
 
 **Edits.** One per item. A fact is added only when the item has no value for it; an equal value gets the entry as a
 source; a different value is left alone and the case is listed in
-[dictionary_left_alone.csv](dictionary_left_alone.csv) for review. Where SNL has renamed an entry (or moved an NKL
+[dictionary_left_alone.csv](dictionary_left_alone.csv) for review. A value that the item has with deprecated rank is
+never added again, whatever the source says: deprecating a value is how editors mark it wrong. Two kinds of
+deprecation do not count, because they say nothing against the value: *duplicate entry*, and a *redirect* or
+*withdrawn identifier* on the entry's own identifier, which the bot has just read at that address. Where SNL has renamed an entry (or moved an NKL
 entry to snl.no), its old address redirects: the entry is read at the new address, the item's old identifier is kept
 with deprecated rank (*reason: redirect*) and the current one is added.
 
