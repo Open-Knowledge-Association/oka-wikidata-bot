@@ -215,10 +215,18 @@ def fetch(site, ids):
 
 def submit(site, params, summary, request=REQUEST2):
     from pywikibot.data import api
+    from pywikibot.exceptions import MaxlagTimeoutError
     from common import edit_slot
-    edit_slot()                                    # at most 60 edits a minute across all of the bot's jobs
-    return api.Request(site=site, parameters=dict(params, token=site.tokens["csrf"],
-                                                  summary=f"{summary} ({request})")).submit()
+    for attempt in range(12):                      # Wikidata can ask bots to wait for hours: wait, then try the same edit
+        edit_slot()                                # at most 60 edits a minute across all of the bot's jobs
+        try:
+            return api.Request(site=site, parameters=dict(params, token=site.tokens["csrf"],
+                                                          summary=f"{summary} ({request})")).submit()
+        except MaxlagTimeoutError:
+            if attempt == 11:
+                raise
+            out("Wikidata still asks bots to wait (maxlag); trying the same edit again in 10 minutes")
+            time.sleep(600)
 
 
 def revid(r):
