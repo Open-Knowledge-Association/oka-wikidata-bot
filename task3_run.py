@@ -357,7 +357,11 @@ def run():
         todo = [x for group in zip_longest(*by_work) for x in group if x]            # do starts, the works in turn
         if not todo:
             if all(w in works for w in s.WORKS3):
-                break
+                # The run is a continuous job (Toolforge starts it again when a node restarts: task3-run-11 vanished
+                # that way on 9 December 2026), which would also start it again after a normal end: wait instead.
+                d.out("Every entry of every work is done; waiting until the job is deleted.")
+                while True:
+                    time.sleep(86400)
             time.sleep(900)                   # works still crawling, planning or waiting to be looked at
             continue
         d.out(f"{len(todo)} entries to do ({', '.join(works)})")
