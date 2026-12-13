@@ -17,9 +17,9 @@ Every statement the bot adds or confirms cites its source (*stated in*, the entr
 and *retrieved*). The bot logs in with a [bot password](https://www.mediawiki.org/wiki/Manual:Bot_passwords) read
 from the environment. Its [user page](https://www.wikidata.org/wiki/User:OKA_bot) shows what each task has done.
 
-**What the bot changes.** It adds statements, sources, labels, aliases and new items. It does not remove other
-editors' statements, and does not change existing labels, descriptions or classes. Existing statements are changed
-only in these ways:
+**What the bot changes.** It adds statements, sources, labels, aliases and new items. In its automatic tasks, it
+does not remove other editors' statements, and does not change existing labels, descriptions or classes. Existing
+statements are changed only in these ways:
 
 - a source is added to a statement that has the same value;
 - a position saved long ago without a precision, which Wikidata no longer accepts, gets the precision its digits
@@ -33,7 +33,14 @@ only in these ways:
   of normal or preferred rank, so a value that editors had deprecated could come back beside the deprecated one; the
   bot removed those statements of its own on 67 items ([deprecated_dupes.csv](deprecated_dupes.csv)).
 
-The code was written with the help of an AI coding assistant (Claude). The bot itself uses no AI: every edit
+**One-off edits.** Besides the tasks, the operator uses the bot for one-off edits found while translating HDS
+articles into English ([ops.py](ops.py), each logged with its reason in [hds_edits.csv](hds_edits.csv)): links to
+the new articles, merges of duplicates, HDS facts and sources, and fixes of plain errors (an ID on the wrong item, a
+namesake's data, a baptism entered as a birth, a description that only gives dates). These edits are prepared with
+an AI assistant and approved by the operator; deleting another editor's data is approved one case at a time. When
+sources disagree, the tasks' rule applies: the other value stays, and the better-sourced one gets preferred rank.
+
+The code was written with the help of an AI coding assistant (Claude). The tasks themselves use no AI: every edit
 follows the fixed rules below.
 
 ## Task 1: geographic features from swisstopo
