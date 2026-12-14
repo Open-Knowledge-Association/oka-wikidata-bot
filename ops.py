@@ -14,7 +14,7 @@ FILE.json is a list of operations, each with "op", "summary" and the fields belo
                                                    (source: a dataset item cited with P248 + P813)
     remove_claim         id, prop, value           remove the one statement with that value
     reference            id, prop, value, hds      add an HDS reference to the one statement with that value
-    qualifier            id, prop, value, qualifier, old, new   change one qualifier value
+    qualifier            id, prop, value, qualifier, old?, new  change one qualifier value (no old: add one)
     calendar             id, prop, value, calendar ("julian"/"gregorian")   the calendar model of one date
     sitelink             id, site, title, expect?  set it; changing or removing ("") an existing one needs expect
     merge                from, to                  merge, then make sure the old item redirects
@@ -22,7 +22,7 @@ FILE.json is a list of operations, each with "op", "summary" and the fields belo
                                                    English label (request: the approval its summary links)
     raw                  params                    any other API write (no check: avoid)
 A value is {"item": "Q1"}, {"string": "x"}, {"commons": "File name.jpg"}, {"time": "+2004-01-01T00:00:00Z",
-"precision": 11} or {"coord": [47.5311, 9.1233], "precision": 0.0001}. "hds" is an HDS article number such as "000832": the statement is cited to the HDS (P248 Q642074,
+"precision": 11, "calendar": "julian" or "gregorian"; default Julian before 1583} or {"coord": [47.5311, 9.1233], "precision": 0.0001}. "hds" is an HDS article number such as "000832": the statement is cited to the HDS (P248 Q642074,
 P902, P813). An operation that is already done is skipped; one whose item differs from what it expects is refused.
 Saved edits are not flagged as bot edits and are logged in hds_edits.csv."""
 import csv
@@ -35,6 +35,8 @@ import urllib.parse
 from common import ROOT, curl_json, entity, ref_json, out, bot_site
 
 HDS = "Q642074"
+CALENDARS = {"julian": "http://www.wikidata.org/entity/Q1985786",
+             "gregorian": "http://www.wikidata.org/entity/Q1985727"}
 REQUEST2 = "[[Wikidata:Requests for permissions/Bot/OKA bot 2|OKA bot 2]]"
 LOG = ROOT / "hds_edits.csv"
 API = "https://www.wikidata.org/w/api.php"
@@ -47,10 +49,12 @@ def dv(v):
         return {"type": "wikibase-entityid", "value": entity(v["item"])}
     if "string" in v or "commons" in v:
         return {"type": "string", "value": v.get("string", v.get("commons"))}
-    if "time" in v:
+    if "time" in v:                                # Julian before 1583 (Help:Dates), unless "calendar" says otherwise
+        year = -1 if v["time"].startswith("-") else int(v["time"][1:].split("-")[0])
+        cal = v.get("calendar") or ("julian" if year < 1583 else "gregorian")
         return {"type": "time", "value": {"time": v["time"], "timezone": 0, "before": 0, "after": 0,
                                           "precision": v.get("precision", 11),
-                                          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"}}
+                                          "calendarmodel": CALENDARS[cal]}}
     if "coord" in v:
         return {"type": "globecoordinate", "value": {"latitude": v["coord"][0], "longitude": v["coord"][1], "altitude": None,
                                                      "precision": v.get("precision", 0.0001),
@@ -165,6 +169,10 @@ def plan(op, ents, today):
         qs = c.get("qualifiers", {}).get(op["qualifier"], [])
         if any(same(q, op["new"]) for q in qs):
             return None, "already"
+        if op.get("old") is None:                  # add a qualifier (only to the bot's own statements: see README)
+            return dict(base, action="wbsetqualifier", claim=c["id"], property=op["qualifier"], snaktype="value",
+                        value=json.dumps(dv(op["new"])["value"])), \
+                f"{op['prop']} qualifier + {op['qualifier']} {json.dumps(op['new'])}"
         old = [q for q in qs if same(q, op["old"])]
         if len(old) != 1:
             return None, f"refused: {len(old)} qualifiers {op['qualifier']} {json.dumps(op['old'])}"
