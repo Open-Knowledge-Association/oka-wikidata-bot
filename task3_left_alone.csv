@@ -118196,3 +118196,479 @@ wgw,593,Q1731185,"Fürstenhofer, Karl",occupation 'Schlosser' not mapped
 dodis,P38456,Q106013,Eugen Mittwoch,place of birth 'Schrimm' not matched to one place item
 dodis,P38456,Q106013,Eugen Mittwoch,occupation Q901 not added: the item has the more precise Q1622272
 lex,Johan_Heinrich_Jung-Stilling,Q215845,Johan Heinrich Jung-Stilling,place of birth 'Grund im Siegerland' not matched to one place item
+oebl,R/Racchetti_Vincenzo_1777_1819,Q23831131,"Racchetti, Vincenzo","date of death: item has a different value, left alone"
+oebl,R/Racchetti_Vincenzo_1777_1819,Q23831131,"Racchetti, Vincenzo","place of birth: item has a different value, left alone"
+oebl,R/Racchetti_Vincenzo_1777_1819,Q23831131,"Racchetti, Vincenzo","place of death: item has a different value, left alone"
+wgw,5930,Q1687119,"Pauly, Rose",place of birth 'Eperjes' not matched to one place item
+wgw,5930,Q1687119,"Pauly, Rose","place of death: item has a different value, left alone"
+hessbio,3728,Q2007238,"Nassau-Weilburg, Louise* Isabella* Alexandrine Auguste Fürstin von","mother 'Reuß zu Greiz, Isabelle Auguste Prinzessin': entry 4612 is on no single item; not used"
+ndb,118558358,Q214620,Sylvester Jordan,place of birth 'Omes (Gemeinde Axams) bei Innsbruck' not matched to one place item
+ndb,118558358,Q214620,Sylvester Jordan,religion 'mehrkonfessionell' not used: not mapped
+hessbio,3729,Q20108430,"Nassau-Weilburg, Maria Polyxena Fürstin von",place of birth 'Burg Hardenburg' not matched to one place item
+hessbio,3729,Q20108430,"Nassau-Weilburg, Maria Polyxena Fürstin von",date of birth 1663-02-17 not used: calendar unclear before 1700 there
+saebi,875,Q55123190,"Buddeus, Johann Karl Immanuel",place of birth 'Bufleben bei Gotha' not matched to one place item
+dodis,P38461,Q94874226,Herbert Mueller,place of birth 'Gumbinnen' not matched to one place item
+ndb,118558390,Q152480,Joseph I.,"place of burial 'Wien, Kapuziner-Gruft' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,118558390,Q152480,Joseph I.,occupation 'Kaiser' not mapped
+ndb,118558390,Q152480,Joseph I.,date of birth 1678-07-26 not used: calendar unclear before 1700 there
+oebl,R/Rachmann_Wilhelm_1846_1916,Q55845830,"Rachmann, Wilhelm","place of death: item has a different value, left alone"
+wgw,5938,Q18411746,"Weidmann, Franz Karl","date of birth: item has a different value, left alone"
+hessbio,3730,Q6592667,"Nassau-Weilburg, Auguste Friederike Wilhelmine Fürstin von",date of birth: the item has 1699-08-17 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+saebi,876,Q27907493,"Buder, Christian Gottlieb",place of birth 'Kittlitz/ Oberlausitz' not matched to one place item
+saebi,876,Q27907493,"Buder, Christian Gottlieb",date of birth: the item has 1693-10-29 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+bpn,33229696,Q20859198,Hendrikus Jacobus Kuiper,place of death 'Utrecht' not matched to one place item
+ndb,118558404,Q76555,Joseph II.,"place of death 'Wien, Hofburg' not matched to one place item"
+ndb,118558404,Q76555,Joseph II.,"place of burial 'Wien, Kapuzinergruft' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,118558404,Q76555,Joseph II.,occupation 'Kaiser' not mapped
+oebl,R/Raciborski_Aleksander_1845_1920,Q60820346,"Raciborski, Aleksander","place of birth 'Czernelica, Bez. Horodenka, Galizien (Černelycja, obl. Ivano-Frankivs'k, Ukraine)' not matched to one place item"
+oebl,R/Raciborski_Aleksander_1845_1920,Q60820346,"Raciborski, Aleksander","place of death 'Lemberg, Polen (Ľviv, Ukraine)' not matched to one place item"
+hessbio,3731,Q256638,"Nassau-Weilburg, Caroline Fürstin von","child 'Wied-Runkel, Karoline* Luise Friederike Fürstin von, geb. Prinzessin von Nassau-Weilburg': entry 24310 is on no single item; not used"
+hessbio,3731,Q256638,"Nassau-Weilburg, Caroline Fürstin von","date of birth: item has a different value, left alone"
+saebi,877,Q324069,"Buffardin, Pierre-Gabriel (Pierre Gabriel)",date of birth: the item has 1689-00-00 with deprecated rank (marked wrong); not added again
+ndb,118558528,Q1345599,Leo Jud,place of birth 'Gemar (Elsaß)' not matched to one place item
+ndb,118558528,Q1345599,Leo Jud,religion 'mehrkonfessionell' not used: not mapped
+ndb,118558528,Q1345599,Leo Jud,occupation 'Zürcher Reformator' not mapped
+oebl,R/Raciborski_Marian_1863_1917,Q3045640,"Raciborski, Marian","place of birth 'Brzostowa b. Opatów, ? (?, Polen)' not matched to one place item"
+oebl,R/Raciborski_Marian_1863_1917,Q3045640,"Raciborski, Marian","date of death: item has a different value, left alone"
+wgw,5941,Q32216081,"Weidt, Lucie","place of birth 'Troppau, Österreichisch-Schlesien (Opava, Tschechien)' not matched to one place item"
+wgw,5941,Q32216081,"Weidt, Lucie","date of death: item has a different value, left alone"
+hessbio,3734,Q509051,"Nassau-Weilburg, Friedrich Graf von","spouse 'Sayn-Wittgenstein-Homburg, Christiane Elisabeth Gräfin von': entry 3733 is on no single item; not used"
+hessbio,3734,Q509051,"Nassau-Weilburg, Friedrich Graf von","date of birth: item and entry give the same day in the Julian and the Gregorian calendar, one of them without saying so; left alone"
+hessbio,3734,Q509051,"Nassau-Weilburg, Friedrich Graf von",date of death 1675-09-19 not used: calendar unclear before 1700 there
+hessbio,3734,Q509051,"Nassau-Weilburg, Friedrich Graf von","mother: item has a different value, left alone"
+saebi,878,Q77260,"Bugenhagen (gen. Dr. Pomeranus, Pommer), Johannes",place of death 'Wittenberg' not matched to one place item
+saebi,878,Q77260,"Bugenhagen (gen. Dr. Pomeranus, Pommer), Johannes",occupation 'Generalsuperintendent des Kurkreises' not mapped
+dodis,P3847,Q15621607,Johann Bossi,"child 'Bossi, Walter': Dodis P1139 is on no single item; not used"
+lex,Johan_Hoya,Q95359,Johan Hoya,date of death: the item has 1535-06-11 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,118558714,Q62953,Julius,occupation 'Herzog von Braunschweig-Lüneburg-Wolfenbüttel' not mapped
+ndb,118558714,Q62953,Julius,child 'Dorothea Auguste von Braunschweig-Lüneburg' (GND 136196160) is on no single item; not linked
+ndb,118558714,Q62953,Julius,date of death 1589-05-03 not used: calendar unclear before 1700 there
+ndb,118558714,Q62953,Julius,"religion: item has a different value, left alone"
+oebl,R/Racic_Josip_1885_1908,Q1266850,"Račić, Josip","date of death: item has a different value, left alone"
+wgw,59433,Q333072,"Cobden, Richard","place of birth 'Dunford Farm, near Midhurst, Sussex, England' not matched to one place item"
+hessbio,3735,Q186883,"Nassau-Weilburg, Ernst Kasimir Graf von",date of birth 1607-11-15 not used: calendar unclear before 1700 there
+hessbio,3735,Q186883,"Nassau-Weilburg, Ernst Kasimir Graf von",date of death 1655-04-26 not used: calendar unclear before 1700 there
+bpn,33239395,Q94888120,A. Weiss,"date of birth: item has a different value, left alone"
+bpn,33239395,Q94888120,A. Weiss,"date of death: item has a different value, left alone"
+dodis,P38479,Q105012,Gustav Neuring,"date of birth: item has a different value, left alone"
+ndb,118558749,Q41532,Carl Gustav Jung,place of birth 'Kesswil Kanton Thurgau (Schweiz)' not matched to one place item
+ndb,118558749,Q41532,Carl Gustav Jung,place of death 'Küsnacht Kanton Zürich' not matched to one place item
+ndb,118558749,Q41532,Carl Gustav Jung,"religion: item has a different value, left alone"
+hessbio,3736,Q26435113,"Kuhl, Johann Moritz*",occupation 'Kirchenrechner' not mapped
+hessbio,3736,Q26435113,"Kuhl, Johann Moritz*",occupation 'Turner' not mapped
+hessbio,3736,Q26435113,"Kuhl, Johann Moritz*",occupation 'Buchdruckereibesitzer' not mapped
+ndb,118558757,Q92471,Franz Jung,place of birth 'Neiße (Oberschlesien)' not matched to one place item
+wgw,59435,Q111578338,"Defris, Kurt",occupation 'Fußballer' not mapped
+wgw,59435,Q111578338,"Defris, Kurt",occupation 'Tischtennisspieler' not mapped
+hessbio,3738,Q55684778,"Kuhl, Johann Conrad",occupation 'Handelsmann' not mapped
+hessbio,3738,Q55684778,"Kuhl, Johann Conrad",occupation 'Hauptmann' not mapped
+hessbio,3738,Q55684778,"Kuhl, Johann Conrad",occupation 'Beigeordneter' not mapped
+saebi,880,Q1087100,"Bulaeus, Christophorus",date of birth 1602-11-04 not used: calendar unclear before 1700 there
+saebi,880,Q1087100,"Bulaeus, Christophorus",date of death 1677-09-08 not used: calendar unclear before 1700 there
+bpn,33246454,Q2512354,Gerard Nolst Trenité,place of birth 'Utrecht' not matched to one place item
+dodis,P38489,Q1906186,Rudolf Johan Hendrik Patijn,"child 'Patijn, Conny': Dodis P47049 is on no single item; not used"
+dodis,P38489,Q1906186,Rudolf Johan Hendrik Patijn,"date of death: item has a different value, left alone"
+ndb,118558838,Q71026,Joachim Jungius,date of birth '22.10./1.11.1587 Lübeck' not used: not an exact date
+ndb,118558838,Q71026,Joachim Jungius,date of death 'geändert aus: 3.10.1657 [d.' not used: not an exact date
+ndb,118558838,Q71026,Joachim Jungius,occupation 'Didaktiker' not mapped
+oebl,R/Racz_Karoly_1842_1925,Q25468072,"Rácz, Károly",date of death 'März 1925' not used: not a plain date
+oebl,R/Racz_Karoly_1842_1925,Q25468072,"Rácz, Károly","place of death 'Szapáryfalva, Kom. Krassó-Szörény (Banat) (Tipari, ?)' not matched to one place item"
+hessbio,3739,Q139005236,"Jäger, Markus* Andreas Philipp",occupation 'Obergerichtsrat' not mapped
+ndb,118558862,Q215845,Johann Heinrich Jung-Stilling,place of birth 'Grund bei Hilchenbach Kreis Siegen' not matched to one place item
+ndb,118558862,Q215845,Johann Heinrich Jung-Stilling,religion 'mehrkonfessionell' not used: not mapped
+ndb,118558862,Q215845,Johann Heinrich Jung-Stilling,occupation 'Kameralist' not mapped
+wgw,59526,Q83283323,"Lupac, Margaretha",occupation 'Angestellte' not mapped
+saebi,883,Q1730819,"Bülow, Karl Eduard von",place of birth 'Berg bei Eilenburg' not matched to one place item
+saebi,883,Q1730819,"Bülow, Karl Eduard von",place of death 'Schloss Oetlishausen/ Thurgau' not matched to one place item
+bpn,33247269,Q441439,Henriette Roland Holst-van der Schalk,place of birth 'Noordwijk' not matched to one place item
+dodis,P385,Q1367914,Eugen Dietschi,"child 'Dietschi, Peter': Dodis P17152 is on no single item; not used"
+lex,Johan_Jacobsen,Q3133876,Johan Jacobsen,"place of death 'Bispebjerg, København' not matched to one place item"
+ndb,118558986,Q61895,Ludwig Kaas,occupation 'Zentrumspolitiker' not mapped
+oebl,R/Raczynski_Jan-Rudolf_1865_1918,Q11718798,"Raczyński, Jan Rudolf","place of death 'Lemberg/Lwów, Galizien (Ľviv, Ukraine)' not matched to one place item"
+wgw,59530,Q111217748,"Heller, Alois",place of birth 'Wíen' not matched to one place item
+ndb,118559036,Q2149903,Richard Kabisch,place of birth 'Kemnitz bei Greifswald (Pommern)' not matched to one place item
+ndb,118559036,Q2149903,Richard Kabisch,place of death 'bei Bixschoote (Westflandern)' not matched to one place item
+ndb,118559036,Q2149903,Richard Kabisch,"religion: item has a different value, left alone"
+oebl,R/Rad_Jakob-Christof_1799_1871,Q85565,"Rad, Jakob Christof",occupation 'Fachschriftsteller' not mapped
+oebl,R/Rad_Jakob-Christof_1799_1871,Q85565,"Rad, Jakob Christof",GND ID 1027138055 was merged into 104379006; 104379006 given
+hessbio,3742,Q131768956,"Lyncker, Wilhelm",occupation 'Korrespondent' not mapped
+saebi,885,Q55127491,"Bülow, Burghart Heinrich Friedrich Adolf Otto von",place of birth 'Gut Kaarz bei Brüel' not matched to one place item
+saebi,885,Q55127491,"Bülow, Burghart Heinrich Friedrich Adolf Otto von",place of death 'k.A' not matched to one place item
+saebi,885,Q55127491,"Bülow, Burghart Heinrich Friedrich Adolf Otto von","date of birth: item has a different value, left alone"
+lex,Johan_Kasimir,Q62247,Johan Kasimir af Pfalz-Zweibrücken-Kleeburg,date of birth 12.4.1589 not used: calendar before 1700 unclear
+lex,Johan_Kasimir,Q62247,Johan Kasimir af Pfalz-Zweibrücken-Kleeburg,date of death 8.6.1652 not used: calendar before 1700 unclear
+lex,Johan_Kasimir,Q62247,Johan Kasimir af Pfalz-Zweibrücken-Kleeburg,"place of death 'Stegeborgs Slot, Östergötland, Sverige' not matched to one place item"
+ndb,118559125,Q84495,Martin Kähler,place of birth 'Neuhausen bei Königsberg (Preußen)' not matched to one place item
+ndb,118559125,Q84495,Martin Kähler,place of death 'Freudenstadt (Schwarzwald)' not matched to one place item
+ndb,118559125,Q84495,Martin Kähler,"religion: item has a different value, left alone"
+wgw,5955,Q94843377,"Weiger, Josef",place of birth 'Nutschitz' not matched to one place item
+wgw,5955,Q94843377,"Weiger, Josef",occupation 'Anästhesist' not mapped
+wgw,5955,Q94843377,"Weiger, Josef","date of birth: item has a different value, left alone"
+ndb,118559168,Q58042,Engelbert Kaempfer,place of death 'Lieme bei Lemgo' not matched to one place item
+ndb,118559168,Q58042,Engelbert Kaempfer,date of birth 1651-09-16 not used: calendar unclear before 1700 there
+oebl,R/Radaelli_Giuseppe_1833_1882,Q5565510,"Radaelli, Giuseppe",occupation 'Fechtmeister' not mapped
+hessbio,3744,Q55677895,"Weidig, Ludwig* Christian",occupation 'Oberförster' not mapped
+hessbio,3744,Q55677895,"Weidig, Ludwig* Christian",occupation 'reitender Förster' not mapped
+bpn,33252929,Q113058,Walram II van Limburg,"date of birth: item has a different value, left alone"
+bpn,33252929,Q113058,Walram II van Limburg,"date of death: item has a different value, left alone"
+dodis,P38519,Q28223005,Jacques Rutty,"sibling 'Rutty, Marc': Dodis P20907 is on no single item; not used"
+ndb,118559192,Q1350993,Erhart Kästner,place of death 'Staufen (Breisgau)' not matched to one place item
+saebi,888,Q213829,"Bünau, Heinrich Graf von",place of death 'Oßmannstedt bei Weimar' not matched to one place item
+saebi,888,Q213829,"Bünau, Heinrich Graf von",occupation 'Präsident des Oberkonsistoriums' not mapped
+saebi,888,Q213829,"Bünau, Heinrich Graf von",occupation 'Geheimer Rat' not mapped
+saebi,888,Q213829,"Bünau, Heinrich Graf von",date of birth 1697-06-02 not used: calendar unclear before 1700 there
+dodis,P3852,Q117692,Georges Bovet,occupation 'Magistrate' not mapped
+dodis,P3852,Q117692,Georges Bovet,"sibling 'Bovet-Grisel, Richard': Dodis P7583 is on no single item; not used"
+wgw,59594,Q111580115,"Dobler-Jerabek, Renate",occupation 'Managerin' not mapped
+saebi,89,Q69796,"Ahrens, Heinrich",place of birth 'Kniestedt bei Salzgitter' not matched to one place item
+dodis,P38521,Q297628,Kimmochi Saionji,"date of birth: item has a different value, left alone"
+ndb,118559230,Q905,Franz Kafka,place of death 'Wien-Kierling' not matched to one place item
+oebl,R/Raday-Rada_Gedeon_1806_1873,Q18352954,"Ráday von Ráda, Gedeon Gf.","place of birth: item has a different value, left alone"
+oebl,R/Raday-Rada_Gedeon_1806_1873,Q18352954,"Ráday von Ráda, Gedeon Gf.","place of death: item has a different value, left alone"
+wgw,59595,Q5901132,"Karlsson, Arne",occupation 'Mitarbeiter einer Hilfsorganisation' not mapped
+wgw,59595,Q5901132,"Karlsson, Arne","date of birth: item has a different value, left alone"
+wgw,59595,Q5901132,"Karlsson, Arne","place of birth: item has a different value, left alone"
+wgw,59595,Q5901132,"Karlsson, Arne","date of death: item has a different value, left alone"
+hessbio,3747,Q131768095,"Zentgraf, Rudolph",place of birth 'Reichenbach (Odenwald)' not matched to one place item
+hessbio,3747,Q131768095,"Zentgraf, Rudolph",place of death 'Lauterbach (Hessen)' not matched to one place item
+hessbio,3747,Q131768095,"Zentgraf, Rudolph",occupation 'Oberkirchenrat' not mapped
+saebi,890,Q99459,"Bünger, Wilhelm Rudolf Ferdinand",occupation 'Ministerpräsident' not mapped
+dodis,P38524,Q3315702,Jurgis Šaulys,place of birth 'Balsėnai' not matched to one place item
+lex,Johan_Kjær_Hansen,Q12319930,Johan Kjær Hansen,"place of death 'Ryvangen, København' not matched to one place item"
+ndb,118559273,Q830353,Johann Matthias Kager,date of birth 'um 1575 München' not used: not an exact date
+ndb,118559273,Q830353,Johann Matthias Kager,date of death 'um 1635 Augsburg. (katholisch)' not used: not an exact date
+oebl,R/Raday-Rada_Gedeon_1829_1901,Q1252246,"Ráday von Ráda, Gedeon Gf.","date of birth: item has a different value, left alone"
+oebl,R/Raday-Rada_Gedeon_1829_1901,Q1252246,"Ráday von Ráda, Gedeon Gf.","place of birth: item has a different value, left alone"
+hessbio,3748,Q1290498,"Zentgraf, Eduard",place of birth 'Reichenbach (Odenwald)' not matched to one place item
+hessbio,3748,Q1290498,"Zentgraf, Eduard",occupation 'Forstangestellter' not mapped
+saebi,891,Q94799878,"Burchard, Ulrich",date of birth 'um 1484' not used: not an exact date
+saebi,891,Q94799878,"Burchard, Ulrich",date of death 'nach 1531' not used: not an exact date
+saebi,891,Q94799878,"Burchard, Ulrich",place of death 'Leipzig[?]' uncertain; not used
+ndb,118559389,Q697592,Josef Kainz,"place of birth: item has a different value, left alone"
+hessbio,3749,Q131768479,"Zentgraf, Ernst Christian Wilhelm*",occupation 'Kirchenrat' not mapped
+saebi,892,Q59469063,Burchard (von Querfurt),place of birth 'k.A' not matched to one place item
+saebi,892,Q59469063,Burchard (von Querfurt),place of death 'k.A' not matched to one place item
+bpn,33269138,Q59571843,Justus Lodewijk Dusseau,place of birth ''s-Gravenland' not matched to one place item
+bpn,33269138,Q59571843,Justus Lodewijk Dusseau,"date of birth: item has a different value, left alone"
+dodis,P38529,Q78477,Joseph Schumpeter,place of birth 'Triesch' not matched to one place item
+ndb,118559427,Q60477,Georg Kaiser,place of death 'Ascona (Tessin)' not matched to one place item
+oebl,R/Radek_Karl-Bernhardovic_1885_1939,Q84266,"Radek (Sobelsohn), Karl Bernhardovič","place of birth 'Lemberg, Galizien (Ľviv, Ukraine)' not matched to one place item"
+oebl,R/Radek_Karl-Bernhardovic_1885_1939,Q84266,"Radek (Sobelsohn), Karl Bernhardovič","place of death '?, UdSSR (?)' not matched to one place item"
+wgw,5965,Q24707561,"Adelpodinger, Johann Michael",place of death 'Gumpendorf bei Wien' not matched to one place item
+hessbio,3750,Q23062988,"Zentgraf, Otto* Friedrich Wilhelm",occupation 'Geheimer Rat' not mapped
+hessbio,3750,Q23062988,"Zentgraf, Otto* Friedrich Wilhelm",occupation 'Gerichtspräsident' not mapped
+saebi,8923,Q2589741,"Gress, Wolfgang",place of death 'k.A' not matched to one place item
+saebi,8923,Q2589741,"Gress, Wolfgang",occupation 'Wirtschaftsfunktionär der DDR' not mapped
+bpn,33273393,Q2502760,Emiel Moyson,"place of death 'Hautpré, België' not matched to one place item"
+oebl,R/Rademacher_Paul_1842_1915,Q94893782,"Rademacher, Paul","place of birth 'Stargard, Prov. Pommern, Preußen (Stargard Szczecińiski, Polen)' not matched to one place item"
+hessbio,3751,Q55897913,"Zentgraf, Johann Christian*",occupation 'Landrichter' not mapped
+hessbio,3751,Q55897913,"Zentgraf, Johann Christian*",occupation 'Konsistorialdirektor' not mapped
+saebi,8924,Q15456023,"Greuner, Fritz",place of death 'k.A' not matched to one place item
+dodis,P38532,Q853932,Rosa Schwimmer,place of death 'New York' not matched to one place item
+dodis,P38532,Q853932,Rosa Schwimmer,occupation 'Activist' not mapped
+lex,Johan_Krouthén,Q1901235,Johan Krouthén,"place of birth: item has a different value, left alone"
+lex,Johan_Krouthén,Q1901235,Johan Krouthén,"place of death: item has a different value, left alone"
+ndb,118559486,Q1451332,Christoph Kaldenbach,place of birth 'Schwiebus (Schlesien)' not matched to one place item
+ndb,118559486,Q1451332,Christoph Kaldenbach,date of birth 1613-08-11 not used: calendar unclear before 1700 there
+ndb,118559486,Q1451332,Christoph Kaldenbach,date of death 1698-07-16 not used: calendar unclear before 1700 there
+oebl,R/Radetzky-Radetz_Johann-Josef-Wenzel_1766_1858,Q153500,"Radetzky von Radetz, Johann Josef Wenzel Gf.","place of birth 'Třebnitz b. Selčan, Böhmen (Třebnice, Tschechien)' not matched to one place item"
+wgw,59659,Q19513672,"Sommer, Robert",place of birth 'Rotenau' not matched to one place item
+hessbio,3752,Q131768878,"Zentgraf, Franz Reinhard",occupation 'Rat' not mapped
+hessbio,3752,Q131768878,"Zentgraf, Franz Reinhard","place of birth: item has a different value, left alone"
+saebi,8925,Q1730142,"Griesbach, Karl-Rudi",place of birth 'Brekerfeld' not matched to one place item
+lex,Johan_Laidoner,Q433818,Johan Laidoner,"place of birth 'Landsbyen Varja i Viiratsi, guvernementet Livland i Det Russiske Kejserrige (nu i det sydlige Estland)' not matched to one place item"
+lex,Johan_Laidoner,Q433818,Johan Laidoner,"place of death 'Vladimir, Sovjetunionen (nu i Rusland)' not matched to one place item"
+ndb,118559559,Q170270,Friedrich Kalkbrenner,date of birth 'zwischen 2./8.11.1785 auf der' not used: not an exact date
+ndb,118559559,Q170270,Friedrich Kalkbrenner,place of birth 'auf der Reise der Mutter von Kassel nach Berlin' not matched to one place item
+ndb,118559559,Q170270,Friedrich Kalkbrenner,place of death 'Enghien-les-Bains bei Paris' not matched to one place item
+ndb,118559559,Q170270,Friedrich Kalkbrenner,religion 'katholisch?' not used: uncertain
+oebl,R/Radi_Lorenzo_1803_1874,Q60820349,"Radi, Lorenzo","place of birth 'Venedig-Murano, Venetien (Venézia, Italien)' not matched to one place item"
+oebl,R/Radi_Lorenzo_1803_1874,Q60820349,"Radi, Lorenzo","place of death 'Venedig-Murano (Venézia, Italien)' not matched to one place item"
+oebl,R/Radi_Lorenzo_1803_1874,Q60820349,"Radi, Lorenzo",occupation 'Glasbläser' not mapped
+wgw,5966,Q15842746,"Weigl, Robert","place of birth 'Sagor, Krain' not matched to one place item"
+hessbio,3753,Q131769642,"Zentgraf, Friedrich Albrecht",occupation 'Regierungsrat' not mapped
+bpn,33287534,Q12060581,Ojens Hoijnck,place of death 'Engeland' not matched to one place item
+ndb,118559591,Q1460165,Friedrich Kallmorgen,place of death 'Grötzingen bei Karlsruhe' not matched to one place item
+ndb,118559591,Q1460165,Friedrich Kallmorgen,"date of death: item has a different value, left alone"
+hessbio,3754,Q55675970,"Götzenius, Johann",date of birth: the item has 1573-12-20 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+hessbio,3754,Q55675970,"Götzenius, Johann",date of death 1652-09-26 not used: calendar unclear before 1700 there
+saebi,893,Q1446394,"Burchart (Burchard, Borchardus), Franz (Franciskus)",date of birth '[03./06.07.][1503/1504/1505]' not used: not an exact date
+saebi,893,Q1446394,"Burchart (Burchard, Borchardus), Franz (Franciskus)",occupation 'Vizekanzler des Kurfürsten Johann Friedrich (der Großmütige)' not mapped
+saebi,893,Q1446394,"Burchart (Burchard, Borchardus), Franz (Franciskus)",occupation 'Rektor der Universität Wittenberg' not mapped
+saebi,893,Q1446394,"Burchart (Burchard, Borchardus), Franz (Franciskus)",date of death: the item has 1560-01-15 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+bpn,33290230,Q124031952,Andries Conradus Stucki,place of birth 'Utrecht' not matched to one place item
+ndb,118559605,Q153818,Emmerich Kálmán,place of birth 'Siófok am Plattensee (Ungarn)' not matched to one place item
+ndb,118559605,Q153818,Emmerich Kálmán,"place of burial 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,118559605,Q153818,Emmerich Kálmán,religion 'mehrkonfessionell' not used: not mapped
+ndb,118559605,Q153818,Emmerich Kálmán,occupation 'Operettenkomponist' not mapped
+oebl,R/Radic_Stjepan_1871_1928,Q347471,"Radić, Stjepan","place of birth 'Trebarjevo Desno (Desno Trebarjevo (Martinska Ves), Kroatien)' not matched to one place item"
+oebl,R/Radic_Stjepan_1871_1928,Q347471,"Radić, Stjepan",date of birth: the item has 1871-07-11 with deprecated rank (marked wrong); not added again
+wgw,59672,Q11859133,"Rosenfeld, Eva",place of birth 'New York' not matched to one place item
+hessbio,3755,Q55193360,"Seeger, Karl* Friedrich",place of birth 'Öttingen (Grafschaft)' not matched to one place item
+ndb,11855963X,Q1580659,Hans Kaltneker von Wallkampf,place of birth 'Temesvár (Banat)' not matched to one place item
+ndb,11855963X,Q1580659,Hans Kaltneker von Wallkampf,place of death 'Gutenstein (Niederösterreich)' not matched to one place item
+hessbio,3756,Q131768399,"Seeger, Friedrich Ludwig",occupation 'Kanzleidirektor' not mapped
+hessbio,3756,Q131768399,"Seeger, Friedrich Ludwig",occupation 'Geheimer Rat' not mapped
+saebi,8932,Q136643496,"Grosse, Franz",place of birth 'k.A' not matched to one place item
+saebi,8932,Q136643496,"Grosse, Franz",place of death 'k.A' not matched to one place item
+ndb,118559737,Q61064,Wassily Kandinsky,place of death 'Neuilly-sur-Seine bei Paris' not matched to one place item
+ndb,118559737,Q61064,Wassily Kandinsky,religion 'orthodox' not used: not mapped
+oebl,R/Radicevic_Branko_1824_1853,Q540772,"Radičević, Branko (Aleksa)","date of birth: item has a different value, left alone"
+oebl,R/Radicevic_Branko_1824_1853,Q540772,"Radičević, Branko (Aleksa)","date of death: item has a different value, left alone"
+wgw,5972,Q59601664,"Haustein, Josef",occupation 'Kontrabassist' not mapped
+wgw,5972,Q59601664,"Haustein, Josef","place of death: item has a different value, left alone"
+hessbio,3757,Q131768239,"Seeger, Georg Friedrich",place of death '10.1779 Wertheim am Main' not matched to one place item
+hessbio,3757,Q131768239,"Seeger, Georg Friedrich",occupation 'Rat' not mapped
+saebi,8933,Q77210,"Grotewohl, Otto Emil Franz","place of death: item has a different value, left alone"
+dodis,P38573,Q2666912,Wlastimil Tusar,date of birth: the item has 1880-10-18 with deprecated rank (marked wrong); not added again
+ndb,118559753,Q123243,Oskar Kanehl,religion 'mehrkonfessionell' not used: not mapped
+wgw,5973,Q109476596,"Adelpodinger, Joseph",place of death 'Hietzing bei Wien' not matched to one place item
+hessbio,3758,Q1405968,"Gall, Ferdinand* Wilhelm Freiherr von",occupation 'Zeremonienmeister' not mapped
+hessbio,3758,Q1405968,"Gall, Ferdinand* Wilhelm Freiherr von","date of birth: item has a different value, left alone"
+saebi,8937,Q23871039,"Grüß, Gerhard Christian",occupation 'Rektor der Bergakademie Freiberg' not mapped
+dodis,P38574,Q337093,"William, Sir Tyrrell",place of birth 'Naini' not matched to one place item
+ndb,118559796,Q9312,Immanuel Kant,place of birth 'Königsberg (Preußen)' not matched to one place item
+ndb,118559796,Q9312,Immanuel Kant,place of death 'Königsberg (Preußen)' not matched to one place item
+oebl,R/Radimsky_Vaclav_1839_1907,Q15054203,"Radimský, Václav",occupation 'Ökonom' not mapped
+oebl,R/Radimsky_Vaclav_1839_1907,Q15054203,"Radimský, Václav","place of death: item has a different value, left alone"
+wgw,5981,Q1356339,"Hauswirth, Ernest Gabriel",place of birth 'Rausenbruck bei Znaim' not matched to one place item
+wgw,5981,Q1356339,"Hauswirth, Ernest Gabriel",occupation 'Abt' not mapped
+dodis,P38584,Q214421,Hans von Wangenheim,place of birth 'Georgenthal' not matched to one place item
+lex,Johan_Ludvig_Runeberg,Q215339,Johan Ludvig Runeberg,"place of birth 'Jakobstad (Pietarsaari), Finland' not matched to one place item"
+lex,Johan_Ludvig_Runeberg,Q215339,Johan Ludvig Runeberg,"place of death 'Borgå (Porvoo), Finland' not matched to one place item"
+ndb,118559826,Q77499,Ernst Kantorowicz,"place of birth 'Posen' matched Q2105612, which lies 411 km from where the work places it; not used"
+ndb,118559826,Q77499,Ernst Kantorowicz,"place of death 'Princeton (New Jersey, USA)' not matched to one place item"
+oebl,R/Radimsky_Vaclav_1867_1946,Q17317320,"Radimský, Václav",place of death: the item has Q2209041 with deprecated rank (marked wrong); not added again
+saebi,8939,Q1579922,"Gummel, Hans",occupation 'Onkologe' not mapped
+oebl,R/Radimsky_Wenzel_1832_1895,Q95134576,"Radimsky, Wenzel","place of death: item has a different value, left alone"
+wgw,5989,Q2172881,"Hautmann, Rudolf",occupation 'Polizeirat' not mapped
+hessbio,3761,Q15435627,"Bock und Hermsdorf, Friedrich* Anton Georg* Karl Freiherr von",occupation 'Oberforstmeister' not mapped
+hessbio,3761,Q15435627,"Bock und Hermsdorf, Friedrich* Anton Georg* Karl Freiherr von",occupation 'Kammerherr' not mapped
+saebi,894,Q1010355,Burchard,place of birth 'k.A' not matched to one place item
+saebi,894,Q1010355,Burchard,date of death '[25.09.969]' not used: not an exact date
+saebi,894,Q1010355,Burchard,place of death 'k.A' not matched to one place item
+bpn,33311362,Q19587661,Henriëtta Vaillant,place of birth 'Utrecht' not matched to one place item
+ndb,118560026,Q151120,Karl,occupation 'Herzog von Burgund' not mapped
+oebl,R/Radinger-Radinghofen_Karl_1869_1921,Q1732652,"Radinger von Radinghofen, Karl",occupation 'Museumsfachmann' not mapped
+hessbio,3762,Q1875262,"Bodelschwingh, Ludwig* Karl Christoph von",place of birth 'Hamm (Westfalen)' not matched to one place item
+hessbio,3762,Q1875262,"Bodelschwingh, Ludwig* Karl Christoph von",occupation 'Oberpräsident' not mapped
+hessbio,3762,Q1875262,"Bodelschwingh, Ludwig* Karl Christoph von",occupation 'Regierungspräsident' not mapped
+saebi,8940,Q1690129,"Günther, Joachim",place of birth 'Neu-Oelsnitz/ Erzgebirge' not matched to one place item
+saebi,8940,Q1690129,"Günther, Joachim",place of death 'k.A' not matched to one place item
+saebi,8940,Q1690129,"Günther, Joachim",occupation 'Verkehrswissenschaftler' not mapped
+bpn,33311863,Q2505740,Lambert ten Kate,date of birth 1674-01-23 not used: calendar unclear before 1701 there
+ndb,118560034,Q3044,Karl der Große,occupation 'fränkischer König' not mapped
+ndb,118560034,Q3044,Karl der Große,occupation 'römischer Kaiser' not mapped
+ndb,118560034,Q3044,Karl der Große,"date of birth: item has a different value, left alone"
+oebl,R/Radinger_Johann_1842_1901,Q1696844,"Radinger, Johann von","date of birth: item has a different value, left alone"
+wgw,5992,Q1169671,"Weikhart, Eduard",place of death 'Bruck/Mur' not matched to one place item
+wgw,5992,Q1169671,"Weikhart, Eduard",occupation 'Technischer Angestellter' not mapped
+wgw,5992,Q1169671,"Weikhart, Eduard",GND ID '1349756881' has no valid check digit; not used
+hessbio,3763,Q875616,"Bodelschwingh, Ernst* Albert Karl Wilhelm von",place of birth 'Velmede bei Hamm' not matched to one place item
+hessbio,3763,Q875616,"Bodelschwingh, Ernst* Albert Karl Wilhelm von",place of death 'Medebach bei Brilon' not matched to one place item
+hessbio,3763,Q875616,"Bodelschwingh, Ernst* Albert Karl Wilhelm von",occupation 'Oberpräsident' not mapped
+saebi,8941,Q1608371,"Gute, Georg Herbert",occupation 'KPD-' not mapped
+ndb,118560069,Q156400,Karl II.,occupation 'Erzherzog von Österreich' not mapped
+ndb,118560069,Q156400,Karl II.,occupation 'Landesfürst von Innerösterreich' not mapped
+ndb,118560069,Q156400,Karl II.,"occupation 'Landesherr von Kärnten, Steiermark und Krain' not mapped"
+ndb,118560069,Q156400,Karl II.,date of birth: the item has 1540-06-03 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,118560069,Q156400,Karl II.,date of death 1590-07-10 not used: calendar unclear before 1700 there
+wgw,5993,Q152393,"Adler, Alfred",place of death 'Aberdeen; Großbritannien' not matched to one place item
+wgw,5993,Q152393,"Adler, Alfred",occupation 'Tiefenpsychologe' not mapped
+hessbio,3764,Q1874238,"Bodenbender, Ludwig",occupation 'Metallarbeiter' not mapped
+hessbio,3764,Q1874238,"Bodenbender, Ludwig",occupation 'Gewerkschaftssekretär' not mapped
+saebi,8942,Q123968,"Gutsche, Josef",place of birth 'Gräditz bei Schwiebus (poln. Grodziszcze/ Świebodzinie)' not matched to one place item
+saebi,8942,Q123968,"Gutsche, Josef",occupation 'Präsident des Landespolizeiamtes in Dresden' not mapped
+saebi,8942,Q123968,"Gutsche, Josef",occupation 'Leiter der MfS-Bezirksverwaltung Dresden' not mapped
+bpn,33319799,Q29557995,Jeanette Henriëtte Marcus,place of death 'Heemstede' not matched to one place item
+dodis,P38605,Q425592,Rafael Altamira,occupation Q901 not added: the item has the more precise Q1622272
+ndb,118560077,Q51068,Karl I.,place of birth 'Persenbeug (Niederösterreich)' not matched to one place item
+ndb,118560077,Q51068,Karl I.,place of death 'Quinta do Monte' not matched to one place item
+ndb,118560077,Q51068,Karl I.,occupation 'Kaiser von Österreich' not mapped
+ndb,118560077,Q51068,Karl I.,occupation 'König von Ungarn' not mapped
+ndb,118560077,Q51068,Karl I.,occupation 'Seliger' not mapped
+wgw,5994,Q19125961,"Weil, Alexander","place of death 'Böckstein, Salzburg' not matched to one place item"
+saebi,8943,Q90315,"Gysi, Klaus",occupation 'Vorsitzender des Börsenvereins der Deutschen Buchhändler in Leipzig' not mapped
+saebi,8943,Q90315,"Gysi, Klaus",occupation 'DDR-Kulturminister' not mapped
+lex,Johan_Nygaardsvold,Q317659,Johan Nygaardsvold,"place of birth: item has a different value, left alone"
+ndb,118560085,Q155669,Karl IV.,occupation 'römisch-deutscher König' not mapped
+ndb,118560085,Q155669,Karl IV.,occupation 'Kaiser' not mapped
+ndb,118560085,Q155669,Karl IV.,date of birth: the item has 1316-05-14 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,118560085,Q155669,Karl IV.,date of death: the item has 1378-11-29 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+wgw,5995,Q3508228,"Adler, August","place of birth 'Troppau, Österreichisch-Schlesien' not matched to one place item"
+hessbio,3768,Q1875298,"Gall, Ludwig* Friedrich Christian Wilhelm Philipp von",place of death 'Wiesloch bei Heidelberg' not matched to one place item
+hessbio,3768,Q1875298,"Gall, Ludwig* Friedrich Christian Wilhelm Philipp von","date of birth: item has a different value, left alone"
+hessbio,3768,Q1875298,"Gall, Ludwig* Friedrich Christian Wilhelm Philipp von","date of death: item has a different value, left alone"
+saebi,8946,Q1731392,"Hagemann, Karl",place of death 'k.A' not matched to one place item
+bpn,33325136,Q2152520,Benjamin Vlielander,place of birth 'Zuidland' not matched to one place item
+bpn,33325136,Q2152520,Benjamin Vlielander,place of death 'Rockanje' not matched to one place item
+bpn,33325136,Q2152520,Benjamin Vlielander,"date of birth: item has a different value, left alone"
+dodis,P38618,Q1609362,Herbert von Berger,place of birth 'Frankfurt an der Oder' not matched to one place item
+ndb,118560093,Q32500,Karl V.,place of death 'San Jerónimo de Yuste (Spanien)' not matched to one place item
+ndb,118560093,Q32500,Karl V.,place of burial 'Escorial' not matched to one place item
+ndb,118560093,Q32500,Karl V.,occupation 'Kaiser' not mapped
+oebl,R/Radler_Friedrich-Johann_1847_1924,Q61198206,"Radler, Friedrich Johann von","GND ID 130240109 is of someone died 1927, not 1924; not copied"
+wgw,5996,Q125737551,"Spatz, Johann Jacob","place of birth 'Canzo bei Como, Lombardei' not matched to one place item"
+hessbio,3769,Q55684373,"Gall, Wilhelm* Rudolf Daniel Philipp von",place of birth 'Netz' not matched to one place item
+hessbio,3769,Q55684373,"Gall, Wilhelm* Rudolf Daniel Philipp von",place of death 'Wittgenstein' not matched to one place item
+hessbio,3769,Q55684373,"Gall, Wilhelm* Rudolf Daniel Philipp von",occupation 'Hofmarschall' not mapped
+hessbio,3769,Q55684373,"Gall, Wilhelm* Rudolf Daniel Philipp von","child 'Gall, Karl* Friedrich Christian von': entry 3767 is on no single item; not used"
+saebi,8947,Q3200584,"Hähling, Kurt",place of birth 'Rosengarten' not matched to one place item
+saebi,8947,Q3200584,"Hähling, Kurt",place of death 'k.A' not matched to one place item
+saebi,8947,Q3200584,"Hähling, Kurt","date of birth: item has a different value, left alone"
+ndb,118560107,Q150665,Karl VI.,"place of burial 'Wien, Kapuzinergruft' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,118560107,Q150665,Karl VI.,occupation 'Kaiser' not mapped
+ndb,118560107,Q150665,Karl VI.,occupation 'König von Spanien' not mapped
+ndb,118560107,Q150665,Karl VI.,occupation 'König von Böhmen' not mapped
+ndb,118560107,Q150665,Karl VI.,date of birth 1685-10-01 not used: calendar unclear before 1700 there
+wgw,5998,Q1285919,"Adler, Edmund","place of death 'Mannersdorf, Niederösterreich' not matched to one place item"
+hessbio,3770,Q131768122,"Gall, Georg Ludwig* Friedrich Wilhelm von",place of birth 'Netz Hof östlich Kirchhain' not matched to one place item
+hessbio,3770,Q131768122,"Gall, Georg Ludwig* Friedrich Wilhelm von",place of death 'Netz' not matched to one place item
+hessbio,3770,Q131768122,"Gall, Georg Ludwig* Friedrich Wilhelm von",occupation 'Kammerpräsident' not mapped
+hessbio,3770,Q131768122,"Gall, Georg Ludwig* Friedrich Wilhelm von",occupation 'Geheimer Rat' not mapped
+saebi,8948,Q15833837,"Hahn, Margarete","date of death: item has a different value, left alone"
+lex,Johan_P._Olsen,Q548695,Johan P. Olsen,place of birth 'Tromsø' not matched to one place item
+ndb,118560115,Q76736,Karl VII.,occupation 'Kaiser' not mapped
+ndb,118560115,Q76736,Karl VII.,occupation 'Kurfürst von Bayern' not mapped
+ndb,118560115,Q76736,Karl VII.,date of birth 1697-08-06 not used: calendar unclear before 1700 there
+oebl,R/Radnitzky-Mandlick_Adele_1864_1932,Q87708,Radnitzky-MandlickAdele,"place of death not told apart from the occupations in ', 
+            Pianistin'"
+wgw,5999,Q4057603,"Adler, Emanuel","place of birth 'Proßnitz, Mähren' not matched to one place item"
+hessbio,3771,Q15428540,"Gall, August* Georg Eduard Carl Freiherr von",place of death 'Scheuern (Nassau)' not matched to one place item
+hessbio,3771,Q15428540,"Gall, August* Georg Eduard Carl Freiherr von","religion: item has a different value, left alone"
+bpn,33327600,Q18516670,Johannes Lutma (II),date of baptism 1624-09-01 not used: calendar unclear before 1701 there
+ndb,11856014X,Q213533,Karl August,place of death 'Schloß Graditz bei Torgau' not matched to one place item
+ndb,11856014X,Q213533,Karl August,religion 'lutherisch?' not used: uncertain
+ndb,11856014X,Q213533,Karl August,occupation 'Großherzog von Sachsen-Weimar-Eisenach' not mapped
+ndb,11856014X,Q213533,Karl August,occupation 'Kunstmäzen' not mapped
+hessbio,3772,Q94795543,"Gall, August* Johann Ludwig Karl Wilhelm Freiherr von",occupation 'Rektor' not mapped
+bpn,33328038,Q20970626,B.H.C.K. van der Wijck,place of death 'Utrecht' not matched to one place item
+ndb,118560158,Q511206,Karl Eugen,place of death 'Hohenheim bei Stuttgart' not matched to one place item
+ndb,118560158,Q511206,Karl Eugen,occupation 'Herzog von Württemberg' not mapped
+wgw,6001,Q27978689,"Weil, Joseph",place of birth 'Tetin bei Prag' not matched to one place item
+hessbio,3773,Q55684366,"Gall, August Freiherr von",occupation 'Kammerherr' not mapped
+hessbio,3773,Q55684366,"Gall, August Freiherr von","father 'Gall, Carl* Friedrich Christian Freiherr von': entry 3767 is on no single item; not used"
+saebi,8952,Q136635563,"Hander, Hans Tosari",place of birth 'Wurzelsdorf' not matched to one place item
+bpn,33330607,Q2085743,Everhard Christiaan Frederik Happé,"place of birth 'Villevoorde, België' not matched to one place item"
+bpn,33330607,Q2085743,Everhard Christiaan Frederik Happé,"place of death 'Weltevreden, Nederlands-Indië' not matched to one place item"
+dodis,P38637,Q5586304,William Clive Bridgeman,place of death 'Shropshire' not matched to one place item
+ndb,118560166,Q213671,Karl Friedrich,occupation 'Markgraf von Baden/bis 1806' not mapped
+ndb,118560166,Q213671,Karl Friedrich,occupation 'Großherzog von Baden/seit 1806' not mapped
+oebl,R/Radnitzky_Karl_1818_1901,Q1040134,"Radnitzky, Karl",occupation 'Stempelschneider' not mapped
+hessbio,3774,Q131769523,"Moritz, Heinrich Philipp",occupation 'Kanzleidirektor' not mapped
+saebi,8953,Q1506244,"Handke, Georg Ulrich",place of birth 'Hanau/ Main' not matched to one place item
+saebi,8953,Q1506244,"Handke, Georg Ulrich",occupation 'Leiter der Präsidialkanzlei in der Landesregierung Sachsen' not mapped
+saebi,8953,Q1506244,"Handke, Georg Ulrich","place of death: item has a different value, left alone"
+ndb,118560182,Q57989,Karl I. Ludwig,date of birth '22.12.1617/1.1.1618 Heidelberg' not used: not an exact date
+ndb,118560182,Q57989,Karl I. Ludwig,date of death '28.8./7.9.1680 Edingen bei Mannheim' not used: not an exact date
+ndb,118560182,Q57989,Karl I. Ludwig,place of death 'Edingen bei Mannheim' not matched to one place item
+ndb,118560182,Q57989,Karl I. Ludwig,religion 'mehrkonfessionell' not used: not mapped
+ndb,118560182,Q57989,Karl I. Ludwig,occupation 'Kurfürst von der Pfalz' not mapped
+oebl,R/Rado-Hilgermann_Laura_1865_1943,Q18977507,"Radó-Hilgermann, Laura","place of birth 'Währing, NÖ(Wien)' not matched to one place item"
+oebl,R/Rado-Hilgermann_Laura_1865_1943,Q18977507,"Radó-Hilgermann, Laura","place of death 'Budapest (?) (Budapest, Ungarn)' not matched to one place item"
+oebl,R/Rado-Hilgermann_Laura_1865_1943,Q18977507,"Radó-Hilgermann, Laura","GND ID 116806745 is of someone born 1867, not 1865; not copied"
+oebl,R/Rado-Hilgermann_Laura_1865_1943,Q18977507,"Radó-Hilgermann, Laura","date of death: item has a different value, left alone"
+hessbio,3775,Q94875718,"Moritz, Johann Friedrich",occupation 'Resident' not mapped
+bpn,33349674,Q242640,Margaret Lucas,"place of birth 'Colchester, Groot-Brittannië' not matched to one place item"
+bpn,33349674,Q242640,Margaret Lucas,"place of death 'Nottinghamshire, Groot-Brittannië' not matched to one place item"
+bpn,33349674,Q242640,Margaret Lucas,date of death 1673-12-15 not used: calendar unclear before 1701 there
+dodis,P38645,Q112322920,Henri Carrière,"date of death: item has a different value, left alone"
+lex,Johan_Poul_Sørensen,Q110942889,Johan Poul Sørensen,"place of birth 'Tebstrup, Ovsted, Skanderborg' not matched to one place item"
+ndb,118560190,Q44961,Karl Theodor,place of birth 'Droogenbosch bei Brüssel' not matched to one place item
+ndb,118560190,Q44961,Karl Theodor,occupation 'Kurfürst von der Pfalz und Pfalzbayern' not mapped
+ndb,118560190,Q44961,Karl Theodor,occupation 'Herzog von Pfalz-Sulzbach' not mapped
+wgw,6006,Q90342,"Weil, Robert",place of death 'New York' not matched to one place item
+hessbio,3776,Q131769103,"Moritz, Philipp Christian","father 'Moritz, Peter': entry 3777 is on no single item; not used"
+bpn,33351624,Q2403808,Adrianus Hoevenaar,place of birth 'Utrecht' not matched to one place item
+bpn,33351624,Q2403808,Adrianus Hoevenaar,"date of birth: item has a different value, left alone"
+dodis,P38647,Q51068,Charles I (Austria-Hungary),place of birth 'Persenbeug-Gottsdorf' not matched to one place item
+dodis,P38647,Q51068,Charles I (Austria-Hungary),place of death 'Funchal' not matched to one place item
+dodis,P38647,Q51068,Charles I (Austria-Hungary),occupation 'Monarch' not mapped
+lex,Johan_Printzensköld,Q4993165,Johan Printzensköld,date of death 8.12.1658 not used: calendar before 1700 unclear
+ndb,118560220,Q310440,Karlmann,date of birth 'vor 714 (706/07?)' not used: not an exact date
+ndb,118560220,Q310440,Karlmann,place of death 'Vienne' not matched to one place item
+ndb,118560220,Q310440,Karlmann,place of burial 'Monte Cassino' not matched to one place item
+ndb,118560220,Q310440,Karlmann,occupation 'fränkischer Hausmeier' not mapped
+wgw,601,Q11929671,"Debrois van Bruyck, Karl","place of birth 'Brünn, Tschechische Republik' not matched to one place item"
+wgw,601,Q11929671,"Debrois van Bruyck, Karl","date of death: item has a different value, left alone"
+hessbio,3778,Q94933407,"Meel, Johann Heinrich",date of birth 1657-10-08 not used: calendar unclear before 1700 there
+saebi,8957,Q94810795,"Harkenthal, Wolfgang",place of death 'Murchin bei Anklam' not matched to one place item
+bpn,33352355,Q30088624,Laurentius Heymans,place of birth 'Utrecht' not matched to one place item
+bpn,33352355,Q30088624,Laurentius Heymans,place of death 'Spaubeek (Beek)' not matched to one place item
+ndb,118560247,Q106393,Liesl Karlstadt,place of burial 'München-Bogenhausen' not matched to one place item
+ndb,118560247,Q106393,Liesl Karlstadt,occupation 'Volksschauspielerin' not mapped
+oebl,R/Rados_Gusztav_1862_1942,Q12951929,"Rados, Gusztáv","place of birth: item has a different value, left alone"
+wgw,6011,Q1875043,"Speidel, Ludwig",occupation 'Feuilletonist' not mapped
+hessbio,3779,Q131768621,"Schuler, Margarete Charitas","father 'Meixner, Georg Friedrich': entry 3780 is on no single item; not used"
+saebi,8959,Q1603692,"Härtig, Helmut",occupation 'Rektor der Bergakademie Freiberg' not mapped
+dodis,P38653,Q78056637,Hugo Aebi,occupation Q901 not added: the item has the more precise Q2919046
+ndb,118560255,Q164384,Theodor von Kármán,occupation 'Aerodynamiker' not mapped
+ndb,118560255,Q164384,Theodor von Kármán,occupation 'Luftfahrtingenieur' not mapped
+ndb,118560255,Q164384,Theodor von Kármán,occupation 'Raumfahrtingenieur' not mapped
+oebl,R/Radvanszky-Radvany-Sajokaza_Bela_1849_1906,Q1245050,"Radvánszky von Radvány und Sajókaza, Béla Baron",date of birth 'l. 3. 1849' not used: not a plain date
+wgw,6014,Q55004,"Weill, Kurt Julian",place of birth 'Dessau' not matched to one place item
+wgw,6014,Q55004,"Weill, Kurt Julian",place of death 'New York' not matched to one place item
+saebi,896,Q136643555,"Burckhardt, Paulus",occupation 'Kakaofabrikant' not mapped
+bpn,33358385,Q459689,Ambrosius Arnold Willem Hubrecht,place of death 'Utrecht' not matched to one place item
+ndb,118560271,Q62063,Karoline,occupation 'Landgräfin von Hessen-Darmstadt' not mapped
+ndb,118560271,Q62063,Karoline,occupation 'Pfalzgräfin zu Zweibrücken' not mapped
+wgw,60142,Q1293877,"Timms, Edward",place of birth 'Windlesham' not matched to one place item
+wgw,60142,Q1293877,"Timms, Edward","date of birth: item has a different value, left alone"
+hessbio,3782,Q29168855,"Moritz, Johann Anton",occupation 'Stadtamtmann' not mapped
+saebi,8960,Q1362991,"Hartsch, Erwin Wilhelm",place of birth 'Jugelsburg bei Adorf/ Vogtland' not matched to one place item
+saebi,8960,Q1362991,"Hartsch, Erwin Wilhelm",occupation 'Direktor der sächsischen Landesbibliothek Dresden' not mapped
+dodis,P38664,Q106287350,Oskar Denzler,occupation 'Industralist' not mapped
+dodis,P38664,Q106287350,Oskar Denzler,"date of birth: item has a different value, left alone"
+lex,Johan_Rohde,Q3180450,Johan Rohde,place of death 'Hellerup' not matched to one place item
+ndb,11856031X,Q1493552,Otto Karrer,place of birth 'Ballrechten (Baden)' not matched to one place item
+hessbio,3783,Q94886095,"Moritz, Johann Caspar",occupation 'Kanzler' not mapped
+saebi,8961,Q1603628,"Hartwig, Helmut",place of death 'k.A' not matched to one place item
+saebi,8961,Q1603628,"Hartwig, Helmut",occupation 'MfS-Offizier' not mapped
+bpn,33363630,Q111768322,Jacob Cornelis van (1) Marken,place of birth 'Hoorn' not matched to one place item
+bpn,33363630,Q111768322,Jacob Cornelis van (1) Marken,"date of death: item has a different value, left alone"
+oebl,R/Radzikowski-Eljasz_Jan-Kanty-Walery_1841_1905,Q2356968,"Radzikowski-Eljasz, Jan Kanty Walery",occupation 'Fachschriftsteller' not mapped
+dodis,P38668,Q1893034,Marcel H. Bickel,occupation Q901 not added: the item has the more precise Q2919046
+ndb,118560395,Q62365,Marie Luise Freifrau Kaschnitz von Weinberg,religion 'katholisch?' not used: uncertain
+ndb,118560395,Q62365,Marie Luise Freifrau Kaschnitz von Weinberg,"father: item has a different value, left alone"
+wgw,60192,Q95474664,"Haberzettl, Erna","place of birth 'Bischofteinitz, Böhmen' not matched to one place item"
+hessbio,3785,Q20002440,"Mangold, Georg",occupation 'Hofmusikdirektor' not mapped
+ndb,118560441,Q108332,Maria Kasper,place of birth 'Dernbach (Unterwesterwald)' not matched to one place item
+ndb,118560441,Q108332,Maria Kasper,place of death 'Dernbach (Unterwesterwald)' not matched to one place item
+ndb,118560441,Q108332,Maria Kasper,occupation 'Ordenstifterin der Dernbacher Schwestern' not mapped
+oebl,R/Radziminski-Luba_Zygmunt_1843_1928,Q12146585,"Radzimiński Luba, Zygmunt","place of birth 'Szymkowice, Rußland (Ksr.) (Šymkivci, UdSSR, ?)' not matched to one place item"
+oebl,R/Radziminski-Luba_Zygmunt_1843_1928,Q12146585,"Radzimiński Luba, Zygmunt","place of death 'Lemberg, Polen (Ľviv, Ukraine)' not matched to one place item"
+wgw,60196,Q111569020,"Schachinger, Karl",occupation 'Angestellter' not mapped
+hessbio,3786,Q55684406,"Mangold, Johann Daniel*",occupation 'Tabakfabrikant' not mapped
+bpn,33364020,Q2158058,Herman Theodorus Obbink,place of death 'Utrecht' not matched to one place item
+ndb,118560492,Q84835,Rudolf Kassner,place of birth 'Groß-Pawlowitz (Mähren)' not matched to one place item
+ndb,118560492,Q84835,Rudolf Kassner,place of death 'Siders (Sierre/Wallis)' not matched to one place item
+ndb,118560492,Q84835,Rudolf Kassner,occupation 'Kulturphilosoph' not mapped
+oebl,R/Radziszewski_Bronislaw_1838_1914,Q904968,"Radziszewski, Bronisław","place of death 'Lemberg/Lwów, Galizien (Ľviv, Ukraine)' not matched to one place item"
+wgw,60197,Q111579714,"Lehr, Antonie",occupation 'Angestellte' not mapped
+bpn,33369150,Q3461102,Hendrik Peter Scholte,"place of death 'Pella (Iowa, Verenigde Staten)' not matched to one place item"
+ndb,118560719,Q1352542,Erich Kaufmann,place of birth 'Demmin (Pommern)' not matched to one place item
+ndb,118560719,Q1352542,Erich Kaufmann,occupation 'Staats- und Völkerrechtler' not mapped
+ndb,118560719,Q1352542,Erich Kaufmann,"place of death: item has a different value, left alone"
+oebl,R/Radziwonski_Jan_1796_1866,Q41252533,"Radziwoński, Jan",occupation 'Ichthyologe' not mapped
+wgw,60198,Q42907232,"Dirmhirn, Lothar",occupation 'Magistratsbediensteter' not mapped
+hessbio,3788,Q215349,"Brentano di Tremezzo, Clemens* Friedrich Gustav Franz Leo Maria von",place of birth 'Friedberg' not matched to one place item
+saebi,897,Q55123249,"Burdach, Karl Wilhelm",place of birth 'Triebel/ Niederlausitz' not matched to one place item
+bpn,33369584,Q27651436,Jean Baptiste Hippolyte Rosier,place of death 'Bergen' not matched to one place item
+lex,Johan_Sigismund_Hassius,Q94927102,Johan Sigismund Hassius,place of birth 'Norge' not matched to one place item
+ndb,118560743,Q447963,Friedrich August Ritter von Kaulbach,place of death 'Ohlstadt bei Murnau' not matched to one place item
+ndb,118560743,Q447963,Friedrich August Ritter von Kaulbach,religion 'evangelisch?' not used: uncertain
+wgw,60199,Q108001016,"Dirmhirn, Hermine",occupation 'Modistin' not mapped
+wgw,60199,Q108001016,"Dirmhirn, Hermine",occupation 'Hausfrau' not mapped
+hessbio,3789,Q18628838,"Lichtenberg, Ludwig* Christian Christoph Freiherr von",occupation 'Regierungspräsident' not mapped
+saebi,8970,Q1343417,"Heidebroek, Enno Wilhelm Tielko",occupation 'Rektor der TH Dresden' not mapped
+lex,Johan_Sigismund_Schulin,Q4993703,Johan Sigismund Schulin,date of birth 18.8.1694 not used: calendar before 1700 unclear
+ndb,118560751,Q604107,Wilhelm Ritter von Kaulbach,date of birth '15.10.geändert aus: 1805 [d.' not used: not an exact date
+ndb,118560751,Q604107,Wilhelm Ritter von Kaulbach,religion 'evangelisch?' not used: uncertain
+ndb,118560751,Q604107,Wilhelm Ritter von Kaulbach,occupation 'Porträt- und Historienmaler' not mapped
+oebl,R/Raedlhammer_Karl_1849_1922,Q60820354,"Rädlhammer, Karl von",occupation 'Militärbeamter' not mapped
+ndb,118560808,Q76586,Karl Kautsky,occupation 'Theoretiker' not mapped
+ndb,118560808,Q76586,Karl Kautsky,"religion: item has a different value, left alone"
+oebl,R/Raevskij_Michail-Fedorovic_1811_1884,Q1930246,"Raevskij, Michail Fedorovič","place of birth 'Arzamas, Gouv. Nižnij Novgorod, Rußland (Ksr.) (?)' not matched to one place item"
+oebl,R/Raevskij_Michail-Fedorovic_1811_1884,Q1930246,"Raevskij, Michail Fedorovič",date of birth: the item has 1811-07-18 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+oebl,R/Raevskij_Michail-Fedorovic_1811_1884,Q1930246,"Raevskij, Michail Fedorovič",date of death: the item has 1884-05-02 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+wgw,6021,Q19348032,"Speiser, Wolfgang",occupation 'Volksbildner' not mapped
