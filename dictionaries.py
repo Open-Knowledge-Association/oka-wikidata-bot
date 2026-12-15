@@ -226,7 +226,7 @@ def qlever(query):
                 text = str(e)
         if text.startswith("?"):
             break
-        busy = "429" in text[:400] or "Too Many Requests" in text[:400]
+        busy = any(s in text[:400] for s in ("429", "Too Many Requests", "budget"))   # QLever also refuses with a per-client time budget
         if busy and attempt >= 3:
             status, other, _ = post_query(WDQS, query)
             if status == 200 and other.startswith("?"):
