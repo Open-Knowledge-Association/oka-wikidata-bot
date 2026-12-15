@@ -128299,3 +128299,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-15T09:13:59Z,ndb,person,118576275,Q1720138,2582916280,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father; spouse
 2026-12-15T09:13:59Z,oebl,person,R/Reinisch_Franz-Matthaeus_1840_1921,Q98925468,2582916289,source for occupation
 2026-12-15T09:14:01Z,wgw,person,63724,Q22262458,2582916299,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:36:17Z,hessbio,person,4122,Q95007855,2582926987,source for date of death; place of death; religion
+2026-12-15T09:36:19Z,saebi,person,9429,Q92072,2582927001,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T09:36:19Z,bpn,person,34270153,Q1341808,2582927014,source for place of birth; source for place of death
+2026-12-15T09:36:21Z,dodis,person,P40927,Q365326,2582927034,source for date of birth
+2026-12-15T09:36:22Z,lex,person,Johannes_Østrup,Q6258275,2582927042,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-15T09:36:24Z,ndb,person,118576291,Q7304,2582927061,source for date of birth; source for date of death; source for place of death; source for occupation; source for father; source for spouse; source for child
+2026-12-15T09:36:24Z,oebl,person,R/Reinisch_Franz-Xaver_1801_1888,Q98925469,2582927071,source for occupation
+2026-12-15T09:36:25Z,wgw,person,63725,Q28869566,2582927082,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T09:36:26Z,hessbio,person,4123,Q55684813,2582927095,source for date of birth; source for date of death; source for place of death
+2026-12-15T09:36:27Z,saebi,person,943,Q365282,2582927109,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:36:28Z,bpn,person,34271514,Q29558019,2582927123,source for place of birth; source for place of death
+2026-12-15T09:36:29Z,dodis,person,P4093,Q99305363,2582927137,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T09:36:30Z,lex,person,John-e_Franzén,Q5741235,2582927148,source for date of birth
+2026-12-15T09:36:31Z,ndb,person,11857633X,Q156898,2582927157,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; source for father; source for spouse
+2026-12-15T09:36:32Z,oebl,person,R/Reinisch_Franz_1903_1942,Q85819,2582927162,source for date of birth; source for date of death; source for occupation
+2026-12-15T09:36:33Z,wgw,person,63726,Q99534271,2582927171,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:36:34Z,hessbio,person,4124,Q19125934,2582927180,place of birth; religion
+2026-12-15T09:36:35Z,saebi,person,9430,Q57186,2582927192,source for place of death; source for occupation
+2026-12-15T09:36:36Z,bpn,person,34272816,Q55064725,2582927201,source for date of death; source for place of death
+2026-12-15T09:36:37Z,dodis,person,P4094,Q94787610,2582927211,source for date of birth; source for date of death
+2026-12-15T09:36:37Z,lex,person,John_A._Passmore,Q4346643,,no change
+2026-12-15T09:36:38Z,ndb,person,118576410,Q213976,2582927220,source for date of birth; source for date of death; source for place of death; source for occupation; father; source for sibling
+2026-12-15T09:36:39Z,oebl,person,R/Reinisch_Josef_1776_1848,Q98925470,2582927232,source for occupation
+2026-12-15T09:36:39Z,wgw,person,63727,Q107022656,,no change
+2026-12-15T09:36:40Z,hessbio,person,4126,Q18333939,2582927242,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:36:41Z,saebi,person,9431,Q28938615,2582927255,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T09:36:42Z,bpn,person,34281601,Q12012881,2582927264,source for place of birth; source for place of death
+2026-12-15T09:36:42Z,dodis,person,P40946,Q1390677,,no change
+2026-12-15T09:36:43Z,lex,person,John_A._Pople,Q233973,2582927275,source for date of birth; source for date of death
+2026-12-15T09:36:44Z,ndb,person,11857647X,Q465763,2582927284,source for date of death; religion; source for occupation
+2026-12-15T09:36:45Z,oebl,person,R/Reinisch_Karl-Ludwig_1876_1932,Q60820524,2582927294,source for place of birth; source for place of death; source for occupation
+2026-12-15T09:36:45Z,wgw,person,63728,Q107022604,,no change
+2026-12-15T09:36:46Z,hessbio,person,4127,Q363512,2582927304,source for place of death; source for occupation
+2026-12-15T09:36:47Z,saebi,person,9432,Q1573733,2582927317,source for date of birth; source for place of birth; source for date of death; place of death; source for occupation; occupation
+2026-12-15T09:36:47Z,bpn,person,34296959,Q52151793,,no change
+2026-12-15T09:36:48Z,dodis,person,P4095,Q1871598,2582927326,source for date of death
+2026-12-15T09:36:49Z,lex,person,John_A._Warden,Q765585,2582927338,other names; source for date of birth
+2026-12-15T09:36:50Z,ndb,person,118576720,Q449153,2582927346,source for date of death; source for place of death; religion; source for occupation; sibling; source for sibling
+2026-12-15T09:36:51Z,oebl,person,R/Reinisch_Simon-Leo_1832_1919,Q85753,2582927355,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T09:36:51Z,wgw,person,63729,Q107022655,,no change
+2026-12-15T09:36:52Z,hessbio,person,4128,Q94761219,2582927367,source for place of birth; source for place of death; religion; father; source for child; child
+2026-12-15T09:36:53Z,saebi,person,9433,Q1496960,2582927380,source for occupation
+2026-12-15T09:36:53Z,bpn,person,34299041,Q108740555,,no change
+2026-12-15T09:36:53Z,dodis,person,P40951,Q660993,,no change
+2026-12-15T09:36:54Z,lex,person,John_A._Wheeler,Q202631,2582927389,source for date of birth; source for date of death
+2026-12-15T09:36:55Z,ndb,person,118576801,Q65702,2582927396,source for date of birth; source for date of death; source for place of death; source for religion
+2026-12-15T09:36:56Z,oebl,person,R/Reinitzer_Benjamin_1855_1928,Q60820530,2582927402,place of birth; place of death; source for occupation
+2026-12-15T09:36:57Z,wgw,person,6373,Q115040,2582927415,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:36:58Z,hessbio,person,4131,Q131769931,2582927426,source for date of birth; source for date of death; source for place of death
+2026-12-15T09:36:59Z,saebi,person,9434,Q15449250,2582927435,source for place of birth; source for place of death; occupation
+2026-12-15T09:56:08Z,bpn,person,34302210,Q2558628,2582934060,source for place of death
+2026-12-15T09:56:09Z,dodis,person,P40971,Q233969,2582934078,source for date of birth; source for date of death
+2026-12-15T09:56:10Z,lex,person,John_Adams_-_amerikansk_komponist,Q84114,2582934100,source for date of birth
+2026-12-15T09:56:11Z,ndb,person,118576828,Q90003,2582934113,source for date of birth; source for date of death; source for place of birth; religion; source for occupation
+2026-12-15T09:56:12Z,oebl,person,R/Reinitzer_Friedrich-Richard-Kornelius_1857_1927,Q113779,2582934126,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T09:56:12Z,wgw,person,63730,Q107022657,,no change
+2026-12-15T09:56:13Z,hessbio,person,4133,Q94765160,2582934147,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T09:56:14Z,saebi,person,9435,Q62400,2582934167,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:56:15Z,bpn,person,34309419,Q41325863,2582934182,source for place of birth; source for place of death
+2026-12-15T09:56:16Z,dodis,person,P40972,Q317675,2582934198,source for date of birth; source for date of death; source for occupation
+2026-12-15T09:56:17Z,lex,person,John_Adams_-_amerikansk_præsident,Q11806,2582934215,source for date of birth; source for date of death
+2026-12-15T09:56:18Z,ndb,person,118576879,Q1375244,2582934227,source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; father
+2026-12-15T09:56:19Z,oebl,person,R/Reinlaender_Wilhelm_1829_1910,Q15435755,2582934245,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-15T09:56:19Z,wgw,person,63731,Q107022689,,no change
+2026-12-15T09:56:20Z,hessbio,person,4135,Q131768167,2582934259,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; father; source for child
+2026-12-15T09:56:21Z,saebi,person,9436,Q99040,2582934275,date of death (more precise); source for occupation
+2026-12-15T09:56:22Z,bpn,person,34311298,Q2217956,2582934289,source for place of birth
+2026-12-15T09:56:22Z,dodis,person,P40973,Q1441413,,no change
+2026-12-15T09:56:23Z,lex,person,John_Akomfrah,Q3809030,2582934305,other names
+2026-12-15T09:56:24Z,ndb,person,118576925,Q97100,2582934323,source for date of birth; source for date of death; source for place of death; source for occupation; father; sibling
+2026-12-15T09:56:25Z,oebl,person,R/Reinoehl_Rainer_1854_1920,Q60820533,2582934338,source for place of birth; source for place of death; source for occupation
+2026-12-15T09:56:26Z,wgw,person,63732,Q1404636,2582934354,source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T09:56:27Z,hessbio,person,4136,Q1579543,2582934371,source for date of birth; source for date of death; source for occupation; source for religion
+2026-12-15T09:56:28Z,saebi,person,9437,Q136635611,2582934387,source for place of birth; source for date of death
+2026-12-15T09:56:29Z,bpn,person,34311616,Q113675657,2582934398,place of birth; place of death
+2026-12-15T09:56:30Z,dodis,person,P40979,Q16089748,2582934414,source for date of birth; source for date of death; occupation; father
+2026-12-15T09:56:31Z,lex,person,John_Alcock,Q435971,2582934423,source for date of birth; source for date of death
+2026-12-15T09:56:32Z,ndb,person,118576992,Q66853,2582934439,religion; source for occupation
+2026-12-15T09:56:33Z,oebl,person,R/Reinoehl_Wilhelm_1859_1918,Q60820539,2582934447,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-15T09:56:33Z,wgw,person,63733,Q107022721,,no change
+2026-12-15T09:56:34Z,hessbio,person,4137,Q131769083,2582934460,source for date of birth; source for place of birth; source for date of death; source for place of death; religion
+2026-12-15T09:56:35Z,saebi,person,9438,Q76682,2582934467,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:56:35Z,bpn,person,34312659,Q2002765,,no change
+2026-12-15T09:56:36Z,dodis,person,P40985,Q110562214,2582934476,source for date of birth; source for place of birth; date of death (more precise)
+2026-12-15T09:56:36Z,lex,person,John_Alexander_MacDonald,Q128702,,no change
+2026-12-15T09:56:37Z,ndb,person,118577018,Q164889,2582934486,religion; source for father; source for spouse; source for child
+2026-12-15T09:56:38Z,oebl,person,R/Reinold_Ferdinand_1885_1935,Q2694466,2582934492,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T09:56:38Z,wgw,person,63734,Q107022649,,no change
+2026-12-15T09:56:39Z,hessbio,person,4139,Q135410579,2582934502,place of birth; source for place of death; religion
+2026-12-15T09:56:40Z,saebi,person,9439,Q1251626,2582934515,source for place of birth; source for place of death; source for occupation
+2026-12-15T09:56:41Z,bpn,person,34316591,Q107362855,2582934522,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-15T09:56:42Z,dodis,person,P41002,Q78074897,2582934530,source for date of birth; source for date of death
+2026-12-15T09:56:42Z,lex,person,John_Allsebrook_Simon,Q333091,,no change
+2026-12-15T09:56:43Z,ndb,person,118577131,Q76480,2582934541,source for date of birth; religion; source for occupation; source for father; source for sibling; source for spouse
+2026-12-15T09:56:44Z,oebl,person,R/Reinsberg_Josef_1844_1930,Q15830263,2582934551,source for date of birth; source for date of death; source for place of death
+2026-12-15T09:56:45Z,wgw,person,63735,Q1733318,2582934559,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T09:56:46Z,hessbio,person,4140,Q135399526,2582934567,source for place of birth
+2026-12-15T09:56:47Z,saebi,person,944,Q1392177,2582934575,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T09:56:48Z,bpn,person,34316790,Q503991,2582934585,source for place of birth; source for place of death
+2026-12-15T09:56:49Z,dodis,person,P41009,Q7527276,2582934596,source for date of birth; source for place of birth; source for date of death; place of death; source for occupation; source for child
+2026-12-15T10:00:41Z,lex,person,John_Aloysius_Costello,Q381690,2582936999,source for date of birth; source for date of death
+2026-12-15T10:00:42Z,ndb,person,118577158,Q77087,2582937011,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; source for father; source for sibling
+2026-12-15T10:00:42Z,oebl,person,R/Reinthaler_Johannes_1824_1862,Q61198221,2582937025,source for place of birth; place of death; source for occupation
+2026-12-15T10:00:42Z,wgw,person,63736,Q107022726,,no change
+2026-12-15T10:00:43Z,hessbio,person,4142,Q131768511,2582937041,source for date of birth; source for date of death; source for place of death
+2026-12-15T10:00:45Z,saebi,person,9440,Q1720567,2582937054,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:00:45Z,bpn,person,34324060,Q79148,,no change
+2026-12-15T10:00:46Z,dodis,person,P41010,Q336050,2582937069,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:00:47Z,lex,person,John_Ambrose_Fleming,Q128823,2582937081,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-15T10:00:48Z,ndb,person,118577166,Q37030,2582937100,source for date of birth; source for date of death; source for place of death; source for occupation; source for sibling; source for spouse; source for child
+2026-12-15T10:00:49Z,oebl,person,R/Reinthaler_Marie_1869_1947,Q60820542,2582937106,source for place of birth; source for occupation
+2026-12-15T10:00:49Z,wgw,person,63737,Q107022661,,no change
+2026-12-15T10:00:50Z,hessbio,person,4145,Q1692462,2582937120,source for date of birth; source for date of death; occupation; religion
+2026-12-15T10:00:51Z,saebi,person,9443,Q101431,2582937130,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:00:52Z,bpn,person,34328429,Q110083233,2582937140,place of birth; place of death; sex or gender
+2026-12-15T10:00:53Z,dodis,person,P41014,Q21592068,2582937152,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; source for child
+2026-12-15T10:00:53Z,lex,person,John_Anderson,Q3296918,,no change
+2026-12-15T10:00:54Z,ndb,person,118577190,Q76823,2582937166,source for date of birth; source for date of death; place of birth (more precise); source for place of death; religion; source for occupation; source for spouse
+2026-12-15T10:00:55Z,oebl,person,R/Reis_Isaak_1885_1943,Q4311974,2582937179,occupation; source for occupation
+2026-12-15T10:00:55Z,wgw,person,63738,Q107022710,,no change
+2026-12-15T10:00:56Z,hessbio,person,4146,Q124937,2582937198,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:00:57Z,saebi,person,9444,Q43598230,2582937213,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-15T10:00:58Z,bpn,person,34340085,Q117187266,2582937228,source for date of birth; source for date of death; source for place of birth
+2026-12-15T10:00:58Z,dodis,person,P41016,Q16980193,,no change
+2026-12-15T10:00:59Z,lex,person,John_Arbuthnot_Fisher,Q334999,2582937243,source for date of birth; source for date of death
+2026-12-15T10:01:00Z,ndb,person,11857731X,Q57135,2582937258,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; source for father
+2026-12-15T10:01:01Z,oebl,person,R/Reis_Wiktor-Feliks_1875_1943,Q60820547,2582937270,source for date of death; source for place of death; source for occupation
+2026-12-15T10:01:01Z,wgw,person,63739,Q107022703,,no change
+2026-12-15T10:01:02Z,hessbio,person,4147,Q106152,2582937282,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:01:03Z,saebi,person,9445,Q100383591,2582937294,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:01:04Z,bpn,person,34340510,Q2665650,2582937306,source for place of death
+2026-12-15T10:01:04Z,dodis,person,P4102,Q15428212,,no change
+2026-12-15T10:01:05Z,lex,person,John_Arden,Q555621,2582937317,source for date of birth; source for date of death
+2026-12-15T10:01:06Z,ndb,person,118577344,Q57211,2582937326,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; father
+2026-12-15T10:01:07Z,oebl,person,R/Reisacher_Alois_1817_1890,Q29561704,2582937338,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:01:07Z,wgw,person,63740,Q107022679,,no change
+2026-12-15T10:01:08Z,hessbio,person,4148,Q135399595,2582937350,source for place of death; source for occupation; religion
+2026-12-15T10:01:09Z,saebi,person,9446,Q1897458,2582937360,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:01:10Z,bpn,person,34341074,Q108294704,2582937371,date of birth (more precise); date of death (more precise); source for place of birth; place of death
+2026-12-15T10:01:10Z,dodis,person,P41025,Q120974,,no change
+2026-12-15T10:01:11Z,lex,person,John_Ashbery,Q29418,2582937382,source for date of birth; source for date of death
+2026-12-15T10:01:12Z,ndb,person,118577352,Q112184,2582937391,occupation
+2026-12-15T10:01:13Z,oebl,person,R/Reisch_Emil_1863_1933,Q1336729,2582937403,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:01:13Z,wgw,person,63741,Q107022752,,no change
+2026-12-15T10:01:14Z,hessbio,person,4149,Q94762468,2582937417,source for date of birth; source for place of birth; source for date of death; source for place of death; religion
+2026-12-15T10:01:15Z,saebi,person,9447,Q2574508,2582937432,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:01:16Z,bpn,person,34344171,Q21549767,2582937444,date of death
+2026-12-15T10:01:16Z,dodis,person,P41026,Q27765127,,no change
+2026-12-15T10:01:17Z,lex,person,John_B._Anderson,Q936548,2582937454,other names; source for date of birth; source for date of death
+2026-12-15T10:01:18Z,ndb,person,118577360,Q2088228,2582937464,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:01Z,oebl,person,R/Reisch_Franz_1863_1920,Q23014013,2582937879,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:02Z,wgw,person,63743,Q28871869,2582937895,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:02:03Z,hessbio,person,4150,Q139000793,2582937906,source for date of birth; source for place of birth; source for date of death; place of death
+2026-12-15T10:02:04Z,saebi,person,9449,Q55677493,2582937920,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:02:05Z,bpn,person,34347071,Q13136130,2582937935,source for date of death; source for place of death
+2026-12-15T10:02:05Z,dodis,person,P41027,Q5745987,,no change
+2026-12-15T10:02:07Z,lex,person,John_B._Watson,Q217477,2582937953,source for date of birth; source for date of death
+2026-12-15T10:02:08Z,ndb,person,118577379,Q670805,2582937965,source for occupation; occupation; child; source for child
+2026-12-15T10:02:08Z,oebl,person,R/Reisch_Richard_1866_1938,Q1531637,2582937976,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:09Z,wgw,person,63745,Q107022697,2582937986,occupation
+2026-12-15T10:02:10Z,hessbio,person,4152,Q131768886,2582937998,source for date of birth; source for place of birth; source for date of death; source for place of death; religion
+2026-12-15T10:02:11Z,saebi,person,945,Q5602007,2582938011,source for place of death
+2026-12-15T10:02:12Z,bpn,person,34347628,Q110083229,2582938025,place of birth; place of death
+2026-12-15T10:02:13Z,dodis,person,P41028,Q2637721,2582938034,source for place of birth; source for place of death
+2026-12-15T10:02:14Z,lex,person,John_Bagot_Glubb,Q738358,2582938046,source for date of birth; source for date of death
+2026-12-15T10:02:16Z,ndb,person,11857745X,Q44054,2582938060,source for date of birth; source for place of birth; source for occupation; source for father; source for sibling
+2026-12-15T10:02:17Z,oebl,person,R/Reischek_Andreas_1845_1902,Q89152,2582938069,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:18Z,wgw,person,63746,Q55843603,2582938082,date of birth (more precise); place of birth; date of death (more precise); place of death; occupation; source for occupation
+2026-12-15T10:02:18Z,hessbio,person,4153,Q55134116,2582938090,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:02:19Z,saebi,person,9451,Q1292765,2582938103,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:02:20Z,bpn,person,34348792,Q18093176,2582938111,source for place of birth
+2026-12-15T10:02:21Z,dodis,person,P4103,Q1036648,2582938121,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:02:22Z,lex,person,John_Bahcall,Q710842,2582938130,source for date of birth; source for date of death
+2026-12-15T10:02:24Z,ndb,person,118577506,Q91461,2582938145,religion
+2026-12-15T10:02:24Z,oebl,person,R/Reischer_Thomas_1781_1871,Q60820551,2582938156,source for date of birth; source for place of death
+2026-12-15T10:02:25Z,wgw,person,63747,Q28076737,2582938167,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:02:26Z,hessbio,person,4154,Q30077288,2582938174,source for place of birth; source for place of death; religion
+2026-12-15T10:02:28Z,saebi,person,9452,Q1732621,2582938186,source for date of birth; source for date of death; occupation
+2026-12-15T10:02:28Z,bpn,person,34350884,Q1430755,2582938197,source for place of birth; source for place of death
+2026-12-15T10:02:28Z,dodis,person,P41030,Q434240,,no change
+2026-12-15T10:02:30Z,lex,person,John_Baldessari,Q683378,2582938212,source for date of birth; source for date of death
+2026-12-15T10:02:31Z,ndb,person,118577565,Q96023,2582938220,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; source for father; source for child; child
+2026-12-15T10:02:31Z,oebl,person,R/Reischl_Josef_1842_1892,Q60820556,2582938231,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:32Z,wgw,person,63748,Q1633125,2582938241,source for date of birth; source for place of birth; source for date of death; occupation; source for occupation
+2026-12-15T10:02:33Z,hessbio,person,4155,Q1733237,2582938254,source for date of birth; source for date of death; place of death; occupation; source for occupation; religion
+2026-12-15T10:02:34Z,saebi,person,9454,Q20180617,2582938266,source for place of death; occupation
+2026-12-15T10:02:35Z,bpn,person,34361585,Q102347786,2582938279,date of birth (more precise); date of death (more precise); place of death
+2026-12-15T10:02:37Z,dodis,person,P41038,Q7493375,2582938292,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-15T10:02:37Z,lex,person,John_Bale,Q1234985,2582938303,source for date of birth; source for date of death
+2026-12-15T10:02:38Z,ndb,person,118577611,Q24699209,2582938313,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; source for father
+2026-12-15T10:02:39Z,oebl,person,R/Reiser_Fridolin_1843_1909,Q26774582,2582938329,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-15T10:02:39Z,wgw,person,63752,Q107022676,,no change
+2026-12-15T10:02:40Z,hessbio,person,4156,Q13402884,2582938339,source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:02:41Z,saebi,person,9456,Q19285404,2582938357,source for occupation
+2026-12-15T10:02:42Z,bpn,person,34362548,Q23308808,2582938367,source for place of birth; source for place of death
+2026-12-15T10:02:43Z,dodis,person,P41042,Q5431237,2582938384,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:02:43Z,lex,person,John_Balliol,Q310065,,no change
+2026-12-15T10:02:45Z,ndb,person,118577638,Q60030,2582938395,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-15T10:02:45Z,oebl,person,R/Reiser_Matthaeus_1830_1895,Q12796078,2582938402,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:02:46Z,wgw,person,63754,Q104222656,2582938410,source for date of birth; occupation; source for occupation
+2026-12-15T10:14:12Z,hessbio,person,4157,Q131768259,2582942504,source for place of birth; source for place of death; occupation; religion
+2026-12-15T10:14:13Z,saebi,person,946,Q15437861,2582942522,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:14:15Z,bpn,person,34370025,Q2800265,2582942537,place of birth
+2026-12-15T10:14:15Z,dodis,person,P41053,Q2645035,2582942552,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:14:17Z,lex,person,John_Barbirolli,Q346432,2582942565,source for date of birth; source for date of death
+2026-12-15T10:14:18Z,ndb,person,118577646,Q216409,2582942579,source for date of birth; source for date of death; source for place of birth; source for religion; source for occupation; occupation; source for father
+2026-12-15T10:14:18Z,oebl,person,R/Reiser_Othmar_1792_1868,Q15097330,2582942591,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:14:18Z,wgw,person,63757,Q28846453,,no change
+2026-12-15T10:14:19Z,hessbio,person,4158,Q19273533,2582942602,source for place of death; occupation
+2026-12-15T10:14:20Z,saebi,person,9461,Q1512953,2582942619,source for date of birth; source for date of death; source for place of death
+2026-12-15T10:14:21Z,bpn,person,34373707,Q2536445,2582942630,source for place of death
+2026-12-15T10:14:21Z,dodis,person,P4106,Q117474,,no change
+2026-12-15T10:14:23Z,lex,person,John_Bardeen,Q949,2582942645,source for date of birth; source for date of death
+2026-12-15T10:14:24Z,ndb,person,118577654,Q96564,2582942658,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation; source for father; sibling
+2026-12-15T10:14:24Z,oebl,person,R/Reiser_Othmar_1861_1936,Q2260639,2582942671,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-15T10:14:25Z,wgw,person,6376,Q60623783,2582942683,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:14:26Z,hessbio,person,4159,Q22694560,2582942693,source for date of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-15T10:14:27Z,saebi,person,9462,Q1477033,2582942706,source for date of birth; source for date of death; occupation
+2026-12-15T10:14:27Z,bpn,person,34377457,Q29421960,,no change
+2026-12-15T10:14:27Z,dodis,person,P4110,Q1383856,,no change
+2026-12-15T10:14:29Z,lex,person,John_Barry,Q111074,2582942716,source for date of birth; source for date of death
+2026-12-15T10:14:30Z,ndb,person,118577662,Q516121,2582942726,source for date of death; source for place of birth; source for place of death; religion; source for occupation; father; sibling
+2026-12-15T10:14:30Z,oebl,person,R/Reisich_Josef_1795_1865,Q60820559,2582942736,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:14:31Z,wgw,person,6381,Q2150882,2582942743,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:14:32Z,hessbio,person,4160,Q131768792,2582942752,source for place of birth; source for place of death; source for occupation; religion
+2026-12-15T10:14:33Z,saebi,person,9463,Q1115856,2582942764,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:14:34Z,bpn,person,34382979,Q545343,2582942776,source for place of birth; source for place of death
+2026-12-15T10:14:35Z,dodis,person,P41125,Q78058041,2582942784,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:14:35Z,lex,person,John_Barrymore,Q95034,,no change
+2026-12-15T10:14:36Z,ndb,person,118577697,Q1328952,2582942794,source for date of birth; source for date of death; source for place of death; religion; source for occupation; father
+2026-12-15T10:14:37Z,oebl,person,R/Reisinger_Franz_1838_1905,Q59601933,2582942804,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-15T10:14:38Z,wgw,person,6382,Q1515186,2582942816,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:14:39Z,hessbio,person,4162,Q134895194,2582942825,source for place of death; religion
+2026-12-15T10:14:40Z,saebi,person,9464,Q1512303,2582942832,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:14:40Z,bpn,person,34383378,Q110083015,,no change
+2026-12-15T10:14:41Z,dodis,person,P41126,Q96268613,2582942844,source for date of death
+2026-12-15T10:14:42Z,lex,person,John_Barth,Q315683,2582942856,other names; source for date of birth; source for date of death
+2026-12-15T10:14:43Z,ndb,person,11857776X,Q157073,2582942867,source for date of birth; source for date of death; source for father; source for spouse; source for child
+2026-12-15T10:14:44Z,oebl,person,R/Reisinger_Leopold_1872_1940,Q60820565,2582942880,source for place of death; source for occupation
+2026-12-15T10:14:44Z,wgw,person,6384,Q80441361,,no change
+2026-12-15T10:14:45Z,hessbio,person,4163,Q1875362,2582942886,source for date of birth; source for place of birth; source for place of death; occupation; religion
+2026-12-15T10:14:47Z,saebi,person,9467,Q1461616,2582942902,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:14:48Z,bpn,person,34383498,Q55807501,2582942905,source for place of birth
+2026-12-15T10:14:49Z,dodis,person,P41150,Q96281452,2582942911,source for date of birth; source for place of birth; source for date of death; source for place of death; sibling
+2026-12-15T10:14:49Z,lex,person,John_Bartholomew,Q6220924,,no change
+2026-12-15T10:14:50Z,ndb,person,118577867,Q131706,2582942922,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:14:51Z,oebl,person,R/Reisinger_Wenzel-Julius_1828_1893,Q2077278,2582942931,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:14:52Z,wgw,person,6385,Q102227653,2582942938,source for date of death; occupation
+2026-12-15T10:14:53Z,hessbio,person,4164,Q19215052,2582942944,source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-15T10:14:54Z,saebi,person,9469,Q1705511,2582942952,source for occupation; occupation
+2026-12-15T10:16:05Z,bpn,person,34384661,Q19744045,2582943569,source for place of birth; source for place of death
+2026-12-15T10:16:06Z,dodis,person,P41153,Q1296566,2582943576,source for date of birth; source for place of birth; source for date of death
+2026-12-15T10:16:07Z,lex,person,John_Baskerville,Q455265,2582943582,source for date of death
+2026-12-15T10:16:08Z,ndb,person,118577891,Q157491,2582943591,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:16:09Z,oebl,person,R/Reiss_Anton_1741_1815,Q94577425,2582943597,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:16:10Z,wgw,person,6388,Q59653400,2582943605,source for date of birth; place of birth (more precise); source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:16:11Z,hessbio,person,4166,Q131768978,2582943614,source for date of birth; source for date of death; occupation
+2026-12-15T10:16:12Z,saebi,person,947,Q1036685,2582943620,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:16:13Z,bpn,person,34392317,Q3164003,2582943631,source for place of birth; source for place of death
+2026-12-15T10:16:14Z,dodis,person,P41160,Q78060404,2582943640,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:16:15Z,lex,person,John_Bates_Clark,Q704893,2582943647,source for date of birth; source for date of death
+2026-12-15T10:16:16Z,ndb,person,118577905,Q47365,2582943654,source for date of birth; source for religion; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:16:17Z,oebl,person,R/Reiss_Eduard_1850_1907,Q1289662,2582943659,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:16:18Z,wgw,person,6390,Q490381,2582943672,source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:16:19Z,hessbio,person,4167,Q95009269,2582943683,source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-15T10:16:20Z,saebi,person,9472,Q2590925,2582943690,source for place of birth; source for occupation
+2026-12-15T10:16:21Z,bpn,person,34392629,Q21547438,2582943695,source for place of birth; source for place of death
+2026-12-15T10:16:22Z,dodis,person,P4118,Q94811331,2582943704,source for date of birth
+2026-12-15T10:16:23Z,lex,person,John_Bauer,Q214043,2582943716,source for date of birth; source for date of death
+2026-12-15T10:16:24Z,ndb,person,118578049,Q55847882,2582943721,source for religion; source for occupation
+2026-12-15T10:16:25Z,oebl,person,R/Reiss_Heinrich_1799_1875,Q94764976,2582943727,source for place of birth; source for place of death; occupation
+2026-12-15T10:16:25Z,wgw,person,63909,Q107022751,,no change
+2026-12-15T10:16:26Z,hessbio,person,4168,Q55847410,2582943737,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:16:27Z,saebi,person,9473,Q828016,2582943750,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:16:28Z,bpn,person,34396308,Q2464682,2582943758,place of birth; place of death
+2026-12-15T10:16:28Z,dodis,person,P4119,Q76887,,no change
+2026-12-15T10:16:29Z,lex,person,John_Becker,Q12320154,2582943771,source for date of birth; source for date of death
+2026-12-15T10:16:30Z,ndb,person,118578081,Q1517028,2582943779,religion
+2026-12-15T10:16:31Z,oebl,person,R/Reiss_Wladyslaw_1866_1916,Q96083206,2582943789,source for date of birth; source for place of death; source for occupation
+2026-12-15T10:16:32Z,wgw,person,6391,Q7349,2582943798,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:16:33Z,hessbio,person,4169,Q55680830,2582943808,source for place of birth; source for place of death; source for occupation; occupation; source for spouse
+2026-12-15T10:16:34Z,saebi,person,9477,Q1600792,2582943814,source for occupation
+2026-12-15T10:16:35Z,bpn,person,34397929,Q2085343,2582943824,place of birth; place of death
+2026-12-15T10:16:36Z,dodis,person,P41198,Q13683922,2582943835,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:16:36Z,lex,person,John_Beloff,Q1699304,,no change
+2026-12-15T10:16:37Z,ndb,person,11857809X,Q1598262,2582943848,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for child
+2026-12-15T10:16:38Z,oebl,person,R/Reissacher_Karl_1820_1871,Q60820569,2582943859,source for place of birth; source for place of death; occupation
+2026-12-15T10:16:38Z,wgw,person,63932,Q107022749,,no change
+2026-12-15T10:16:39Z,hessbio,person,4170,Q63486178,2582943872,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-15T10:16:40Z,saebi,person,9478,Q1668424,2582943888,source for date of birth; source for place of death; source for occupation
+2026-12-15T10:16:41Z,bpn,person,34408434,Q21547725,2582943899,place of birth; place of death
+2026-12-15T10:16:41Z,dodis,person,P4120,Q58620,,no change
+2026-12-15T10:16:41Z,lex,person,John_Belushi,Q23858,,no change
+2026-12-15T10:16:42Z,ndb,person,118578103,Q88953,2582943909,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; father; source for sibling
+2026-12-15T10:16:43Z,oebl,person,R/Reissek_Siegfried_1819_1871,Q7510683,2582943924,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:16:43Z,wgw,person,63933,Q107022720,,no change
+2026-12-15T10:16:44Z,hessbio,person,4172,Q131768320,2582943938,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-15T10:16:45Z,saebi,person,9479,Q1793988,2582943955,source for place of birth; source for place of death; occupation
+2026-12-15T10:16:46Z,bpn,person,34409275,Q55771404,2582943967,source for date of birth; source for date of death; source for place of birth
+2026-12-15T10:16:47Z,dodis,person,P41206,Q55673961,2582943980,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:17:09Z,lex,person,John_Bennett_Fenn,Q106738,2582944201,source for date of death
+2026-12-15T10:17:10Z,ndb,person,118578170,Q315357,2582944214,source for place of birth; source for place of death; occupation; source for occupation
+2026-12-15T10:17:11Z,oebl,person,R/Reissenberger_Karl-Friedrich_1849_1921,Q24288135,2582944222,place of birth; place of death; occupation; source for occupation
+2026-12-15T10:17:12Z,wgw,person,63939,Q1384311,2582944231,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:17:13Z,hessbio,person,4173,Q1874239,2582944240,source for place of birth; source for date of death; source for occupation; occupation; religion; father
+2026-12-15T10:17:14Z,saebi,person,948,Q86590,2582944248,source for place of death; occupation
+2026-12-15T10:17:15Z,bpn,person,34411489,Q2538170,2582944258,source for date of death
+2026-12-15T10:17:15Z,dodis,person,P41209,Q106282,,no change
+2026-12-15T10:17:15Z,lex,person,John_Berger,Q382604,,no change
+2026-12-15T10:17:16Z,ndb,person,118578472,Q67737,2582944263,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; source for father; sibling
+2026-12-15T10:17:17Z,oebl,person,R/Reissenberger_Ludwig_1819_1895,Q1159676,2582944269,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-15T10:17:18Z,wgw,person,6396,Q94818372,2582944278,source for date of birth; place of birth; source for date of death; place of death; source for occupation
+2026-12-15T10:17:19Z,hessbio,person,4175,Q55683784,2582944290,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion; father; child
+2026-12-15T10:17:20Z,saebi,person,9482,Q18223617,2582944301,occupation; source for occupation
+2026-12-15T10:17:21Z,bpn,person,34413074,Q3104310,2582944306,source for place of birth
+2026-12-15T10:17:22Z,dodis,person,P41215,Q76297,2582944313,source for date of birth; source for date of death
+2026-12-15T10:17:22Z,lex,person,John_Bernard_Burke,Q4892968,,no change
+2026-12-15T10:17:23Z,ndb,person,118578529,Q506561,2582944324,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-15T10:17:24Z,oebl,person,R/Reisser_Christoph_1836_1892,Q1085695,2582944331,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:17:25Z,wgw,person,6398,Q1433760,2582944339,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:17:26Z,hessbio,person,4176,Q131769807,2582944346,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; child
+2026-12-15T10:17:27Z,saebi,person,9484,Q22951227,2582944355,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-15T10:17:28Z,bpn,person,34413966,Q105947752,2582944366,source for place of birth; source for place of death
+2026-12-15T10:17:29Z,dodis,person,P4122,Q1582454,2582944376,source for date of birth; source for place of birth; source for date of death; source for place of death; source for father; source for sibling; source for mother; source for child
+2026-12-15T10:17:29Z,lex,person,John_Berryman,Q522192,,no change
+2026-12-15T10:17:31Z,ndb,person,118578537,Q9061,2582944390,source for date of birth; source for date of death; source for place of birth; source for place of death; source for father; source for spouse; source for child
+2026-12-15T10:17:31Z,oebl,person,R/Reisser_Franz-De-P-Michael_1769_1835,Q55892036,2582944394,source for date of death; source for place of birth; source for place of death; occupation
+2026-12-15T10:17:32Z,wgw,person,6401,Q59653268,2582944400,source for date of birth; source for date of death; place of death; source for occupation
+2026-12-15T10:17:34Z,hessbio,person,4177,Q1634185,2582944408,source for date of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:17:35Z,saebi,person,9485,Q1328654,2582944416,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-15T10:17:36Z,bpn,person,34414287,Q7336,2582944423,source for date of birth
+2026-12-15T10:17:36Z,dodis,person,P41225,Q12346971,,no change
+2026-12-15T10:17:37Z,lex,person,John_Bertrand,Q1699327,2582944431,source for date of birth
+2026-12-15T10:17:38Z,ndb,person,118578790,Q700094,2582944439,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; father; sibling; spouse
+2026-12-15T10:17:39Z,oebl,person,R/Reitenberger_Kaspar-Karl_1779_1860,Q1407979,2582944448,source for date of birth; source for date of death; source for place of birth
+2026-12-15T10:17:39Z,wgw,person,6402,Q59601798,2582944460,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:17:41Z,hessbio,person,4178,Q94922186,2582944468,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion
+2026-12-15T10:17:42Z,saebi,person,9489,Q1581939,2582944481,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:17:42Z,bpn,person,34420517,Q46999103,,no change
+2026-12-15T10:17:42Z,dodis,person,P4123,Q1423691,2582944490,source for date of birth; source for date of death; source for place of death
+2026-12-15T10:17:42Z,lex,person,John_Betjeman,Q962308,,no change
+2026-12-15T10:17:43Z,ndb,person,118578812,Q125405,2582944497,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:17:45Z,oebl,person,R/Reiter_Franz-Sales_1835_1888,Q98925471,2582944507,source for occupation
+2026-12-15T10:17:46Z,wgw,person,64029,Q23795651,2582944517,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-15T10:17:46Z,hessbio,person,4179,Q94937983,2582944527,source for place of birth; occupation; source for occupation
+2026-12-15T10:17:48Z,saebi,person,949,Q1567885,2582944539,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-15T10:17:49Z,bpn,person,34421666,Q17424967,2582944548,source for date of birth
+2026-12-15T10:17:49Z,dodis,person,P41234,Q27118,,no change
+2026-12-15T10:17:50Z,lex,person,John_Blow,Q311110,2582944562,source for date of birth
+2026-12-15T10:17:51Z,ndb,person,118578863,Q874720,2582944574,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; child
+2026-12-15T10:29:21Z,oebl,person,R/Reiter_Franz-X_1875_1918,Q94764942,2582949078,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:29:22Z,wgw,person,64038,Q112230,2582949096,source for date of birth; source for occupation
+2026-12-15T10:29:23Z,hessbio,person,4180,Q60845648,2582949114,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; source for religion; source for child
+2026-12-15T10:29:24Z,saebi,person,9490,Q1363359,2582949125,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-15T10:29:25Z,bpn,person,34424710,Q2480480,2582949139,source for place of birth; source for place of death
+2026-12-15T10:29:25Z,dodis,person,P41237,Q11218529,,no change
+2026-12-15T10:29:26Z,lex,person,John_Boehner,Q11702,2582949150,source for date of birth
+2026-12-15T10:29:28Z,ndb,person,118578952,Q1612068,2582949164,source for date of birth; source for date of death; religion; father; source for spouse; source for child
+2026-12-15T10:29:28Z,oebl,person,R/Reiter_Johann-Bapt_1813_1890,Q1692583,2582949169,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:29:29Z,wgw,person,64074,Q115590134,2582949179,occupation
+2026-12-15T10:29:30Z,hessbio,person,4181,Q94931420,2582949192,place of birth; place of death; source for occupation; occupation; religion; father
+2026-12-15T10:29:31Z,saebi,person,9491,Q1581946,2582949203,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:29:32Z,bpn,person,34432047,Q2618775,2582949217,place of birth; place of death
+2026-12-15T10:29:33Z,dodis,person,P41247,Q16649335,2582949228,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:29:33Z,lex,person,John_Boorman,Q55277,,no change
+2026-12-15T10:29:34Z,ndb,person,118578995,Q170333,2582949244,source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-15T10:29:35Z,oebl,person,R/Reiter_Johannes-Maria_1851_1924,Q126121488,2582949254,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:29:36Z,wgw,person,64122,Q28869659,2582949266,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:29:37Z,hessbio,person,4182,Q55849104,2582949276,occupation; religion
+2026-12-15T10:29:38Z,saebi,person,9492,Q1581966,2582949290,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:29:39Z,bpn,person,34434918,Q1858404,2582949301,place of death
+2026-12-15T10:29:39Z,dodis,person,P4125,Q76439,,no change
+2026-12-15T10:29:39Z,lex,person,John_Bowlby,Q128868,,no change
+2026-12-15T10:29:40Z,ndb,person,118579029,Q188634,2582949309,source for date of birth; source for date of death; source for place of death; religion; source for spouse
+2026-12-15T10:29:41Z,oebl,person,R/Reiter_Josef_1805_1876,Q98908039,2582949319,source for place of birth; source for place of death; occupation
+2026-12-15T10:29:42Z,wgw,person,64123,Q1694312,2582949333,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:29:43Z,hessbio,person,4183,Q14564130,2582949343,source for date of birth; source for place of birth; source for occupation; religion; sibling
+2026-12-15T10:29:44Z,saebi,person,9493,Q99519,2582949351,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:29:45Z,bpn,person,34434926,Q46998677,2582949363,source for place of death
+2026-12-15T10:29:46Z,dodis,person,P4127,Q2161702,2582949374,source for date of birth; source for date of death
+2026-12-15T10:29:47Z,lex,person,John_Boyd_Orr,Q315143,2582949383,source for date of birth; source for date of death
+2026-12-15T10:29:48Z,ndb,person,118579126,Q1461045,2582949392,source for date of birth; source for date of death; religion; source for occupation; father
+2026-12-15T10:29:49Z,oebl,person,R/Reiter_Josef_1845_1931,Q98908040,2582949402,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-15T10:29:50Z,wgw,person,64125,Q100974403,2582949414,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:29:51Z,hessbio,person,4185,Q131768401,2582949422,source for date of birth; source for place of birth; place of death; religion; father
+2026-12-15T10:29:52Z,saebi,person,9495,Q1698230,2582949434,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:29:53Z,bpn,person,34437260,Q2153888,2582949445,source for place of birth; source for place of death
+2026-12-15T10:29:54Z,dodis,person,P41290,Q318143,2582949455,source for date of birth; source for date of death
+2026-12-15T10:29:56Z,lex,person,John_Boydell,Q321419,2582949465,source for date of birth; source for date of death
+2026-12-15T10:29:56Z,ndb,person,118579150,Q1698009,2582949472,source for religion
+2026-12-15T10:29:57Z,oebl,person,R/Reiter_Josef_1862_1939,Q1705538,2582949483,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:29:58Z,wgw,person,64127,Q106949966,2582949491,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:29:59Z,hessbio,person,4186,Q55684115,2582949499,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; father
+2026-12-15T10:30:00Z,saebi,person,9497,Q21416162,2582949506,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:30:01Z,bpn,person,34440227,Q474519,2582949515,source for place of birth; source for place of death
+2026-12-15T10:30:02Z,dodis,person,P413,Q29034386,2582949527,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:30:04Z,lex,person,John_Braine,Q725344,2582949536,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-15T10:33:29Z,ndb,person,118579177,Q456983,2582950777,source for date of birth; source for date of death; source for place of death; source for religion; source for occupation; source for father; source for sibling
+2026-12-15T10:33:30Z,oebl,person,R/Reiter_Matthaeus-Simon_1750_1828,Q55126034,2582950787,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-15T10:33:31Z,wgw,person,6415,Q78850,2582950797,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:34:13Z,hessbio,person,4187,Q131769856,2582951115,source for date of birth; source for place of birth; place of death; source for occupation; religion; father; child
+2026-12-15T10:34:14Z,saebi,person,9499,Q61585,2582951125,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:34:14Z,bpn,person,34440902,Q66373829,,no change
+2026-12-15T10:34:15Z,dodis,person,P4132,Q78061847,2582951130,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:34:16Z,lex,person,John_Bright,Q176524,2582951144,source for date of birth; source for date of death
+2026-12-15T10:34:17Z,ndb,person,118579185,Q689388,2582951152,date of baptism; source for date of death; source for place of death; religion; source for occupation; occupation; source for father; sibling
+2026-12-15T10:34:18Z,oebl,person,R/Reiterer_Ernst_1851_1923,Q1359900,2582951159,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:34:19Z,wgw,person,6420,Q19278781,2582951170,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:34:20Z,hessbio,person,4188,Q60842920,2582951180,source for date of birth; source for date of death; source for place of death; occupation; religion; child
+2026-12-15T10:34:21Z,saebi,person,95,Q679477,2582951191,source for place of birth; source for place of death; occupation; source for occupation
+2026-12-15T10:34:21Z,bpn,person,34444636,Q2610622,,no change
+2026-12-15T10:34:22Z,dodis,person,P41325,Q3122251,2582951200,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-15T10:34:23Z,lex,person,John_Brown,Q189366,2582951214,source for date of birth; source for date of death
+2026-12-15T10:34:24Z,ndb,person,118579215,Q108245,2582951228,source for date of birth; source for date of death; source for religion; source for occupation; father; child
+2026-12-15T10:34:25Z,oebl,person,R/Reiterer_Josef_1821_1895,Q56033780,2582951236,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:34:26Z,wgw,person,64221,Q854786,2582951247,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:34:27Z,hessbio,person,4189,Q15432527,2582951256,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:34:28Z,saebi,person,950,Q1506568,2582951270,source for place of death; occupation
+2026-12-15T10:34:29Z,bpn,person,34447969,Q20652357,2582951278,source for place of death
+2026-12-15T10:34:29Z,dodis,person,P4133,Q96318923,,no change
+2026-12-15T10:34:30Z,lex,person,John_Bunyan,Q108206,2582951291,source for place of birth; source for place of death
+2026-12-15T10:34:31Z,ndb,person,11857924X,Q77626,2582951303,source for date of birth; source for date of death; source for place of death; religion; occupation; source for father; child
+2026-12-15T10:34:32Z,oebl,person,R/Reiterer_Karl_1860_1934,Q55680537,2582951316,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-15T10:34:33Z,wgw,person,64224,Q5724446,2582951334,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:34:34Z,hessbio,person,4190,Q94761177,2582951344,source for date of birth; occupation; source for occupation
+2026-12-15T10:34:35Z,saebi,person,9501,Q55843307,2582951357,source for place of birth; source for occupation
+2026-12-15T10:34:36Z,bpn,person,34449720,Q18608156,2582951371,source for place of birth; source for place of death
+2026-12-15T10:34:37Z,dodis,person,P41333,Q61855,2582951385,source for date of birth; source for date of death
+2026-12-15T10:34:37Z,lex,person,John_Burgoyne,Q436775,,no change
+2026-12-15T10:34:38Z,ndb,person,118579290,Q66665,2582951398,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for sibling; source for child
+2026-12-15T10:34:39Z,oebl,person,R/Reither_Josef_1880_1950,Q1705539,2582951410,source for date of birth; source for date of death; source for place of birth; source for occupation; occupation
+2026-12-15T10:34:40Z,wgw,person,64249,Q101384796,2582951421,source for date of birth; source for place of birth
+2026-12-15T10:34:41Z,hessbio,person,4191,Q94761100,2582951432,source for date of birth; place of birth; source for date of death; place of death; source for occupation; occupation
+2026-12-15T10:34:42Z,saebi,person,9503,Q94921204,2582951443,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:34:43Z,bpn,person,34449953,Q21547749,2582951454,place of birth
+2026-12-15T10:34:44Z,dodis,person,P41380,Q521095,2582951465,source for date of death; source for occupation; source for father
+2026-12-15T10:34:44Z,lex,person,John_Burnet,Q725050,,no change
+2026-12-15T10:34:45Z,ndb,person,118579320,Q71973,2582951474,source for date of birth; source for date of death; source for place of birth; source for place of death; religion
+2026-12-15T10:34:46Z,oebl,person,R/Reithmann_Christian_1818_1909,Q113086,2582951481,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:34:47Z,wgw,person,64264,Q16983790,2582951487,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:34:48Z,hessbio,person,4192,Q131769932,2582951498,source for date of birth; place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-15T10:34:49Z,saebi,person,9504,Q1512327,2582951506,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-15T10:34:49Z,bpn,person,34450910,Q68202,,no change
+2026-12-15T10:34:50Z,dodis,person,P41399,Q313707,2582951514,source for date of death; source for occupation
+2026-12-15T10:34:50Z,lex,person,John_Burns,Q337515,,no change
+2026-12-15T10:34:51Z,ndb,person,118579347,Q44530,2582951524,source for date of birth; source for date of death; source for place of birth; source for place of death; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:34:52Z,oebl,person,R/Reithmeyer_Karl_1872_1936,Q60820572,2582951533,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:34:53Z,wgw,person,64362,Q1732570,2582951545,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:34:54Z,hessbio,person,4193,Q1038980,2582951554,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-15T10:34:55Z,saebi,person,9506,Q977331,2582951561,source for place of birth; source for occupation
+2026-12-15T10:36:47Z,bpn,person,34455775,Q19685474,2582952447,place of death
+2026-12-15T10:36:48Z,dodis,person,P41400,Q1584697,2582952453,source for date of birth; source for date of death; source for occupation
+2026-12-15T10:36:49Z,lex,person,John_Börjeson,Q4992397,2582952463,source for date of birth; source for date of death; source for place of death
+2026-12-15T10:36:50Z,ndb,person,118579355,Q57206,2582952470,source for date of birth; source for place of birth; source for place of death; source for religion; source for father; source for mother; source for sibling; source for child
+2026-12-15T10:36:51Z,oebl,person,R/Reithoffer_Johann-Nep_1781_1872,Q1695665,2582952476,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:36:52Z,wgw,person,64414,Q134135774,2582952485,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:36:53Z,hessbio,person,4194,Q55685385,2582952492,source for date of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-15T10:36:54Z,saebi,person,9507,Q382765,2582952500,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:36:55Z,bpn,person,34465054,Q234385,2582952505,source for place of birth; source for place of death
+2026-12-15T10:36:56Z,dodis,person,P41418,Q524772,2582952515,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-15T10:36:57Z,lex,person,John_C._Calhoun,Q207191,2582952524,source for date of birth; source for date of death; source for place of death
+2026-12-15T10:36:58Z,ndb,person,118579363,Q84192,2582952532,source for date of birth; source for place of death; source for father; source for mother; source for sibling; source for spouse
+2026-12-15T10:36:59Z,oebl,person,R/Reitlechner_Gregor_1849_1929,Q61198225,2582952537,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:37:00Z,wgw,person,64446,Q95296021,2582952543,place of birth; source for date of death; place of death; occupation; source for occupation
+2026-12-15T10:37:01Z,hessbio,person,4195,Q214822,2582952550,source for place of birth; source for occupation; occupation; religion; source for sibling
+2026-12-15T10:37:02Z,saebi,person,9508,Q1467958,2582952556,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:37:03Z,bpn,person,34470254,Q19802222,2582952566,date of baptism; source for date of death; source for place of death
+2026-12-15T10:37:03Z,dodis,person,P41429,Q337799,,no change
+2026-12-15T10:53:31Z,lex,person,John_C._Kendrew,Q232295,2582957437,source for date of birth; source for date of death
+2026-12-15T10:53:32Z,ndb,person,118579371,Q150726,2582957448,source for date of birth; source for date of death; source for place of birth; source for religion; source for father; source for sibling; source for spouse; source for child
+2026-12-15T10:53:33Z,oebl,person,R/Reitlechner_Karl_1833_1909,Q60820573,2582957455,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:53:34Z,wgw,person,64479,Q85114077,2582957466,source for date of birth; source for place of birth; source for occupation
+2026-12-15T10:53:35Z,hessbio,person,4196,Q94759653,2582957479,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:53:36Z,saebi,person,951,Q216644,2582957491,source for place of death; source for occupation
+2026-12-15T10:53:36Z,bpn,person,34470619,Q7155412,,no change
+2026-12-15T10:53:36Z,dodis,person,P41435,Q29919097,,no change
+2026-12-15T10:53:37Z,lex,person,John_C._Mather,Q104651,2582957502,source for date of birth
+2026-12-15T10:53:38Z,ndb,person,118579398,Q93362,2582957511,source for date of birth; source for date of death; source for place of birth; source for religion; occupation; source for father; source for mother; source for sibling
+2026-12-15T10:53:39Z,oebl,person,R/Reitler_Josef_1883_1948,Q1705542,2582957519,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-15T10:53:39Z,wgw,person,64484,Q111580086,,no change
+2026-12-15T10:53:40Z,hessbio,person,4197,Q15859265,2582957525,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:53:41Z,saebi,person,9511,Q21415874,2582957538,source for date of birth; occupation
+2026-12-15T10:53:42Z,bpn,person,34471109,Q20017558,2582957549,source for date of death
+2026-12-15T10:53:43Z,dodis,person,P41436,Q2995022,2582957557,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-15T10:53:44Z,lex,person,John_C._Polanyi,Q237825,2582957564,source for date of birth
+2026-12-15T10:53:45Z,ndb,person,11857941X,Q57628,2582957575,source for date of death; source for place of birth; source for place of death; religion; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:53:46Z,oebl,person,R/Reitler_Marzellin-Adalbert_1839_1909,Q61198227,2582957585,source for place of birth; source for place of death; source for occupation
+2026-12-15T10:53:47Z,wgw,person,64486,Q55134006,2582957591,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-15T10:53:48Z,hessbio,person,4198,Q94790618,2582957602,source for place of birth; place of death; occupation; religion
+2026-12-15T10:53:49Z,saebi,person,9512,Q1272135,2582957611,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-15T10:53:50Z,bpn,person,34472219,Q1622461,2582957622,source for place of birth; source for place of death
+2026-12-15T10:53:51Z,dodis,person,P41468,Q332074,2582957630,source for date of birth; source for date of death
+2026-12-15T10:53:52Z,lex,person,John_Cage,Q180727,2582957637,source for date of birth; source for date of death
+2026-12-15T10:53:53Z,ndb,person,118579428,Q44319,2582957642,source for date of birth; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-15T10:53:54Z,oebl,person,R/Reitter_Edmund_1845_1920,Q79164,2582957652,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-15T10:53:55Z,wgw,person,64487,Q107021109,2582957662,occupation
+2026-12-15T10:53:56Z,hessbio,person,4199,Q2644160,2582957669,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-15T10:53:57Z,saebi,person,9513,Q1353055,2582957673,source for place of birth; occupation
+2026-12-15T10:53:58Z,bpn,person,34474945,Q131416456,2582957683,place of death; sex or gender
+2026-12-15T10:53:59Z,dodis,person,P41469,Q1780127,2582957692,source for date of birth; source for date of death
