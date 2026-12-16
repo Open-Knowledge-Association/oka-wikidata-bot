@@ -45,6 +45,7 @@ from common import ROOT, WORK, only_import_refs
 
 API = "https://api.anthropic.com/v1"
 MODEL = os.environ.get("CONFLICT_MODEL", "claude-sonnet-5-5")      # e.g. claude-haiku-5-5, to compare cost and quality
+MAX_TOKENS = 8000      # Haiku writes longer answers: at 3,000 tokens 601 of 4,929 task 3 cases stopped before the verdict (15 Dec 2026)
 TASK3 = os.environ.get("CONFLICT_TASK") == "3"     # task 3's works, notes and logs (run in the clone of task 3's run)
 LEFT = ROOT / ("task3_left_alone.csv" if TASK3 else "dictionary_left_alone.csv")
 LOG = ROOT / os.environ.get("CONFLICT_LOG", "conflict_checks_task3.csv" if TASK3 else "conflict_checks.csv")
@@ -302,7 +303,7 @@ def answer(prompt, first=None):
     resp = first
     for _ in range(6):
         if resp is None:
-            resp = call("messages", {"model": MODEL, "max_tokens": 3000, "messages": messages, "tools": TOOLS})
+            resp = call("messages", {"model": MODEL, "max_tokens": MAX_TOKENS, "messages": messages, "tools": TOOLS})
         usage = resp.get("usage", {})
         searches += usage.get("server_tool_use", {}).get("web_search_requests", 0)
         tokens_in += usage.get("input_tokens", 0) + usage.get("cache_read_input_tokens", 0) + usage.get("cache_creation_input_tokens", 0)
@@ -391,7 +392,7 @@ def submit(limit):
         prompt, meta = prompt_for(*case)
         cases[f"case-{n}"] = {"prompt": prompt, "meta": meta}
     b = call("messages/batches", {"requests": [
-        {"custom_id": cid, "params": {"model": MODEL, "max_tokens": 3000, "tools": TOOLS,
+        {"custom_id": cid, "params": {"model": MODEL, "max_tokens": MAX_TOKENS, "tools": TOOLS,
                                       "messages": [{"role": "user", "content": c["prompt"]}]}}
         for cid, c in cases.items()]})
     BATCHES.mkdir(parents=True, exist_ok=True)
