@@ -210,7 +210,10 @@ def batch(log, number, title, sample=None):
         if nested_row(r):                        # one place inside the other: no disagreement, nothing edited
             r["decision"] = "same"
     n = collections.Counter(r["decision"] for r in rows)
-    shown = random.Random(int(number)).sample(rows, int(sample)) if sample and int(sample) < len(rows) else rows
+    if os.environ.get("BATCH_KEEP_SAMPLE"):      # the sample already on the batch page, with its cases' current answers
+        shown = page_sample(rows, number)
+    else:
+        shown = random.Random(int(number)).sample(rows, int(sample)) if sample and int(sample) < len(rows) else rows
     searched = [r for r in rows if r["model"] != "none"]
     dollars, searches = cost(searched, float(os.environ.get("BATCH_TOKENS_SHARE", "1"))) if searched else (0.0, 0)
     repo = "https://github.com/Open-Knowledge-Association/oka-wikidata-bot/blob/main/"
@@ -220,11 +223,15 @@ def batch(log, number, title, sample=None):
               f"search, same rules), whose sample the operator checked, so its edits are made without a new check."
               if same_as else f"{bold}Nothing on this page has been changed on Wikidata yet{bold}: the operator checks "
               "a sample first.")
+    if os.environ.get("BATCH_CHECKED"):            # the date the operator checked the sample: the edits are being made
+        status = f"The operator checked the sample on {os.environ['BATCH_CHECKED']}, so its edits are made."
+    note = os.environ.get("BATCH_NOTE")            # a file with a paragraph on how the batch was made, if needed
+    note = "\n" + Path(note).read_text(encoding="utf-8").strip() + "\n" if note else ""
     text = f"""This is batch {number} of the disagreement edits of [[User:OKA bot|OKA bot]] ([[Wikidata:Requests for permissions/Bot/OKA bot 3|request 3]]). The rules are on [[User:OKA bot/Disagreement checks]]. {status}
 
 == {title} ==
 {len(rows)} cases{f", {searches} searches, about ${dollars:.2f}" if searched else ""}. Outcome: {n['prefer']} prefer the entry's value, {n['both']} both, {n['report']} report, {n['same']} no disagreement after all (one place inside the other), {n['retry']} checked again later. {"" if shown is rows else f"Shown below: a random sample of {len(shown)}. "}All cases: [{repo}{Path(log).name} {Path(log).name}].
-"""
+{note}"""
     for work in sorted({r["work"] for r in shown}):
         text += f"\n=== {WORK_NAMES[work]} ===\n" + table(sorted([r for r in shown if r["work"] == work],
                                                                    key=lambda r: r["entry"])) + "\n"
@@ -232,13 +239,36 @@ def batch(log, number, title, sample=None):
     print(BATCH_OUT, len(text), "characters;", dict(n), f"${dollars:.2f}")
 
 
-def save_batch(number):
+def page_sample(rows, number):
+    """The cases shown on the saved batch page (work, item, fact), so that a page rebuilt after a re-check keeps the
+    sample the operator checked."""
+    import urllib.request
+    url = "https://www.wikidata.org/w/index.php?" + urllib.parse.urlencode(
+        {"title": f"{PAGE}/Batch {number}", "action": "raw"})
+    req = urllib.request.Request(url, headers={"User-Agent": "OKA-bot-disagreement-checks/1.0"})
+    text = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    works = {name: key for key, name in WORK_NAMES.items()}
+    want, work = set(), None
+    for line in text.splitlines():
+        m = re.match(r"=== (.+) ===$", line)
+        if m:
+            work = works.get(m.group(1))
+        m = re.match(r"\| \{\{Q\|(Q\d+)\}\} \|\| ([a-z ]+?) \|\|", line)
+        if m:
+            want.add((work, m.group(1), m.group(2)))
+    shown = [r for r in rows if (r["work"], r["qid"], r["property"]) in want]
+    print(f"sample on the page: {len(want)} cases, {len(shown)} of them in these rows")
+    return shown
+
+
+def save_batch(number, summary=None):
     from common import bot_site
     site = bot_site(5)
     import pywikibot
     p = pywikibot.Page(site, f"{PAGE}/Batch {number}")
     p.text = BATCH_OUT.read_text(encoding="utf-8")
-    p.save(summary=f"Disagreement batch {number}, for the operator's sample check (nothing edited on items yet)", bot=True)
+    p.save(summary=summary or f"Disagreement batch {number}, for the operator's sample check (nothing edited on items yet)",
+           bot=True)
 
 
 def save():
@@ -256,7 +286,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "batch":
         batch(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif sys.argv[1] == "save-batch":
-        save_batch(sys.argv[2])
+        save_batch(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     elif sys.argv[1] == "build":
         build(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "Pilot: 20 cases")
     elif sys.argv[1] == "save":
