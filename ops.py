@@ -18,10 +18,12 @@ FILE.json is a list of operations, each with "op", "summary" and the fields belo
     calendar             id, prop, value, calendar ("julian"/"gregorian")   the calendar model of one date
     sitelink             id, site, title, expect?  set it; changing or removing ("") an existing one needs expect
     merge                from, to                  merge, then make sure the old item redirects
-    create               data, request?            a new item from wbeditentity data, refused when an item already has its
-                                                   English label (request: the approval its summary links)
+    create               data, request?, same_label_ok?   a new item from wbeditentity data, refused when an item
+                                                   already has its English label (except the items listed in same_label_ok,
+                                                   checked by hand: the people a disambiguation item lists) or one of its
+                                                   sitelinks (request: the approval its summary links)
     raw                  params                    any other API write (no check: avoid)
-A value is {"item": "Q1"}, {"string": "x"}, {"commons": "File name.jpg"}, {"time": "+2004-01-01T00:00:00Z",
+A value is {"somevalue": true} (unknown value), {"item": "Q1"}, {"string": "x"}, {"commons": "File name.jpg"}, {"time": "+2004-01-01T00:00:00Z",
 "precision": 11, "calendar": "julian" or "gregorian"; default Julian before 1583} or {"coord": [47.5311, 9.1233], "precision": 0.0001}. "hds" is an HDS article number such as "000832": the statement is cited to the HDS (P248 Q642074,
 P902, P813). An operation that is already done is skipped; one whose item differs from what it expects is refused.
 Saved edits are not flagged as bot edits and are logged in hds_edits.csv."""
@@ -63,6 +65,8 @@ def dv(v):
 
 
 def same(snak, v):
+    if "somevalue" in v:                           # an unknown value ("died after 1491": P570 unknown, P1319 1491)
+        return snak.get("snaktype") == "somevalue"
     got, want = (snak.get("datavalue") or {}).get("value"), dv(v)["value"]
     if isinstance(want, dict) and "id" in want:
         return isinstance(got, dict) and got.get("id") == want["id"]
@@ -92,9 +96,16 @@ def plan(op, ents, today):
         return dict(op["params"]), "raw " + op["params"].get("action", "?")
     if k == "create":                              # a new item, unless an item already has its English label
         label = op["data"]["labels"]["en"]["value"]
+        for sl in op["data"].get("sitelinks", {}).values():     # the page is already linked: done, or someone else's
+            got = curl_json(API + "?" + urllib.parse.urlencode({"action": "wbgetentities", "sites": sl["site"],
+                                                               "titles": sl["title"], "props": "info", "format": "json"}))
+            linked = [q for q in got.get("entities", {}) if q.startswith("Q")]
+            if linked:
+                return None, "already" if op.get("created") in linked else f"refused: {linked[0]} has {sl['title']}"
         found = curl_json(API + "?" + urllib.parse.urlencode({"action": "wbsearchentities", "search": label,
                                                                "language": "en", "type": "item", "format": "json"}))
-        same_name = [x["id"] for x in found.get("search", []) if x.get("label", "").lower() == label.lower()]
+        same_name = [x["id"] for x in found.get("search", []) if x.get("label", "").lower() == label.lower()
+                     and x["id"] not in op.get("same_label_ok", [])]   # a disambiguation item shares its people's label
         if same_name:
             return None, "already" if op.get("created") in same_name else f"refused: {', '.join(same_name)} has the label"
         return {"action": "wbeditentity", "new": "item", "data": json.dumps(op["data"], ensure_ascii=False)}, \
@@ -140,7 +151,8 @@ def plan(op, ents, today):
         if matching(e, op["prop"], op["value"]):
             return None, "already"
         c = {"type": "statement", "rank": op.get("rank", "normal"),
-             "mainsnak": {"snaktype": "value", "property": op["prop"], "datavalue": dv(op["value"])}}
+             "mainsnak": {"snaktype": "somevalue", "property": op["prop"]} if "somevalue" in op["value"] else
+                         {"snaktype": "value", "property": op["prop"], "datavalue": dv(op["value"])}}
         if op.get("hds"):
             c["references"] = [hds_ref(op["hds"], today)]
         elif op.get("source"):                     # a dataset item, e.g. swissNAMES3D: P248 + P813
