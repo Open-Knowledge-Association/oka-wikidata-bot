@@ -1329,3 +1329,109 @@ time,op,item,change,summary,revid,result
 2026-12-12T12:03:03Z,claim,Q110576621,"+ P53 {""item"": ""Q1427285""}","Add family: Schmid von Grüneck of Ilanz (HDS 016971, which links the family article 021938)",2581556995,checked
 2026-12-12T12:03:06Z,claim,Q110576622,"+ P53 {""item"": ""Q1427285""}","Add family: Schmid von Grüneck of Ilanz (HDS 016972, which links the family article 021938)",2581557022,checked
 2026-12-12T12:03:11Z,claim,Q110576625,"+ P53 {""item"": ""Q1427285""}","Add family: Schmid von Grüneck of Ilanz (HDS 016973, which links the family article 021938)",2581557040,checked
+2026-12-14T08:27:14Z,description,Q96319165,"de description '4.8.1883 Eschenz, letzte Erw' -> 'Schweizer Filmproduzent und Regisseur (1883–1949)'",Replace a cut-off HDS text fragment with a description (HDS 009178; director of Die Entstehung der Eidgenossenschaft Q21140928),2582364878,checked
+2026-12-14T08:27:23Z,qualifier,Q96267089,"P570 qualifier + P1480 {""item"": ""Q18195782""}",Add qualifier unspecified calendar (P1480 Q18195782) to the date of death 1681-11-30 (HDS 015496),2582365051,checked
+2026-12-14T08:27:27Z,claim,Q96267089,"+ P3373 {""item"": ""Q96267096""}",Add sibling: Johann Heinrich Emanuel Bessler von Wattingen (HDS 015495),2582365128,checked
+2026-12-14T08:27:32Z,label,Q96267096,en label 'Johann Heinrich Emanuel (von Wattingen) Bessler' -> 'Johann Heinrich Emanuel Bessler von Wattingen',Replace label in the form 'Name (Particle) Surname' (HDS 015495),2582365192,checked
+2026-12-14T08:27:36Z,label,Q96267096,de label 'Johann Heinrich Emanuel (von Wattingen) Bessler' -> 'Johann Heinrich Emanuel Bessler von Wattingen',Replace label in the form 'Name (Particle) Surname' (HDS 015495),2582365250,checked
+2026-12-14T08:27:40Z,label,Q96267096,fr label 'Johann Heinrich Emanuel (von Wattingen) Bessler' -> 'Johann Heinrich Emanuel Bessler von Wattingen',Replace label in the form 'Name (Particle) Surname' (HDS 015495),2582365303,checked
+2026-12-14T08:27:44Z,label,Q96267096,it label 'Johann Heinrich Emanuel (von Wattingen) Bessler' -> 'Johann Heinrich Emanuel Bessler von Wattingen',Replace label in the form 'Name (Particle) Surname' (HDS 015495),2582365351,checked
+2026-12-14T08:27:48Z,aliases,Q96267096,en aliases + ['Johann Heinrich Emanuel Bessler'],Add alias (HDS 015495),2582365412,checked
+2026-12-14T08:27:52Z,aliases,Q96267096,de aliases + ['Johann Heinrich Emanuel Bessler'],Add alias (HDS 015495),2582365446,checked
+2026-12-14T08:27:56Z,description,Q96267096,"de description '1625 (?) , 29.12.1684 Altdorf (UR), kath., Landmann von Uri. Sohn des Johann Kaspar, Hauptmanns in span. Diensten, und der Maria Elisabeth Bodmer. Bruder des Johann Karl Emanuel ( 6), Schwager des Karl Franz Schmidund des Johann Anton Arnold. &inf...' -> 'Schweizer Offizier und Politiker (1625?–1684)'",Replace description that copies HDS text (HDS 015495),2582365480,checked
+2026-12-14T08:28:00Z,description,Q96267096,en description None -> 'Swiss officer and politician (1625?–1684)',Add description (HDS 015495),2582365512,checked
+2026-12-14T08:28:04Z,claim,Q96267096,"+ P570 {""time"": ""+1684-12-29T00:00:00Z"", ""precision"": 11}",Add date of death (HDS 015495),2582365552,checked
+2026-12-14T08:28:09Z,reference,Q96267096,reference HDS 015495 on P569,Add HDS reference (HDS 015495),2582365588,checked
+2026-12-14T08:28:12Z,claim,Q96267096,"+ P3373 {""item"": ""Q96267089""}",Add sibling: Johann Karl Emanuel Bessler von Wattingen (HDS 015495),2582365622,checked
+2026-12-14T08:28:17Z,reference,Q3813054,reference HDS 015247 on P569,Add HDS reference (HDS 015247),2582365663,checked
+2026-12-14T08:28:21Z,reference,Q3813054,reference HDS 015247 on P570,Add HDS reference (HDS 015247),2582365714,checked
+2026-12-14T08:28:25Z,reference,Q3813054,reference HDS 015247 on P166,Add HDS reference (HDS 015247),2582365783,checked
+2026-12-14T08:28:30Z,claim,Q3813054,"+ P3373 {""item"": ""Q78057496""}",Add sibling: Franz Sebastian von Beroldingen (HDS 015247),2582365833,checked
+2026-12-14T08:28:34Z,claim,Q3813054,"+ P3373 {""item"": ""Q96251922""}",Add sibling: Johann Josef von Beroldingen (HDS 015247),2582365895,checked
+2026-12-14T08:28:38Z,claim,Q78057496,"+ P1636 {""time"": ""+1635-05-20T00:00:00Z"", ""precision"": 11}",Add date of baptism (HDS 025848),2582365954,checked
+2026-12-14T08:28:43Z,description,Q78057496,en description '(1635-1698)' -> 'Swiss Capuchin friar and theologian (1635–1698)',Replace description that gives only the dates (HDS 025848),2582366006,checked
+2026-12-14T08:28:47Z,claim,Q78057496,"+ P3373 {""item"": ""Q3813054""}",Add sibling: Karl Konrad von Beroldingen (HDS 025848),2582366047,checked
+2026-12-14T08:28:51Z,claim,Q96251922,"+ P3373 {""item"": ""Q3813054""}",Add sibling: Karl Konrad von Beroldingen (HDS 023307),2582366091,checked
+2026-12-14T08:28:55Z,description,Q96251922,"de description 'um 1625 , 1676, kath., Landmann von Uri. Sohn des Sebastian, Herrn zu Sonnenberg, Obersten in span. Diensten, Landeshauptmanns und Kanzlers in Lugano, und der Emma von Roll zu Emmenholz. Bruder des Franz Sebastian ( 3) und des Karl Konrad ( 14). 16..' -> 'Schweizer Offizier in spanischen Diensten (um 1625–1676)'",Replace description that copies HDS text (HDS 023307),2582366129,checked
+2026-12-14T08:28:59Z,description,Q96251922,en description None -> 'Swiss officer in Spanish service (c. 1625–1676)',Add description (HDS 023307),2582366166,checked
+2026-12-14T08:29:13Z,reference,Q96338047,reference HDS 015577 on P569,Add HDS reference (HDS 015577),2582366200,checked
+2026-12-14T08:31:12Z,qualifier,Q96338047,"P570 qualifier + P1480 {""item"": ""Q18195782""}",Add qualifier unspecified calendar (P1480 Q18195782) to the date of death 1675-12-18 (HDS 015577),2582366890,checked
+2026-12-14T08:31:16Z,claim,Q96338047,"+ P22 {""item"": ""Q96338050""}",Add father: Heinrich Püntener (HDS 015577),2582366952,checked
+2026-12-14T08:31:21Z,claim,Q96338047,"+ P40 {""item"": ""Q96338051""}",Add child: Josef Anton Püntener von Brunberg (HDS 015532),2582367012,checked
+2026-12-14T08:31:25Z,claim,Q96338050,"+ P40 {""item"": ""Q96338047""}",Add child: Karl Anton Püntener von Brunberg (HDS 015577),2582367083,checked
+2026-12-14T08:31:29Z,description,Q96338050,"de description 'um 1590 Altdorf (UR), 21.5.1656 Altdorf, kath., Landmann von Uri in Altdorf. Sohn des Ambros ( 1) und der Anastasia Tschudi von Wasserstelz. &infin; um 1618 Maria Magdalena Schmid, Tochter des Anton, Zeugherrn. 1621-22 Dorfvogt von Altdorf, 1626-36..' -> 'Schweizer Politiker (um 1590–1656)'",Replace description that copies HDS text (HDS 027188),2582367141,checked
+2026-12-14T08:31:32Z,description,Q96338050,en description None -> 'Swiss politician (c. 1590–1656)',Add description (HDS 027188),2582367170,checked
+2026-12-14T08:31:37Z,claim,Q96338051,"+ P22 {""item"": ""Q96338047""}",Add father: Karl Anton Püntener von Brunberg (HDS 015532),2582367216,checked
+2026-12-14T08:31:42Z,label,Q96345057,en label 'Johann Anton (von Spiringen) Arnold' -> 'Johann Anton Arnold von Spiringen',Replace label in the form 'Name (Particle) Surname' (HDS 015484),2582367254,checked
+2026-12-14T08:31:46Z,label,Q96345057,de label 'Johann Anton (von Spiringen) Arnold' -> 'Johann Anton Arnold von Spiringen',Replace label in the form 'Name (Particle) Surname' (HDS 015484),2582367311,checked
+2026-12-14T08:31:50Z,label,Q96345057,fr label 'Johann Anton (von Spiringen) Arnold' -> 'Johann Anton Arnold von Spiringen',Replace label in the form 'Name (Particle) Surname' (HDS 015484),2582367354,checked
+2026-12-14T08:31:53Z,label,Q96345057,it label 'Johann Anton (von Spiringen) Arnold' -> 'Johann Anton Arnold von Spiringen',Replace label in the form 'Name (Particle) Surname' (HDS 015484),2582367401,checked
+2026-12-14T08:31:57Z,aliases,Q96345057,en aliases + ['Johann Anton Arnold'],Add alias (HDS 015484),2582367446,checked
+2026-12-14T08:32:01Z,aliases,Q96345057,de aliases + ['Johann Anton Arnold'],Add alias (HDS 015484),2582367488,checked
+2026-12-14T08:32:16Z,description,Q96345057,"de description 'um 1598 Altdorf (?), 11.4.1663 Altdorf (UR), kath., Landmann von Uri, 1654 Aufnahme ins B' -> 'Schweizer Offizier und Politiker (um 1598–1663)'",Replace description that copies HDS text (HDS 015484),2582367531,checked
+2026-12-14T08:43:17Z,description,Q96345057,en description None -> 'Swiss officer and politician (c. 1598–1663)',Add description (HDS 015484),2582370940,checked
+2026-12-14T08:43:21Z,description,Q136636619,en description None -> 'Swiss politician (1630–1671)',Add description (HDS 019660),2582371004,checked
+2026-12-14T08:43:25Z,description,Q136636619,de description None -> 'Schweizer Politiker (1630–1671)',Add description (HDS 019660),2582371084,checked
+2026-12-14T08:43:29Z,create,,new item Johann Franz Schmid von Bellikon = Q142566317,New item for Johann Franz Schmid von Bellikon (HDS 015598),2582371172,created Q142566317
+2026-12-14T08:43:33Z,reference,Q136639808,reference HDS 015593 on P569,Add HDS reference (HDS 015593),2582371255,checked
+2026-12-14T08:43:37Z,reference,Q136639808,reference HDS 015593 on P570,Add HDS reference (HDS 015593),2582371310,checked
+2026-12-14T08:43:41Z,claim,Q136639808,"+ P40 {""item"": ""Q136639807""}",Add child: Johann Franz Schmid (HDS 015587),2582371367,checked
+2026-12-14T08:43:46Z,claim,Q136641665,"+ P40 {""item"": ""Q110526516""}",Add child: Johann Franz Martin Schmid (HDS 015586),2582371414,checked
+2026-12-14T08:43:50Z,claim,Q136641665,"+ P40 {""item"": ""Q136641672""}",Add child: Karl Franz Josef Schmid (HDS 015596),2582371460,checked
+2026-12-14T08:43:54Z,description,Q110526516,"de description '17.4.1706 Altdorf (UR), 27.12.1777 Altdorf, kath., Landmann von Uri. Sohn des Karl Franz ( 99). Bruder des Karl Franz Josef ( 101). &infin; Maria Anna Rosa Christina Dominika Bessler, Tochter des Karl Alfons Bessler. Schwager von Konrad Emanuel Bes..' -> 'Schweizer Politiker (1706–1777)'",Replace description that copies HDS text (HDS 015586),2582371504,checked
+2026-12-14T08:43:58Z,description,Q110526516,en description None -> 'Swiss politician (1706–1777)',Add description (HDS 015586),2582371544,checked
+2026-12-14T08:44:02Z,claim,Q110526516,"+ P22 {""item"": ""Q136641665""}",Add father: Karl Franz Schmid (HDS 015586),2582371597,checked
+2026-12-14T08:44:18Z,claim,Q110526516,"+ P3373 {""item"": ""Q136641672""}",Add sibling: Karl Franz Josef Schmid (HDS 015586),2582371655,checked
+2026-12-14T08:58:38Z,claim,Q136641672,"+ P22 {""item"": ""Q136641665""}",Add father: Karl Franz Schmid (HDS 015596),2582376388,checked
+2026-12-14T08:58:43Z,claim,Q136641672,"+ P3373 {""item"": ""Q110526516""}",Add sibling: Johann Franz Martin Schmid (HDS 015596),2582376433,checked
+2026-12-14T08:58:47Z,description,Q78064611,"de description '26.1.1674 Wassen, 14.11.1731 Altdorf (UR), kath., Landmann von Uri. Sohn des Sebastian Heinrich, Zollers zu Wassen, Landesf' -> 'Schweizer Politiker (1674–1731)'",Replace description that copies HDS text (HDS 015544),2582376486,checked
+2026-12-14T08:58:51Z,description,Q78064611,en description '(1674-1731)' -> 'Swiss politician (1674–1731)',Replace description that gives only the dates (HDS 015544),2582376523,checked
+2026-12-14T08:58:55Z,reference,Q78064611,reference HDS 015544 on P569,Add HDS reference (HDS 015544),2582376560,checked
+2026-12-14T08:58:59Z,reference,Q78064611,reference HDS 015544 on P570,Add HDS reference (HDS 015544),2582376596,checked
+2026-12-14T08:59:03Z,claim,Q78064611,"+ P3373 {""item"": ""Q78076704""}",Add sibling: Karl Franz Jauch (HDS 015544),2582376628,checked
+2026-12-14T09:00:13Z,claim,Q78076704,"+ P3373 {""item"": ""Q78064611""}",Add sibling: Johann Sebastian Jauch (HDS 023931),2582377095,checked
+2026-12-14T09:00:17Z,description,Q99369688,"de description ""Urner Fam., aus dem Val d'Ossola eingewandert, anfänglich nicht mit den Schmid von Uri verwandt. Pet"" -> 'Urner Familie'",Replace description that copies HDS text (HDS 020454),2582377161,checked
+2026-12-14T09:00:21Z,description,Q99369688,"en description None -> 'family of Uri, Switzerland'",Add description (HDS 020454),2582377245,checked
+2026-12-14T09:00:26Z,description,Q96296148,"en description '(1700-1749)' -> 'Swiss Benedictine, abbot of Engelberg (1700–1749)'",Replace description that gives only the dates (HDS 025773),2582377317,checked
+2026-12-14T09:00:30Z,description,Q96296148,"de description '24.5.1700 (Karl Anton) Altdorf (UR), 4.9.1749 Engelberg, kath., von Altdorf und Luzern. Sohn des Julius Ausanus, Urner Landmanns, und der Maria Ursula Schmid, Tochter des Johann Franz Schmid. 1717 Eintritt in die Klosterschule Engelberg, 1720 Profe..' -> 'Schweizer Benediktiner, Abt von Engelberg (1700–1749)'",Replace description that copies HDS text (HDS 025773),2582377371,checked
+2026-12-14T09:00:34Z,aliases,Q96296148,en aliases + ['Karl Anton Crivelli'],Add alias: baptismal name (HDS 025773),2582377416,checked
+2026-12-14T09:00:38Z,aliases,Q96296148,de aliases + ['Karl Anton Crivelli'],Add alias: baptismal name (HDS 025773),2582377454,checked
+2026-12-14T09:00:43Z,reference,Q96296148,reference HDS 025773 on P569,Add HDS reference (HDS 025773),2582377498,checked
+2026-12-14T09:00:47Z,reference,Q96296148,reference HDS 025773 on P570,Add HDS reference (HDS 025773),2582377543,checked
+2026-12-14T09:00:51Z,description,Q96409950,en description '(1648-1705)' -> 'Swiss politician (1648–1705)',Replace description that gives only the dates (HDS 015610),2582377590,checked
+2026-12-14T09:00:55Z,description,Q96409950,"de description '18.3.1648 Altdorf (UR), 17.2.1705 Altdorf, kath., Landmann von Uri in Altdorf. Sohn des Johann Franz, Landesf' -> 'Schweizer Politiker (1648–1705)'",Replace description that copies HDS text (HDS 015610),2582377632,checked
+2026-12-14T09:00:59Z,claim,Q96409950,"+ P106 {""item"": ""Q82955""}",Add occupation: politician (HDS 015610),2582377669,checked
+2026-12-14T09:01:03Z,reference,Q96409950,reference HDS 015610 on P569,Add HDS reference (HDS 015610),2582377705,checked
+2026-12-14T09:01:07Z,reference,Q96409950,reference HDS 015610 on P570,Add HDS reference (HDS 015610),2582377736,checked
+2026-12-14T09:01:11Z,reference,Q1405055,reference HDS 049000 on P569,Add HDS reference (HDS 049000),2582377777,checked
+2026-12-14T09:01:15Z,description,Q55133397,en description None -> 'Swiss nobleman and presumed minnesinger (fl. 1235–1258)',Add description (HDS 011930),2582377820,checked
+2026-12-14T09:01:19Z,claim,Q55133397,"+ P53 {""item"": ""Q1454415""}",Add family: House of Sax (HDS 011930),2582377877,checked
+2026-12-14T09:01:23Z,description,Q115088218,en description None -> 'count of Sax-Misox (c. 1418 – after 1479)',Add description (HDS 029252),2582377946,checked
+2026-12-14T09:01:27Z,claim,Q115088218,"+ P569 {""time"": ""+1418-00-00T00:00:00Z"", ""precision"": 9, ""calendar"": ""julian""}","Add date of birth, about 1418 (HDS 029252)",2582378024,checked
+2026-12-14T09:01:31Z,claim,Q115088218,"+ P22 {""item"": ""Q94802439""}",Add father: Johann von Sax (HDS 029252),2582378092,checked
+2026-12-14T09:01:35Z,claim,Q115088218,"+ P40 {""item"": ""Q55860647""}",Add child: Johann Peter von Sax (HDS 029252),2582378161,checked
+2026-12-14T09:01:39Z,claim,Q94802439,"+ P40 {""item"": ""Q115088218""}",Add child: Heinrich von Sax (HDS 029252),2582378225,checked
+2026-12-14T09:01:43Z,claim,Q55860647,"+ P22 {""item"": ""Q115088218""}",Add father: Heinrich von Sax (HDS 016962),2582378275,checked
+2026-12-14T09:01:47Z,description,Q55860647,en description '(1462-1540)' -> 'last count of Sax-Misox (died 1540)',Replace description that gives only the dates (HDS 016962),2582378327,checked
+2026-12-14T09:01:51Z,description,Q55860647,"de description '1462 bis 1540 Konfession - Namensvarianten Sax, Johann Peter Graf von' -> 'letzter Graf von Sax-Misox († 1540)'",Replace description that copies source text (HDS 016962),2582378385,checked
+2026-12-14T09:01:56Z,claim,Q13635797,"+ P1317 {""time"": ""+1373-00-00T00:00:00Z"", ""precision"": 9, ""calendar"": ""julian""}",Add floruit: first mentioned 1373 (HDS 018091),2582378436,checked
+2026-12-14T09:02:00Z,claim,Q13635797,"+ P53 {""item"": ""Q1918255""}",Add family: Meiss (HDS 018091),2582378494,checked
+2026-12-14T09:02:04Z,claim,Q110576891,"+ P570 {""time"": ""+1410-00-00T00:00:00Z"", ""precision"": 9, ""calendar"": ""julian""}","Add date of death, about 1410 (HDS 018136)",2582378533,checked
+2026-12-14T09:02:08Z,claim,Q110576891,"+ P1317 {""time"": ""+1363-00-00T00:00:00Z"", ""precision"": 9, ""calendar"": ""julian""}",Add floruit: first mentioned 1363 (HDS 018136),2582378586,checked
+2026-12-14T09:02:12Z,qualifier,Q142472563,"P570 qualifier + P1480 {""item"": ""Q18195782""}",Add qualifier unspecified calendar (P1480 Q18195782) to the date of death 1712-06-23 (HDS 015599),2582378622,checked
+2026-12-14T09:02:34Z,claim,Q142472563,"+ P22 {""item"": ""Q142566317""}","Add father: Johann Franz Schmid von Bellikon (HDS 015599: son of Johann Franz, 015598)",2582378895,checked
+2026-12-14T18:06:43Z,remove_claim,Q78057496,"- P569 {""time"": ""+1635-05-20T00:00:00Z"", ""precision"": 11}","Remove date of birth: the HDS gives 20.5.1635 as the baptism date (moved to P1636, HDS 025848); the statement's only source is the old HDS URL, and the GND (130433365) gives only the year 1635",2582566339,checked
+2026-12-16T11:59:44Z,claim,Q110576891,"+ P53 {""item"": ""Q136128700""}",Add family: Escher family (HDS 018136),2583500688,checked
+2026-12-16T11:59:48Z,label,Q142593192,de label None -> 'Johannes Fries',German label (HDS 015521),2583500754,checked
+2026-12-16T11:59:52Z,description,Q142593192,en description None -> 'Landammann of Uri (fl. 1462–1491)',Description from the HDS (015521),2583500810,checked
+2026-12-16T11:59:56Z,description,Q142593192,de description None -> 'Landammann von Uri (erwähnt 1462–1491)',Beschreibung nach dem HLS (015521),2583500862,checked
+2026-12-16T12:00:00Z,reference,Q142593192,reference HDS 015521 on P31,Source: HDS 015521,2583500915,checked
+2026-12-16T12:00:04Z,reference,Q142593192,reference HDS 015521 on P21,Source: HDS 015521,2583500973,checked
+2026-12-16T12:00:08Z,claim,Q142593192,"+ P902 {""string"": ""015521""}",Add HDS ID 015521,2583501026,checked
+2026-12-16T12:00:12Z,claim,Q142593192,"+ P106 {""item"": ""Q82955""}",Add occupation: politician (HDS 015521),2583501074,checked
+2026-12-16T12:00:16Z,claim,Q142593192,"+ P1317 {""time"": ""+1462-00-00T00:00:00Z"", ""precision"": 9}","Add floruit 1462, first mention (HDS 015521)",2583501122,checked
+2026-12-16T12:00:20Z,claim,Q142593192,"+ P570 {""somevalue"": true}","Add date of death: unknown, after 1491 (HDS 015521)",2583501157,checked
+2026-12-16T12:00:24Z,label,Q142603748,de label None -> 'Karl Anton Püntener von Brunberg',German label of the disambiguation item,2583501203,checked
+2026-12-16T12:00:28Z,description,Q142603748,en description None -> 'Wikimedia disambiguation page',Description of the disambiguation item,2583501254,checked
+2026-12-16T12:00:32Z,description,Q142603748,de description None -> 'Wikimedia-Begriffsklärungsseite',Description of the disambiguation item,2583501314,checked
+2026-12-16T18:58:17Z,remove_claim,Q47035696,"- P902 {""string"": ""043677""}","Remove HDS ID 043677 from the person: it is the family article 'Roll, von (Familie, AG, UR)', on Q99371465",2583654766,checked
