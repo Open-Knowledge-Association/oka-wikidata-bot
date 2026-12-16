@@ -17,7 +17,7 @@ jz checked a sample of batch 1 (searched cases) and batch 2 (sourced cases) and 
 same way (10 and 11 November 2026).
 
     python conflict_apply.py LOG BATCH [--since T] [--until T] [--save]
-LOG: conflict_checks.csv (searched) or conflict_sourced.csv (sourced); BATCH: the batch page's number, linked in
+LOG: conflict_checks.csv (searched) or conflict_sourced.csv (sourced), with CONFLICT_TASK=3 their _task3 logs; BATCH: the batch page's number, linked in
 each edit summary; --since/--until: the cases logged in that time window (ISO times, as in the log). Without --save,
 a dry run: what each case would do, counted. Results go to conflict_applied.csv; cases already there are skipped.
 """
@@ -32,9 +32,9 @@ from pathlib import Path
 
 import dictionaries as d
 from common import ROOT, only_import_refs
-from conflict_check import LABELS, WORK_NAMES, decide, nested_row, show
+from conflict_check import LABELS, PLANS, TASK3, WORK_NAMES, decide, nested_row, show
 
-OUT = ROOT / "conflict_applied.csv"
+OUT = ROOT / ("conflict_applied_task3.csv" if TASK3 else "conflict_applied.csv")
 FIELDS = ["time", "batch", "work", "entry", "qid", "property", "decision", "entry_value", "wikidata_value", "revid",
           "result"]
 REQUEST3 = "[[Wikidata:Requests for permissions/Bot/OKA bot 3|OKA bot 3]]"
@@ -85,7 +85,7 @@ def plans_for(keys):
     job was killed at 1,700 of 2,249 on 24 November 2026)."""
     plans = {}
     for w in {w for w, _ in keys}:
-        p = d.WORK2 / f"full_plan_{w}.jsonl"
+        p = PLANS / f"full_plan_{w}.jsonl"          # task 2's or task 3's plans (CONFLICT_TASK)
         if p.exists():
             for line in open(p, encoding="utf-8"):
                 e = json.loads(line)
