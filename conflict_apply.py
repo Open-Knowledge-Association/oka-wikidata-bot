@@ -73,7 +73,7 @@ def cases(log, since=None, until=None):
     for r in csv.DictReader(open(log, encoding="utf-8")):
         if since and r["time"] < since or until and r["time"] > until:
             continue
-        if r["model"] != "none":
+        if r["model"] != "none" and r["decision"] != "retry":   # no answer (cut off): nothing to judge yet
             r["decision"] = decide(json.loads(r["evidence"] or "[]"), r.get("established"), r["work"], r["property"])
         if nested_row(r):
             r["decision"] = "same"

@@ -205,7 +205,7 @@ def batch(log, number, title, sample=None):
     since = os.environ.get("BATCH_SINCE")                 # only the cases logged from then on (a log holds batches)
     rows = [r for r in rows if not since or r["time"] >= since]
     for r in rows:
-        if r["model"] != "none":                 # searched cases: the outcome under the current rules
+        if r["model"] != "none" and r["decision"] != "retry":   # searched and answered: the outcome under the current rules
             r["decision"] = decide(json.loads(r["evidence"] or "[]"), r.get("established"), r["work"], r["property"])
         if nested_row(r):                        # one place inside the other: no disagreement, nothing edited
             r["decision"] = "same"
