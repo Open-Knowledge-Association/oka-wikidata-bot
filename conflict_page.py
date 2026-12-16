@@ -99,11 +99,11 @@ def value(v, url=None):
 
 def cost(rows, tokens_share=1.0):
     """Dollars and searches; tokens_share 0.5 for a run through the Message Batches API (half the token price)."""
-    tin = sum(int(r["input_tokens"] or 0) for r in rows)
-    tout = sum(int(r["output_tokens"] or 0) for r in rows)
     searches = sum(int(r["searches"] or 0) for r in rows)
-    pin, pout = PRICES.get(rows[0]["model"], (0, 0))
-    return (tin * pin / 1e6 + tout * pout / 1e6) * tokens_share + searches * SEARCH, searches
+    tokens = sum((int(r["input_tokens"] or 0) * PRICES.get(r["model"], (0, 0))[0]          # each row at its own
+                  + int(r["output_tokens"] or 0) * PRICES.get(r["model"], (0, 0))[1]) / 1e6   # model's price
+                 for r in rows)
+    return tokens * tokens_share + searches * SEARCH, searches
 
 
 def plain(v):
