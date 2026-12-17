@@ -137349,3 +137349,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-17T05:48:41Z,oebl,person,S/Scherer_Johann-Baptist-Andreas_1755_1844,Q21607890,2583901064,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
 2026-12-17T05:48:41Z,hessbio,person,5635,Q131768171,2583901066,source for date of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for child
 2026-12-17T05:48:43Z,bpn,person,38045402,Q110076978,2583901067,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T05:55:18Z,dodis,person,P50732,Q153008,2583902092,source for date of birth; source for date of death
+2026-12-17T05:55:18Z,lex,person,Kai_Ewans,Q6347378,,no change
+2026-12-17T05:55:50Z,ndb,person,118624156,Q1353376,2583902282,source for date of birth; source for date of death; place of burial; religion; occupation; mother; sibling; child
+2026-12-17T05:55:51Z,oebl,person,S/Scherer_Marie_1884_1916,Q98819724,2583902286,source for place of birth; source for place of death
+2026-12-17T05:55:52Z,hessbio,person,5636,Q131768164,2583902291,source for date of birth; source for place of birth; source for date of death; source for place of death; religion
+2026-12-17T05:55:53Z,bpn,person,38048644,Q22912356,2583902297,source for place of birth; source for place of death
+2026-12-17T05:55:54Z,dodis,person,P50753,Q1387011,2583902300,source for date of birth; source for date of death
+2026-12-17T05:55:54Z,lex,person,Kai_Fjell,Q1953978,,no change
+2026-12-17T05:55:55Z,ndb,person,118624199,Q1698518,2583902304,source for date of birth; source for date of death; source for place of death; religion; source for occupation; spouse
+2026-12-17T05:55:56Z,oebl,person,S/Scherer_Martin_1787_1865,Q98908073,2583902306,source for place of birth; source for place of death; source for occupation
+2026-12-17T05:55:57Z,hessbio,person,5637,Q131769780,2583902310,source for date of birth; place of birth; source for date of death; religion
+2026-12-17T05:55:58Z,bpn,person,38048790,Q17574901,2583902314,source for date of death; source for place of death
+2026-12-17T05:55:59Z,dodis,person,P50757,Q1248015,2583902315,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-17T05:56:00Z,lex,person,Kai_Flor,Q12321037,2583902319,source for date of birth; source for date of death
+2026-12-17T05:56:01Z,ndb,person,118624237,Q1353377,2583902322,source for date of birth; source for date of death; source for place of death; religion; occupation; mother; spouse; child
+2026-12-17T05:56:02Z,oebl,person,S/Scherer_Rosa_1866_1926,Q28604305,2583902324,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:56:03Z,hessbio,person,5639,Q126735,2583902329,source for date of birth; source for place of birth; source for occupation; occupation
+2026-12-17T05:56:04Z,bpn,person,38049963,Q124705399,2583902331,source for date of birth; source for date of death
+2026-12-17T05:56:05Z,dodis,person,P50769,Q15445477,2583902335,source for date of birth; source for date of death; source for place of death
+2026-12-17T05:56:05Z,lex,person,Kai_Friis_Møller,Q3438916,,no change
+2026-12-17T05:56:06Z,ndb,person,118624296,Q62809,2583902339,source for date of death; source for place of death; place of burial; source for occupation; occupation; source for sibling; source for child
+2026-12-17T05:56:07Z,oebl,person,S/Scherer_Rudolf_1845_1918,Q1763916,2583902341,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-17T05:56:08Z,hessbio,person,5640,Q135399806,2583902346,source for date of birth; place of death; occupation; religion; father
+2026-12-17T05:56:09Z,bpn,person,38050158,Q3811621,2583902350,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T05:56:10Z,dodis,person,P50772,Q116179,2583902357,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-17T05:56:11Z,lex,person,Kai_Gram,Q12321040,2583902366,source for date of birth; source for date of death
+2026-12-17T05:56:12Z,ndb,person,118624326,Q380654,2583902373,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-17T05:56:13Z,oebl,person,S/Scherer_Sophie_1817_1876,Q2302912,2583902379,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:56:14Z,hessbio,person,5643,Q94806340,2583902385,source for date of birth; source for date of death; source for occupation; religion; source for child
+2026-12-17T05:56:15Z,bpn,person,38052572,Q107119578,2583902395,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T05:56:15Z,dodis,person,P50773,Q15439226,,no change
+2026-12-17T05:56:15Z,lex,person,Kai_Hammerich,Q22956358,,no change
+2026-12-17T05:56:16Z,ndb,person,118624350,Q455232,2583902403,source for date of birth; source for date of death; source for place of birth; source for occupation; source for spouse; source for child
+2026-12-17T05:56:17Z,oebl,person,S/Scherer_Wilhelm_1841_1886,Q112136,2583902408,source for date of birth; source for date of death; place of death (more precise); source for occupation
+2026-12-17T05:56:18Z,hessbio,person,5644,Q99032570,2583902414,source for place of birth; source for date of death; occupation; father; child
+2026-12-17T05:56:18Z,bpn,person,38053684,Q280196,,no change
+2026-12-17T05:56:19Z,dodis,person,P50787,Q707704,2583902422,source for date of birth; source for date of death
+2026-12-17T05:56:20Z,lex,person,Kai_Hoffmann,Q5808964,2583902429,source for date of birth; source for date of death; source for place of birth
+2026-12-17T05:56:21Z,ndb,person,118624369,Q77288,2583902439,source for date of death; source for place of death; occupation; source for occupation; sibling
+2026-12-17T05:56:22Z,oebl,person,S/Scherfel_Aurelius-Wilhelm_1835_1895,Q21607891,2583902448,source for occupation; occupation
+2026-12-17T05:56:23Z,hessbio,person,5645,Q94761580,2583902456,source for date of birth; source for place of birth; source for place of death; source for occupation; religion
+2026-12-17T05:56:23Z,bpn,person,38061544,Q2345453,,no change
+2026-12-17T05:56:24Z,dodis,person,P50788,Q382049,2583902458,source for date of birth; source for date of death
+2026-12-17T05:56:24Z,lex,person,Kai_Holm,Q6347395,,no change
+2026-12-17T05:56:25Z,ndb,person,118624377,Q124186,2583902464,source for date of birth; source for date of death; source for occupation
+2026-12-17T05:56:26Z,oebl,person,S/Scherg_Georg-Alfred_1863_1943,Q60821148,2583902466,source for place of birth; source for place of death; source for occupation
+2026-12-17T05:56:27Z,hessbio,person,5646,Q107565702,2583902473,source for date of birth; source for date of death; occupation; source for father
+2026-12-17T05:56:28Z,bpn,person,38061710,Q65960776,2583902480,date of birth (more precise)
+2026-12-17T05:56:30Z,dodis,person,P50800,Q27645,2583902486,source for date of birth; source for date of death; source for occupation
+2026-12-17T05:56:30Z,lex,person,Kai_Hørby,Q12321045,2583902491,source for date of birth; source for date of death
+2026-12-17T05:56:46Z,ndb,person,11862444X,Q57386,2583902570,source for date of birth; source for place of birth; source for place of death; source for occupation; source for sibling; source for spouse
+2026-12-17T05:56:47Z,oebl,person,S/Scherndl_Balthasar_1864_1922,Q60821150,2583902575,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:56:48Z,hessbio,person,5647,Q107565769,2583902582,source for date of birth; source for date of death; source for place of death; occupation; source for child; sibling
+2026-12-17T05:56:49Z,bpn,person,38072249,Q2336125,2583902588,place of birth; place of death
+2026-12-17T05:56:50Z,dodis,person,P50802,Q77764,2583902596,source for date of birth; source for date of death
+2026-12-17T05:56:51Z,lex,person,Kai_Larsen,Q2719575,2583902603,source for date of birth; source for date of death
+2026-12-17T05:56:52Z,ndb,person,118624458,Q67174,2583902610,source for date of birth; source for date of death; source for place of death; source for occupation; spouse; source for child
+2026-12-17T05:56:53Z,oebl,person,S/Scherpe_Johann_1855_1929,Q17496470,2583902614,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:57:24Z,hessbio,person,5648,Q131769090,2583902770,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; sibling
+2026-12-17T05:57:55Z,bpn,person,38072673,Q131166761,2583902895,source for place of birth; source for place of death; sex or gender
+2026-12-17T05:57:56Z,dodis,person,P50808,Q78074135,2583902898,source for date of birth; source for place of birth; source for date of death; place of death; source for occupation
+2026-12-17T05:57:57Z,lex,person,Kai_Lindberg,Q5953705,2583902903,source for date of birth; source for date of death; source for place of birth
+2026-12-17T05:57:58Z,ndb,person,118624466,Q1612930,2583902908,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; occupation; source for occupation; sibling
+2026-12-17T05:57:59Z,oebl,person,S/Scherzer_Franz-Jakob_1743_1818,Q59601985,2583902913,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-17T05:58:00Z,hessbio,person,5649,Q55843447,2583902919,source for date of birth; place of birth; source for date of death; source for occupation; sibling
+2026-12-17T05:58:01Z,bpn,person,38074161,Q94256305,2583902925,date of birth (more precise); source for date of death; source for place of birth
+2026-12-17T05:58:01Z,dodis,person,P50815,Q78065197,,no change
+2026-12-17T05:58:02Z,lex,person,Kai_Lindemann,Q110786949,2583902930,source for date of birth; source for date of death
+2026-12-17T05:58:03Z,ndb,person,118624474,Q1582806,2583902934,source for date of birth; source for date of death; source for place of death; place of burial; religion; source for occupation; spouse
+2026-12-17T05:58:04Z,oebl,person,S/Scherzer_Ivan_1866_1914,Q60821152,2583902939,source for place of birth; source for place of death; source for occupation
+2026-12-17T05:58:05Z,hessbio,person,5650,Q135399805,2583902943,source for place of birth; source for place of death; source for occupation; sibling
+2026-12-17T05:58:06Z,bpn,person,38076109,Q4031304,2583902951,source for place of birth; source for place of death
+2026-12-17T05:58:06Z,dodis,person,P5082,Q2273219,,no change
+2026-12-17T05:58:06Z,lex,person,Kai_Ludvig_Henriksen,Q55045416,,no change
+2026-12-17T05:58:07Z,ndb,person,118624539,Q1370015,2583902955,source for date of death; source for religion; source for occupation
+2026-12-17T05:58:08Z,oebl,person,S/Scherzer_Johann-Georg_1776_1858,Q60821154,2583902960,source for place of birth; source for place of death
+2026-12-17T05:58:09Z,hessbio,person,5651,Q131768656,2583902965,source for date of birth; source for place of birth; sibling
+2026-12-17T05:58:09Z,bpn,person,38078961,Q27516303,,no change
+2026-12-17T05:58:10Z,dodis,person,P5083,Q2423563,2583902973,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T05:58:10Z,lex,person,Kai_Løvring,Q12321051,,no change
+2026-12-17T05:58:11Z,ndb,person,118624555,Q1449289,2583902977,source for date of birth; source for date of death; source for place of death; place of burial; religion; source for occupation; child
+2026-12-17T05:58:12Z,oebl,person,S/Scherzer_Karl_1821_1903,Q113510,2583902983,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:58:13Z,hessbio,person,5652,Q94783283,2583902986,place of birth; place of death; religion
+2026-12-17T05:58:14Z,bpn,person,38080753,Q15447247,2583902991,source for place of birth
+2026-12-17T05:58:15Z,dodis,person,P50840,Q1425313,2583902998,source for date of birth; source for date of death; source for occupation
+2026-12-17T05:58:16Z,lex,person,Kai_Manne_Börje_Siegbahn,Q192712,2583903006,source for date of birth; source for date of death
+2026-12-17T05:58:17Z,ndb,person,118624997,Q57179,2583903011,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:58:18Z,oebl,person,S/Schestag_August_1870_1939,Q55676462,2583903021,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:58:19Z,hessbio,person,5653,Q1511740,2583903027,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation; religion; father
+2026-12-17T05:58:20Z,bpn,person,38087043,Q18692850,2583903034,source for place of birth; source for place of death
+2026-12-17T05:58:21Z,dodis,person,P50856,Q1344225,2583903041,source for date of birth; source for date of death
+2026-12-17T05:58:22Z,lex,person,Kai_Moltke,Q4301229,2583903047,other names; source for date of birth; source for date of death
+2026-12-17T05:58:23Z,ndb,person,118625063,Q61058,2583903055,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father; source for spouse
+2026-12-17T05:58:24Z,oebl,person,S/Schestag_Franz_1839_1884,Q60821156,2583903063,source for date of birth; source for date of death; source for place of birth; place of death; source for occupation
+2026-12-17T05:58:25Z,hessbio,person,5655,Q28465953,2583903069,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; religion; child
+2026-12-17T05:58:26Z,bpn,person,38095440,Q131618127,2583903071,place of birth; source for place of death
+2026-12-17T05:58:27Z,dodis,person,P509,Q1039034,2583903076,source for place of birth; source for place of death; source for child
+2026-12-17T05:58:28Z,lex,person,Kai_Mottlau,Q28049742,2583903078,source for date of birth; source for date of death
+2026-12-17T05:58:29Z,ndb,person,11862508X,Q69578,2583903084,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for child
+2026-12-17T05:58:30Z,oebl,person,S/Scheth-Bohuslaw_Josef-Leopold_1764_1854,Q60821158,2583903087,place of birth; source for place of death; occupation
+2026-12-17T05:58:47Z,hessbio,person,5656,Q94855207,2583903145,source for place of birth; place of death; source for occupation; religion; father
+2026-12-17T05:58:48Z,bpn,person,38097342,Q124759849,2583903150,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T05:58:48Z,dodis,person,P50917,Q78988,,no change
+2026-12-17T05:58:50Z,lex,person,Kai_Nielsen,Q3543184,2583903153,source for date of birth; source for date of death; source for place of birth
+2026-12-17T05:58:50Z,ndb,person,118625101,Q349537,2583903157,source for date of birth; source for occupation; occupation
+2026-12-17T05:58:51Z,oebl,person,S/Scheu_Andreas_1844_1927,Q500375,2583903162,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-17T05:58:52Z,hessbio,person,5657,Q15445959,2583903167,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation
+2026-12-17T05:58:53Z,bpn,person,38119785,Q17429868,2583903170,source for place of birth
+2026-12-17T05:58:53Z,dodis,person,P50918,Q16065017,,no change
+2026-12-17T05:58:54Z,lex,person,Kai_Normann_Andersen,Q1796164,2583903175,source for date of birth; source for date of death
+2026-12-17T05:58:56Z,ndb,person,118625152,Q72800,2583903180,source for date of birth; source for date of death; occupation; source for occupation; source for sibling; spouse
+2026-12-17T05:58:56Z,oebl,person,S/Scheu_Gustav_1875_1935,Q16509339,2583903185,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T05:58:57Z,hessbio,person,5658,Q135399809,2583903189,place of birth; place of death; source for occupation; religion
+2026-12-17T05:59:29Z,bpn,person,38130042,Q27651471,2583903380,place of birth; place of death
+2026-12-17T06:00:00Z,dodis,person,P50929,Q488066,2583903533,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:00:00Z,lex,person,Kai_Uldall,Q56425648,,no change
+2026-12-17T06:00:01Z,ndb,person,118625179,Q2628,2583903541,source for date of birth; source for date of death; source for place of birth; source for occupation; father; source for spouse
+2026-12-17T06:00:02Z,oebl,person,S/Scheu_Heinrich_1845_1926,Q55848028,2583903548,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:00:03Z,hessbio,person,5659,Q95251842,2583903556,source for date of birth; source for place of birth; place of death; religion
+2026-12-17T06:00:04Z,bpn,person,38134037,Q127345580,2583903560,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:00:05Z,dodis,person,P50931,Q139086079,2583903571,source for occupation
+2026-12-17T06:00:06Z,lex,person,Kai_Wilton,Q12321059,2583903576,source for date of birth; source for date of death
+2026-12-17T06:00:07Z,ndb,person,118625187,Q1038794,2583903582,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; child
+2026-12-17T06:00:08Z,oebl,person,S/Scheu_Josef-Franz-Georg_1841_1904,Q1704602,2583903587,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:00:09Z,hessbio,person,5660,Q95283322,2583903595,source for date of birth; place of death; occupation; source for occupation; religion
+2026-12-17T06:00:10Z,bpn,person,38137515,Q2555086,2583903600,place of birth; place of death
+2026-12-17T06:00:11Z,dodis,person,P50936,Q2006144,2583903606,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:00:11Z,lex,person,Kai_Winding,Q494976,,no change
+2026-12-17T06:00:12Z,ndb,person,118625225,Q73879,2583903614,source for religion; source for occupation
+2026-12-17T06:00:13Z,oebl,person,S/Scheuchenstuel_Karl_1792_1867,Q21034923,2583903621,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-17T06:00:14Z,hessbio,person,5661,Q17123608,2583903624,source for place of birth; source for place of death; source for occupation; religion; source for father
+2026-12-17T06:00:15Z,bpn,person,38156096,Q6216874,2583903634,source for date of birth; source for date of death; source for place of birth
+2026-12-17T06:00:16Z,dodis,person,P50949,Q3287829,2583903639,source for date of birth; source for father
+2026-12-17T06:00:17Z,lex,person,Kaija_Saariaho,Q241432,2583903646,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:00:18Z,ndb,person,118625284,Q714866,2583903652,source for religion; occupation
+2026-12-17T06:00:19Z,oebl,person,S/Scheuchenstuel_Viktor_1857_1938,Q404475,2583903659,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:00:20Z,hessbio,person,5662,Q1707141,2583903665,source for date of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for child
+2026-12-17T06:00:21Z,bpn,person,38156944,Q52154549,2583903675,source for place of death
+2026-12-17T06:00:22Z,dodis,person,P50971,Q467100,2583903682,source for date of birth; source for date of death
+2026-12-17T06:00:23Z,lex,person,Kailash_Satyarthi,Q3442375,2583903689,source for date of birth
+2026-12-17T06:00:24Z,ndb,person,118625292,Q122963,2583903695,source for date of death; religion; source for occupation
+2026-12-17T06:00:25Z,oebl,person,S/Scheuer_Oskar-Franz_1876_1941,Q15451467,2583903705,source for date of birth; source for place of death; source for occupation
+2026-12-17T06:00:26Z,hessbio,person,5665,Q55684391,2583903714,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-17T06:00:27Z,bpn,person,38156976,Q113681511,2583903719,source for place of birth; source for place of death
+2026-12-17T06:00:27Z,dodis,person,P50992,Q215856,,no change
+2026-12-17T06:00:28Z,lex,person,Kaishu_Sano,Q65029955,2583903726,source for date of birth
+2026-12-17T06:00:29Z,ndb,person,118625306,Q695576,2583903731,religion; source for occupation
+2026-12-17T06:00:30Z,oebl,person,S/Scheuthauer_Gustav_1832_1894,Q31092066,2583903736,source for place of birth; source for place of death; source for occupation
+2026-12-17T06:00:31Z,hessbio,person,5667,Q94895352,2583903741,source for date of birth; place of birth; source for date of death; source for place of death; religion
+2026-12-17T06:00:31Z,bpn,person,38157549,Q14851914,,no change
+2026-12-17T06:01:42Z,dodis,person,P51006,Q503850,2583904148,source for date of birth; source for date of death
+2026-12-17T06:01:43Z,lex,person,Kaj_Aage_Strand,Q2090138,2583904155,source for date of birth; source for date of death
+2026-12-17T06:01:44Z,ndb,person,118625314,Q251205,2583904158,source for occupation
+2026-12-17T06:01:45Z,oebl,person,S/Schey-Koromla_Friedrich_1815_1881,Q1461926,2583904166,source for place of birth; source for occupation
+2026-12-17T06:01:46Z,hessbio,person,5668,Q1504971,2583904171,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; religion
+2026-12-17T06:01:47Z,bpn,person,38158227,Q2193217,2583904176,place of birth
+2026-12-17T06:01:48Z,dodis,person,P51016,Q105732,2583904181,source for date of birth; source for date of death
+2026-12-17T06:01:49Z,lex,person,Kaj_Andresen,Q5556752,2583904186,source for date of birth; place of birth (more precise)
+2026-12-17T06:01:50Z,ndb,person,118625322,Q2477082,2583904189,religion; occupation
+2026-12-17T06:01:51Z,oebl,person,S/Schey-Koromla_Josef_1853_1938,Q1705630,2583904198,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:01:52Z,hessbio,person,5669,Q2573592,2583904205,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; occupation; source for religion
+2026-12-17T06:01:53Z,bpn,person,38159580,Q105982866,2583904212,source for date of death
+2026-12-17T06:01:55Z,dodis,person,P51035,Q42747,2583904219,source for date of birth; source for place of birth; source for date of death
+2026-12-17T06:01:55Z,lex,person,Kaj_Barr,Q5679365,,no change
+2026-12-17T06:01:55Z,ndb,person,118625330,Q69875,2583904225,religion
+2026-12-17T06:01:56Z,oebl,person,S/Schey-Koromla_Philipp_1798_1881,Q2087171,2583904229,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:01:57Z,hessbio,person,5670,Q23062067,2583904237,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; child
+2026-12-17T06:01:58Z,bpn,person,38165186,Q109404075,2583904242,source for date of birth; source for date of death; source for place of birth
+2026-12-17T06:01:59Z,dodis,person,P51036,Q15810773,2583904249,source for date of birth; source for date of death
+2026-12-17T06:02:00Z,lex,person,Kaj_Berg,Q55016318,2583904256,source for date of birth
+2026-12-17T06:02:01Z,ndb,person,118625349,Q70392,2583904265,source for religion; source for occupation; occupation
+2026-12-17T06:02:02Z,oebl,person,S/Scheyer_Moriz_1886_1949,Q23616935,2583904271,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:02:03Z,hessbio,person,5671,Q131768318,2583904278,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; father
+2026-12-17T06:12:23Z,bpn,person,38167128,Q20888631,2583906352,source for place of birth; source for place of death
+2026-12-17T06:12:24Z,dodis,person,P51037,Q78066762,2583906364,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation
+2026-12-17T06:12:25Z,lex,person,Kaj_Birket-Smith,Q3773467,2583906375,source for date of birth; source for date of death
+2026-12-17T06:12:25Z,ndb,person,118625357,Q61671,2583906384,source for date of birth; source for date of death; source for place of death; source for spouse
+2026-12-17T06:12:27Z,oebl,person,S/Scheyerer_Franz_1762_1839,Q21786397,2583906395,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:12:28Z,hessbio,person,5672,Q131769820,2583906406,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; source for father; source for mother
+2026-12-17T06:12:28Z,bpn,person,38167225,Q1959433,2583906419,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:12:30Z,dodis,person,P51047,Q97062,2583906437,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-17T06:12:30Z,lex,person,Kaj_Birksted,Q4575399,,no change
+2026-12-17T06:12:31Z,ndb,person,118625489,Q67316,2583906449,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-17T06:12:31Z,oebl,person,S/Scheyrer_Ludwig_1811_1874,Q55676778,2583906459,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:12:32Z,hessbio,person,5673,Q135399807,2583906473,place of birth; place of death; religion; source for child
+2026-12-17T06:12:33Z,bpn,person,38167444,Q2185950,2583906482,place of birth (more precise); source for place of death
+2026-12-17T06:12:35Z,dodis,person,P51054,Q400630,2583906495,source for date of birth; source for date of death; source for place of death
+2026-12-17T06:12:36Z,lex,person,Kaj_Bundvad,Q5589920,2583906507,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:12:37Z,ndb,person,118625500,Q68503,2583906522,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; source for occupation; source for sibling
+2026-12-17T06:12:38Z,oebl,person,S/Schgraffer_Jakob-Johann_1799_1859,Q16066155,2583906530,source for date of birth; source for place of birth; source for place of death; occupation
+2026-12-17T06:12:38Z,hessbio,person,5674,Q27925390,2583906540,source for place of birth; source for place of death; occupation; source for occupation; religion; father; source for spouse; source for child; child
+2026-12-17T06:12:39Z,bpn,person,38170879,Q21553209,2583906546,source for date of birth
+2026-12-17T06:12:40Z,dodis,person,P51055,Q215043,2583906555,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:12:41Z,lex,person,Kaj_Ejstrup,Q17917687,2583906560,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:12:43Z,ndb,person,118625519,Q1679388,2583906567,source for date of death; religion; source for occupation
+2026-12-17T06:12:43Z,oebl,person,S/Schiavi_Lorenzo_1829_1911,Q52149835,2583906572,source for place of death; source for occupation; occupation
+2026-12-17T06:12:44Z,hessbio,person,5675,Q23063238,2583906583,source for date of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-17T06:13:17Z,bpn,person,38174982,Q21289182,2583906875,source for place of birth; source for place of death
+2026-12-17T06:13:18Z,dodis,person,P51056,Q1350863,2583906889,source for date of birth; source for place of death; source for occupation
+2026-12-17T06:13:18Z,lex,person,Kaj_Engholm,Q12321069,,no change
+2026-12-17T06:16:04Z,ndb,person,118625527,Q64791,2583907763,source for date of birth; source for date of death; source for place of birth; source for occupation; source for sibling
+2026-12-17T06:16:05Z,oebl,person,S/Schiavone_Natale_1777_1858,Q522983,2583907768,source for occupation
+2026-12-17T06:16:06Z,hessbio,person,5677,Q271799,2583907775,source for date of birth; source for place of birth; source for date of death; source for place of death; source for spouse; source for child
+2026-12-17T06:16:07Z,bpn,person,38176152,Q95402,2583907782,source for date of death
+2026-12-17T06:16:09Z,dodis,person,P51070,Q3925,2583907790,source for date of birth; source for place of birth; source for date of death; source for place of death; source for spouse
+2026-12-17T06:16:09Z,lex,person,Kaj_Franck,Q909809,2583907797,source for date of birth; source for date of death; source for place of death
+2026-12-17T06:16:10Z,ndb,person,118625756,Q69951,2583907803,source for date of birth; source for date of death; source for place of birth; source for place of death; source for place of burial; religion; source for occupation; occupation; sibling
+2026-12-17T06:16:11Z,oebl,person,S/Schiavoni_Felice_1803_1881,Q18115310,2583907810,source for date of birth; source for place of birth; source for occupation
+2026-12-17T06:16:12Z,hessbio,person,5678,Q23062071,2583907817,source for date of birth; source for place of birth; source for place of death; religion
+2026-12-17T06:16:12Z,bpn,person,38179025,Q528528,,no change
+2026-12-17T06:16:13Z,dodis,person,P51079,Q682606,2583907825,source for date of birth; source for date of death
+2026-12-17T06:16:14Z,lex,person,Kaj_Gottlob,Q3378342,2583907831,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:16:15Z,ndb,person,118625780,Q116098,2583907837,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-17T06:16:16Z,oebl,person,S/Schiavuzzi_Bernardo_1849_1929,Q12627855,2583907847,source for occupation
+2026-12-17T06:16:17Z,hessbio,person,5679,Q22692626,2583907855,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for father; source for child; sibling
+2026-12-17T06:16:18Z,bpn,person,38180740,Q13428922,2583907863,source for place of death
+2026-12-17T06:16:18Z,dodis,person,P51080,Q59628128,,no change
+2026-12-17T06:16:19Z,lex,person,Kaj_Ikast,Q1029520,2583907868,source for date of birth; source for date of death
+2026-12-17T06:16:50Z,ndb,person,118625810,Q76518,2583908097,source for date of birth; source for date of death; source for place of death; religion; source for occupation; child
+2026-12-17T06:16:51Z,oebl,person,S/Schicht_Georg_1820_1887,Q60821161,2583908101,source for place of birth; source for place of death; occupation
+2026-12-17T06:16:52Z,hessbio,person,5680,Q94806335,2583908108,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion; sibling
+2026-12-17T06:16:52Z,bpn,person,38184373,Q6183727,,no change
+2026-12-17T06:16:52Z,dodis,person,P51082,Q3085931,,no change
+2026-12-17T06:16:53Z,lex,person,Kaj_Leo_Johannesen,Q331786,2583908112,source for date of birth
+2026-12-17T06:16:54Z,ndb,person,118625896,Q45255,2583908120,source for date of birth; source for date of death; source for place of birth; source for occupation; spouse; source for child
+2026-12-17T06:16:55Z,oebl,person,S/Schicht_Georg_1849_1913,Q39043460,2583908128,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:16:56Z,hessbio,person,5681,Q1039247,2583908138,source for place of death; occupation; source for occupation; religion; father; source for child; child
+2026-12-17T06:16:57Z,bpn,person,38192219,Q106644322,2583908145,source for date of birth; source for date of death
+2026-12-17T06:16:57Z,dodis,person,P51089,Q725435,,no change
+2026-12-17T06:16:58Z,lex,person,Kaj_Munk,Q551699,2583908154,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-17T06:16:59Z,ndb,person,118625993,Q621510,2583908159,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:17:00Z,oebl,person,S/Schicht_Johann_1855_1907,Q875091,2583908167,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:17:01Z,hessbio,person,5682,Q55684421,2583908175,source for date of birth; source for place of birth; source for date of death; religion; source for father; child
+2026-12-17T06:17:02Z,bpn,person,38194698,Q110359376,2583908188,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:17:03Z,dodis,person,P51091,Q44071,2583908199,source for date of death
+2026-12-17T06:17:04Z,lex,person,Kaj_Sand_Jensen,Q43189450,2583908204,source for date of birth
+2026-12-17T06:17:05Z,ndb,person,118626167,Q215691,2583908216,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation; source for sibling
+2026-12-17T06:17:06Z,oebl,person,S/Schicht_Josef_1880_1909,Q94862898,2583908223,source for place of death; source for occupation
+2026-12-17T06:17:07Z,hessbio,person,5683,Q55684134,2583908230,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for father
+2026-12-17T06:17:08Z,bpn,person,38203004,Q2335258,2583908237,source for place of birth; source for place of death
+2026-12-17T06:17:09Z,dodis,person,P51095,Q15621710,2583908247,source for date of birth; source for date of death; source for occupation
+2026-12-17T06:17:10Z,lex,person,Kaj_Thaning,Q110214435,2583908256,source for date of birth; source for date of death
+2026-12-17T06:17:11Z,ndb,person,118626175,Q61793,2583908265,source for date of death; source for place of birth; source for place of death; source for place of burial; source for mother; source for sibling
+2026-12-17T06:17:12Z,oebl,person,S/Schicht_Louise_1873_1927,Q81311794,2583908271,occupation
+2026-12-17T06:17:13Z,hessbio,person,5684,Q55681325,2583908277,source for date of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for child
+2026-12-17T06:17:14Z,bpn,person,38208413,Q41308441,2583908286,source for place of birth
+2026-12-17T06:17:15Z,dodis,person,P51115,Q7327984,2583908295,source for date of birth; source for date of death; occupation
+2026-12-17T06:17:16Z,lex,person,Kaja_Kallas,Q11869065,2583908304,source for place of birth
+2026-12-17T06:17:17Z,ndb,person,118626329,Q1618286,2583908309,religion; source for occupation; sibling
+2026-12-17T06:17:18Z,oebl,person,S/Schick_Moses_1807_1879,Q2903959,2583908317,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-17T06:17:41Z,hessbio,person,5686,Q55684614,2583908479,source for date of birth; source for date of death; source for occupation; religion; father
+2026-12-17T06:17:41Z,bpn,person,38212428,Q113163981,,no change
+2026-12-17T06:17:42Z,dodis,person,P51118,Q376765,2583908487,source for date of birth; source for date of death; source for occupation
+2026-12-17T06:17:43Z,lex,person,Kaja_Kamp,Q63367986,2583908494,source for date of birth (existing reference completed); source for place of birth (existing reference completed)
+2026-12-17T06:17:44Z,ndb,person,118626345,Q94754059,,refused by Wikidata: nosuchrevid
+2026-12-17T06:17:45Z,oebl,person,S/Schickedanz_Albert_1846_1915,Q79098,2583908505,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:17:46Z,hessbio,person,5687,Q55684102,2583908515,source for date of birth; source for date of death; source for place of death; source for occupation; religion; father
+2026-12-17T06:17:47Z,bpn,person,38213763,Q41306463,2583908522,source for place of birth; source for place of death
+2026-12-17T06:17:48Z,dodis,person,P51127,Q219918,2583908531,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-17T06:17:48Z,lex,person,Kajfas,Q211246,,no change
+2026-12-17T06:17:49Z,ndb,person,118626442,Q154083,2583908535,source for date of birth; source for date of death; source for place of death; source for occupation; sibling; source for spouse; child
+2026-12-17T06:17:50Z,oebl,person,S/Schicker_Josef_1879_1949,Q60821163,2583908540,source for place of birth; source for place of death; source for occupation
+2026-12-17T06:17:51Z,hessbio,person,5688,Q91151,2583908545,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-17T06:17:51Z,bpn,person,38217428,Q80442,,no change
+2026-12-17T06:17:52Z,dodis,person,P51141,Q1976903,2583908551,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:17:52Z,lex,person,Kaká,Q531814,,no change
+2026-12-17T06:17:53Z,ndb,person,118626477,Q1690940,2583908555,date of death (more precise); source for place of birth; source for place of death; source for occupation
+2026-12-17T06:17:54Z,oebl,person,S/Schickh_Antonie_1808_1870,Q61198356,2583908562,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:17:55Z,hessbio,person,5689,Q23071983,2583908567,source for date of death; source for place of death; occupation; source for occupation; religion
+2026-12-17T06:17:56Z,bpn,person,38220404,Q21553211,2583908575,source for date of death; source for place of death
+2026-12-17T06:17:57Z,dodis,person,P51142,Q141704,2583908582,source for date of birth; source for date of death; source for occupation
+2026-12-17T06:17:57Z,lex,person,Kalevi_Sorsa,Q351710,,no change
+2026-12-17T06:17:58Z,ndb,person,11862654X,Q113042,2583908589,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; sibling
+2026-12-17T06:17:59Z,oebl,person,S/Schickh_Johann-Valentin_1770_1835,Q15456050,2583908597,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:18:00Z,hessbio,person,5690,Q21033798,2583908603,source for date of birth; source for place of birth; source for place of death; occupation
+2026-12-17T06:18:01Z,bpn,person,38222301,Q135580111,2583908610,source for date of birth; place of birth
+2026-12-17T06:18:02Z,dodis,person,P51149,Q92183,2583908615,source for date of birth; source for date of death; occupation
+2026-12-17T06:18:03Z,lex,person,Kamal_Jumblatt,Q503850,2583908624,source for date of birth; source for date of death
+2026-12-17T06:18:04Z,ndb,person,118626639,Q75186,2583908630,source for date of birth; source for date of death; source for place of birth; occupation; source for sibling; spouse
+2026-12-17T06:18:05Z,oebl,person,S/Schickh_Josef-Kilian_1799_1851,Q15859290,2583908637,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:18:06Z,hessbio,person,5691,Q567043,2583908650,source for date of birth; source for date of death; source for place of death; religion; source for father; source for sibling; source for child; child
+2026-12-17T06:18:07Z,bpn,person,38225778,Q21553212,2583908658,source for place of birth; source for place of death
+2026-12-17T06:18:08Z,dodis,person,P51151,Q766194,2583908665,source for date of birth; source for date of death; source for occupation
+2026-12-17T06:18:08Z,lex,person,Kamal_Qureshi,Q356883,,no change
+2026-12-17T06:18:09Z,ndb,person,118626663,Q1409028,2583908672,source for date of birth; source for date of death; religion; source for occupation
+2026-12-17T06:18:10Z,oebl,person,S/Schider_Fritz_1846_1907,Q1468189,2583908681,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:18:11Z,hessbio,person,5693,Q90441,2583908689,source for place of death; source for religion; source for child; child
+2026-12-17T06:18:12Z,bpn,person,38228479,Q15428817,2583908696,source for place of birth
+2026-12-17T06:18:13Z,dodis,person,P51153,Q2283261,2583908701,source for date of birth; source for date of death
+2026-12-17T06:18:15Z,lex,person,Kamala_Harris,Q10853588,2583908710,source for date of birth
+2026-12-17T06:18:16Z,ndb,person,118626728,Q75039,2583908727,source for date of birth; source for date of death; source for place of birth; religion; occupation; source for occupation
+2026-12-17T06:18:17Z,oebl,person,S/Schidlof_Arthur_1877_1934,Q60821165,2583908734,source for place of birth; source for place of death; source for occupation
+2026-12-17T06:18:18Z,hessbio,person,5694,Q98340,2583908741,source for date of birth; source for place of birth; source for place of death; source for father; source for mother; sibling
+2026-12-17T06:18:18Z,bpn,person,38229523,Q22091840,,no change
+2026-12-17T06:18:49Z,dodis,person,P51154,Q65561,2583909019,source for date of birth; source for date of death
+2026-12-17T06:36:19Z,lex,person,Kamala_Markandaya,Q542118,2583912669,source for date of birth; source for date of death
+2026-12-17T06:36:20Z,ndb,person,118626760,Q126639,2583912679,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-17T06:36:21Z,oebl,person,S/Schieberth_Hermann_1876_1948,Q60821167,2583912691,source for occupation
+2026-12-17T06:36:22Z,hessbio,person,5695,Q55684098,2583912701,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation; religion
+2026-12-17T06:36:23Z,bpn,person,38239224,Q15876913,2583912711,source for place of birth; place of death
+2026-12-17T06:37:03Z,dodis,person,P51158,Q2142973,2583913040,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:38:05Z,lex,person,Kamil_Krofta,Q87020,2583913260,source for date of birth; source for date of death
+2026-12-17T06:38:06Z,ndb,person,118626868,Q116728,2583913271,source for date of birth; source for date of death; source for spouse; source for child
+2026-12-17T06:38:06Z,oebl,person,S/Schiebl_Ignac_1823_1901,Q15054176,2583913280,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:38:07Z,hessbio,person,5696,Q138998724,2583913289,religion; father; mother; source for sibling; sibling
+2026-12-17T06:38:07Z,bpn,person,38244276,Q1453142,,no change
+2026-12-17T06:38:08Z,dodis,person,P51165,Q1391829,2583913300,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-17T06:38:08Z,lex,person,Kamilla_Hega_Holst,Q30033142,,no change
+2026-12-17T06:38:10Z,ndb,person,118626922,Q7184699,2583913309,source for date of birth; source for place of birth; source for place of death; place of burial; occupation; spouse
+2026-12-17T06:38:11Z,oebl,person,S/Schiebl_Jaroslav_1851_1933,Q15076068,2583913321,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:38:11Z,hessbio,person,5697,Q1461029,2583913330,source for place of birth; source for place of death; religion; source for father
+2026-12-17T06:38:12Z,bpn,person,38246188,Q4294863,2583913343,source for place of birth; source for place of death
+2026-12-17T06:38:12Z,dodis,person,P51179,Q34628,,no change
+2026-12-17T06:38:14Z,lex,person,Kamilla_Seidler_Trebbien,Q43401929,2583913353,source for date of birth
+2026-12-17T06:38:15Z,ndb,person,118626930,Q118812,2583913367,source for date of birth; source for date of death; source for place of death; place of burial; religion; source for occupation; spouse; child
+2026-12-17T06:38:47Z,oebl,person,S/Schiedermayr_Johann-Bapt_1779_1840,Q43219141,2583913689,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:38:48Z,hessbio,person,5698,Q1334565,2583913698,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; source for father; source for child
+2026-12-17T06:38:50Z,bpn,person,38247560,Q4847760,2583913705,date of birth (more precise); source for place of birth; place of death
+2026-12-17T06:38:51Z,dodis,person,P51184,Q323063,2583913714,source for date of birth; source for place of birth
+2026-12-17T06:38:51Z,lex,person,Kamma_Rahbek,Q3366247,2583913722,other names; source for date of birth; source for date of death
+2026-12-17T06:38:52Z,ndb,person,118627023,Q1770687,2583913729,source for occupation
+2026-12-17T06:38:53Z,oebl,person,S/Schiedermayr_Johann-Bapt_1807_1878,Q47001294,2583913738,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:38:54Z,hessbio,person,5699,Q55684118,2583913746,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; source for father
+2026-12-17T06:38:55Z,bpn,person,38253433,Q5781696,2583913755,source for place of death
+2026-12-17T06:38:55Z,dodis,person,P51196,Q466993,,no change
+2026-12-17T06:38:56Z,lex,person,Kamo_no_Chomei,Q291329,2583913764,source for date of birth; source for date of death
+2026-12-17T06:38:57Z,ndb,person,118627031,Q876867,2583913770,religion
+2026-12-17T06:38:58Z,oebl,person,S/Schiedermayr_Karl_1818_1895,Q21337644,2583913778,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:38:59Z,hessbio,person,5700,Q135410611,2583913784,source for place of birth; source for place of death; religion; source for father
+2026-12-17T06:39:00Z,bpn,person,38259219,Q99032417,2583913794,source for date of birth; source for date of death; place of death
+2026-12-17T06:39:00Z,dodis,person,P512,Q86410,,no change
+2026-12-17T06:39:01Z,lex,person,Kamoya_Kimeu,Q1395025,2583913800,source for date of birth; source for date of death
+2026-12-17T06:39:03Z,ndb,person,118627074,Q76036,2583913810,source for date of birth; source for date of death; source for place of death; source for occupation; child
+2026-12-17T06:39:04Z,oebl,person,S/Schiefthaler_Franz_1860_1914,Q60821169,2583913815,source for date of birth; source for place of death; source for occupation
+2026-12-17T06:39:04Z,hessbio,person,5701,Q1463566,2583913820,source for place of birth; source for place of death; source for occupation; occupation; religion; source for child
+2026-12-17T06:39:06Z,bpn,person,38280746,Q20973390,2583913824,source for place of death
+2026-12-17T06:39:06Z,dodis,person,P5120,Q510753,,no change
+2026-12-17T06:39:06Z,lex,person,Kanetomo_Yoshida,Q723266,2583913830,other names; source for date of birth; source for date of death
+2026-12-17T06:39:08Z,ndb,person,118627112,Q68293,2583913838,source for date of birth; source for date of death; source for place of death; place of burial (more precise); religion; source for occupation; occupation
+2026-12-17T06:39:09Z,oebl,person,S/Schiegl_Wilhelm_1866_1936,Q15838308,2583913845,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:39:10Z,hessbio,person,5702,Q124633973,2583913849,source for date of birth; source for place of birth; source for place of death; occupation; religion; father
+2026-12-17T06:39:10Z,bpn,person,38283734,Q97105641,,no change
+2026-12-17T06:39:11Z,dodis,person,P51203,Q365172,2583913854,source for date of birth
+2026-12-17T06:39:12Z,lex,person,Kang_Hui-An,Q484901,2583913866,source for date of birth; source for date of death
+2026-12-17T06:39:13Z,ndb,person,118627120,Q95382,2583913870,source for date of death; source for place of death; place of burial (more precise); source for religion; source for occupation; occupation; source for father; source for child
+2026-12-17T06:39:14Z,oebl,person,S/Schiel_Heinrich-Josef_1812_1872,Q61198357,2583913876,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-17T06:39:15Z,hessbio,person,5703,Q28194142,2583913881,source for date of birth; source for place of birth; source for date of death; source for place of death; occupation; source for occupation; religion; source for child; sibling
+2026-12-17T06:39:16Z,bpn,person,38287365,Q107276711,2583913886,source for date of birth; source for date of death; source for place of death
+2026-12-17T06:39:17Z,dodis,person,P51204,Q312881,2583913893,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-17T06:39:18Z,lex,person,Kang_Sheng,Q544432,2583913898,source for date of birth
+2026-12-17T06:42:58Z,ndb,person,118627198,Q76432,2583915491,source for date of birth; source for date of death; source for place of death; source for occupation; occupation; child
+2026-12-17T06:42:59Z,oebl,person,S/Schiel_Karl_1851_1894,Q61198359,2583915499,source for place of birth; place of death; occupation
+2026-12-17T06:43:00Z,hessbio,person,5704,Q124625810,2583915506,source for date of birth; source for place of birth; religion; child; source for child
+2026-12-17T06:43:00Z,bpn,person,38300997,Q19898879,,no change
+2026-12-17T06:43:00Z,dodis,person,P51205,Q45682,,no change
+2026-12-17T06:43:01Z,lex,person,Kang_Youwei,Q360135,2583915519,source for date of birth
+2026-12-17T06:43:02Z,ndb,person,118627368,Q704039,2583915528,source for date of birth; source for date of death; source for place of birth; place of burial; source for occupation
+2026-12-17T06:52:17Z,oebl,person,S/Schiel_Samuel-Traugott_1812_1881,Q3781630,2583917488,source for place of birth; source for place of death; occupation
+2026-12-17T06:52:18Z,hessbio,person,5705,Q131769849,2583917496,source for date of birth; source for date of death; source for place of death; religion
+2026-12-17T06:52:51Z,bpn,person,38301542,Q13737994,2583917746,source for date of birth; source for date of death; source for place of birth
+2026-12-17T06:52:52Z,dodis,person,P51214,Q298789,2583917756,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:56:17Z,lex,person,Kanji_Ishiwara,Q715235,2583918588,other names; source for date of birth; source for date of death
+2026-12-17T06:56:18Z,ndb,person,118627376,Q595149,2583918599,source for date of birth; source for date of death; place of burial; religion; occupation
+2026-12-17T06:56:19Z,oebl,person,S/Schiel_Samuel_1857_1944,Q98848176,2583918610,source for place of birth; source for place of death; occupation
+2026-12-17T06:56:20Z,hessbio,person,5706,Q77922,2583918619,source for date of birth; date of death (more precise); source for place of death; source for spouse; source for child
+2026-12-17T06:56:21Z,bpn,person,38304740,Q2225733,2583918628,source for place of birth; source for place of death
+2026-12-17T06:56:22Z,dodis,person,P5122,Q367181,2583918638,source for date of birth; source for date of death; occupation; source for occupation
+2026-12-17T06:56:23Z,lex,person,Kanjiro_Kawai,Q6379524,2583918643,source for date of birth; source for date of death
+2026-12-17T06:56:24Z,ndb,person,118627406,Q65584,2583918650,source for date of birth; source for date of death; source for occupation
+2026-12-17T06:56:25Z,oebl,person,S/Schiele_Egon_1890_1918,Q44032,2583918662,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:56:26Z,hessbio,person,5707,Q394748,2583918669,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; source for father; source for mother; source for sibling
+2026-12-17T06:56:27Z,bpn,person,38310737,Q21460681,2583918677,date of birth (more precise); source for place of death
+2026-12-17T06:56:28Z,dodis,person,P51220,Q645325,2583918689,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:56:29Z,lex,person,Kanye_West,Q15935,2583918702,source for date of birth
+2026-12-17T06:56:30Z,ndb,person,118627422,Q1570705,2583918707,source for date of birth; source for date of death; source for place of death; place of burial; source for occupation; father
+2026-12-17T06:56:31Z,oebl,person,S/Schiepek_Josef_1860_1943,Q55911909,2583918717,source for date of birth; source for date of death; occupation
+2026-12-17T06:56:32Z,hessbio,person,5708,Q459159,2583918726,source for date of birth; source for place of birth; source for place of death; religion; source for father; source for mother; source for sibling
+2026-12-17T06:56:33Z,bpn,person,38320082,Q73412986,2583918733,source for place of birth; source for place of death
+2026-12-17T06:56:34Z,dodis,person,P51231,Q910236,2583918745,source for date of birth; source for place of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T06:56:35Z,lex,person,Kaori_Icho,Q233460,2583918754,other names; source for date of birth
+2026-12-17T06:56:36Z,ndb,person,118627449,Q1794191,2583918766,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-17T06:56:37Z,oebl,person,S/Schierer_Franz_1819_1865,Q59601989,2583918773,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:56:38Z,hessbio,person,5711,Q696040,2583918789,source for date of birth; source for place of birth; source for place of death; source for father; source for mother; source for spouse; source for sibling; source for child
+2026-12-17T06:56:39Z,bpn,person,38322113,Q120973824,2583918796,source for date of birth; place of birth
+2026-12-17T06:56:40Z,dodis,person,P51262,Q762375,2583918804,source for place of death
+2026-12-17T06:56:41Z,lex,person,Kaoru_Mitoma,Q44395063,2583918815,source for date of birth
+2026-12-17T06:56:42Z,ndb,person,118627457,Q324629,2583918828,source for occupation; occupation
+2026-12-17T06:56:43Z,oebl,person,S/Schierl-Moorburg_Karl_1831_1896,Q60821172,2583918837,source for place of birth; source for occupation
+2026-12-17T06:56:44Z,hessbio,person,5712,Q457942,2583918845,source for date of birth; source for date of death; source for place of death; religion; source for spouse; source for child
+2026-12-17T06:56:45Z,bpn,person,38324785,Q823100,2583918856,source for place of birth
+2026-12-17T06:56:46Z,dodis,person,P51265,Q1731550,2583918867,source for date of birth; source for place of birth
+2026-12-17T06:56:47Z,lex,person,Karch_Kiraly,Q472336,2583918877,other names; source for date of birth
+2026-12-17T06:56:48Z,ndb,person,118627481,Q213734,2583918889,source for date of birth; source for date of death; source for place of birth; source for occupation; occupation; father; source for sibling; source for spouse
+2026-12-17T06:56:49Z,oebl,person,S/Schiesler_Ignac-Jan_1782_1826,Q61198361,2583918895,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:56:50Z,hessbio,person,5713,Q75713918,2583918901,date of birth (more precise); source for place of birth; date of death (more precise); source for place of death; source for father; source for mother
+2026-12-17T06:56:51Z,bpn,person,38324855,Q124705528,2583918908,source for date of birth
+2026-12-17T06:56:52Z,dodis,person,P51272,Q57331,2583918920,source for date of birth; source for place of birth; source for date of death; source for place of death
+2026-12-17T06:56:53Z,lex,person,Kareem_Abdul-Jabbar,Q179051,2583918928,source for date of birth
+2026-12-17T06:56:54Z,ndb,person,118627538,Q94754107,2583918937,religion
+2026-12-17T06:56:55Z,oebl,person,S/Schiessl-Perstorff_Franz_1844_1932,Q55679893,2583918948,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:59:36Z,hessbio,person,5714,Q327750,2583920232,source for date of birth; source for place of birth; source for religion; source for father; source for mother; source for sibling
+2026-12-17T06:59:37Z,bpn,person,38327009,Q2334397,2583920244,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:59:38Z,dodis,person,P51301,Q1561048,2583920253,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-17T06:59:39Z,lex,person,Karekin,Q573494,2583920264,other names
+2026-12-17T06:59:40Z,ndb,person,118627546,Q708557,2583920274,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; occupation
+2026-12-17T06:59:41Z,oebl,person,S/Schiessler_Sebastian-Willibald_1790_1867,Q11835757,2583920284,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T06:59:42Z,hessbio,person,5715,Q327572,2583920292,source for place of birth; source for place of death; source for spouse
+2026-12-17T06:59:43Z,bpn,person,38327661,Q2191785,2583920302,source for place of birth; place of death
+2026-12-17T06:59:44Z,dodis,person,P5131,Q57408,2583920312,source for date of birth; source for date of death; source for place of death
+2026-12-17T06:59:46Z,lex,person,Karel_Appel,Q152793,2583920327,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:59:47Z,ndb,person,118627562,Q71683,2583920334,source for date of birth; source for date of death; source for place of death; place of burial; religion; source for occupation
+2026-12-17T06:59:47Z,oebl,person,S/Schiestl_Anton-Martin_1832_1900,Q593798,2583920345,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-17T06:59:48Z,hessbio,person,5717,Q441962,2583920355,source for date of birth; source for place of birth; source for date of death; source for place of death; religion; source for father; source for mother; source for sibling
+2026-12-17T06:59:49Z,bpn,person,38331640,Q1914193,2583920364,source for place of death
+2026-12-17T06:59:50Z,dodis,person,P51311,Q1276968,2583920373,source for date of birth; source for place of birth
+2026-12-17T06:59:50Z,lex,person,Karel_Borovský_Havlíček,Q452084,,no change
+2026-12-17T06:59:52Z,ndb,person,11862766X,Q62071,2583920385,source for date of birth; source for date of death; religion; source for occupation
+2026-12-17T06:59:52Z,oebl,person,S/Schiestl_Anton_1808_1889,Q15438498,2583920392,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-17T06:59:54Z,hessbio,person,5718,Q68377,2583920404,source for date of birth; source for place of birth; religion; source for father; source for mother; source for sibling
+2026-12-17T06:59:54Z,bpn,person,38332159,Q19756222,2583920410,date of baptism; date of death (more precise); place of death
+2026-12-17T06:59:55Z,dodis,person,P51318,Q1446462,2583920423,source for date of birth; source for place of birth; source for date of death; source for occupation
+2026-12-17T06:59:56Z,lex,person,Karel_Dobbelaere,Q1759679,2583920428,source for date of birth; source for date of death
+2026-12-17T06:59:58Z,ndb,person,118627708,Q214667,2583920437,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation
+2026-12-17T06:59:58Z,oebl,person,S/Schiestl_Heinrich_1864_1940,Q1600898,2583920447,source for occupation; occupation
+2026-12-17T06:59:59Z,hessbio,person,5719,Q264709,2583920458,source for date of birth; source for place of birth; source for place of death; source for father; source for mother; source for sibling
+2026-12-17T07:00:00Z,bpn,person,38336740,Q111701707,2583920465,source for date of birth (existing reference completed); place of birth
+2026-12-17T07:00:02Z,dodis,person,P51327,Q123896,2583920475,source for date of birth; source for date of death
+2026-12-17T07:00:02Z,lex,person,Karel_Dujardin,Q719666,,no change
+2026-12-17T07:00:03Z,ndb,person,118627716,Q61893,2583920483,source for date of birth; source for date of death; source for place of death; source for religion; occupation; sibling
+2026-12-17T07:00:03Z,oebl,person,S/Schiestl_Leopold_1815_1880,Q60821174,2583920491,source for place of birth; source for place of death; source for occupation
+2026-12-17T07:00:04Z,hessbio,person,5720,Q562285,2583920501,source for date of birth; source for place of birth; religion; source for father; source for mother; source for spouse; source for sibling
+2026-12-17T07:00:04Z,bpn,person,38337579,Q5504818,,no change
+2026-12-17T07:00:05Z,dodis,person,P51330,Q167345,2583920510,source for date of birth; source for date of death
+2026-12-17T07:00:05Z,lex,person,Karel_Goeyvaerts,Q1153170,,no change
+2026-12-17T07:00:07Z,ndb,person,11862783X,Q69406,2583920521,source for date of birth; source for date of death; source for place of death; religion; occupation; source for occupation
+2026-12-17T07:00:07Z,oebl,person,S/Schiestl_Matthaeus_1834_1915,Q98925478,2583920530,source for occupation
+2026-12-17T07:00:39Z,hessbio,person,5721,Q1370802,2583920806,source for place of birth; source for place of death; religion; source for father; source for mother; source for sibling
+2026-12-17T07:00:39Z,bpn,person,38338275,Q269445,,no change
+2026-12-17T07:00:40Z,dodis,person,P51353,Q1904985,2583920815,source for date of birth
+2026-12-17T07:00:40Z,lex,person,Karel_Husa,Q1729163,,no change
+2026-12-17T07:00:42Z,ndb,person,118627848,Q312673,2583920826,source for occupation
+2026-12-17T07:00:42Z,oebl,person,S/Schiestl_Matthaeus_1869_1939,Q1474459,2583920832,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-17T07:00:43Z,hessbio,person,5722,Q138997042,2583920843,source for place of birth; source for place of death; father; mother
+2026-12-17T07:00:44Z,bpn,person,38339560,Q109100256,2583920851,source for date of death
+2026-12-17T07:00:45Z,dodis,person,P5136,Q480247,2583920861,source for date of birth; source for date of death; source for place of death
+2026-12-17T07:00:45Z,lex,person,Karel_Hynek_Mácha,Q361265,,no change
+2026-12-17T07:00:46Z,ndb,person,118627910,Q62188,2583920873,source for date of birth; source for date of death; source for place of death; source for occupation; occupation; source for spouse
+2026-12-17T07:00:47Z,oebl,person,S/Schiestl_Rudolf_1878_1931,Q2173720,2583920884,source for occupation
+2026-12-17T07:00:48Z,hessbio,person,5723,Q135399391,2583920890,source for place of birth; source for place of death; father; mother; sibling
+2026-12-17T07:00:49Z,bpn,person,38345542,Q17429972,2583920903,source for place of birth; source for place of death
+2026-12-17T07:02:42Z,dodis,person,P51379,Q183182,2583921762,source for date of birth; source for date of death
+2026-12-17T07:02:43Z,lex,person,Karel_Jaromir_Erben,Q352914,2583921768,source for date of birth; source for date of death
+2026-12-17T07:03:16Z,ndb,person,118627929,Q90626,2583921975,source for date of birth; source for date of death; source for occupation
+2026-12-17T07:03:17Z,oebl,person,S/Schiff_Eduard-Liberius_1849_1913,Q60821178,2583921981,source for place of birth; source for place of death; source for occupation
+2026-12-17T07:03:18Z,hessbio,person,5724,Q551420,2583921990,source for date of birth; source for place of birth; source for place of death; source for father; source for mother; source for sibling; source for child
+2026-12-17T07:03:18Z,bpn,person,38346014,Q110083394,2583921998,place of birth; place of death
+2026-12-17T07:03:20Z,dodis,person,P5138,Q75802,2583922002,source for date of birth; source for date of death; source for occupation
+2026-12-17T07:03:21Z,lex,person,Karel_Reisz,Q167023,2583922010,source for date of birth; source for date of death
+2026-12-17T07:03:22Z,ndb,person,118627988,Q326226,2583922018,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T07:03:23Z,oebl,person,S/Schiff_Josef_1848_1912,Q94863545,2583922022,place of birth; source for place of death; source for occupation
+2026-12-17T07:03:24Z,hessbio,person,5725,Q394812,2583922027,source for spouse; source for child
+2026-12-17T07:03:25Z,bpn,person,38348478,Q21547828,2583922033,source for place of birth; source for place of death
+2026-12-17T07:03:26Z,dodis,person,P51385,Q59529661,2583922041,source for date of birth; source for place of birth; source for date of death
+2026-12-17T07:03:27Z,lex,person,Karel_Čapek,Q155855,2583922048,source for date of birth; source for date of death
+2026-12-17T07:03:28Z,ndb,person,118628011,Q66746,2583922055,source for date of birth; source for date of death; source for place of birth; source for place of death; source for spouse
+2026-12-17T07:03:29Z,oebl,person,S/Schiff_Walter_1866_1950,Q2546101,2583922058,source for date of birth; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-17T07:03:30Z,hessbio,person,5726,Q448124,2583922063,source for father; source for mother; source for spouse; source for child
+2026-12-17T07:03:30Z,bpn,person,38350271,Q24034682,,no change
+2026-12-17T07:03:31Z,dodis,person,P51386,Q18628063,2583922067,source for date of birth; source for date of death
+2026-12-17T07:03:32Z,lex,person,Karel_Škréta,Q728117,2583922075,source for date of birth; source for place of birth; source for place of death
+2026-12-17T07:03:33Z,ndb,person,118628038,Q317971,2583922080,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for sibling
+2026-12-17T07:03:34Z,oebl,person,S/Schiffel_Adalbert_1851_1914,Q60821185,2583922089,source for place of death; source for occupation
+2026-12-17T07:03:35Z,hessbio,person,5727,Q139000197,2583922095,source for place of death; father; mother
+2026-12-17T07:03:36Z,bpn,person,38351897,Q114324129,2583922103,source for date of death; source for place of death
+2026-12-17T07:03:37Z,dodis,person,P51395,Q310847,2583922110,source for date of death
+2026-12-17T07:03:38Z,lex,person,Karen-Lise_Mynster,Q4968553,2583922115,source for date of birth; source for place of birth
+2026-12-17T07:03:39Z,ndb,person,118628046,Q109281,2583922118,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-17T07:03:40Z,oebl,person,S/Schiffer_Anton_1811_1876,Q593801,2583922126,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T07:03:41Z,hessbio,person,5728,Q135399389,2583922131,source for place of death
+2026-12-17T07:03:42Z,bpn,person,38352002,Q65850618,2583922139,source for date of death
+2026-12-17T07:03:43Z,dodis,person,P51405,Q97051,2583922147,source for date of birth; source for place of birth; source for date of death; source for occupation; occupation
+2026-12-17T07:03:44Z,lex,person,Karen-Margrethe_Bjerre,Q4939199,2583922154,LEX ID Karen-Margrethe_Bjerre deprecated (now LEX Karen_Margrethe_Bjerre); LEX ID Karen_Margrethe_Bjerre; source for date of birth; source for date of death
+2026-12-17T07:03:45Z,ndb,person,118628054,Q90861,2583922161,source for date of death; source for place of birth; source for occupation; sibling
+2026-12-17T07:03:46Z,oebl,person,S/Schiffer_Mathias_1744_1827,Q89926,2583922167,source for occupation
+2026-12-17T07:03:47Z,hessbio,person,5729,Q131768822,2583922172,source for place of birth; source for place of death; source for father; source for mother
+2026-12-17T07:03:48Z,bpn,person,38354594,Q110083029,2583922181,place of birth; place of death
+2026-12-17T07:03:49Z,dodis,person,P5141,Q359819,2583922189,source for date of birth; source for place of birth; source for date of death; occupation
+2026-12-17T07:03:50Z,lex,person,Karen-Maria_Bille,Q16175032,2583922197,source for date of birth
+2026-12-17T07:03:51Z,ndb,person,118628097,Q60576,2583922203,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; occupation
+2026-12-17T07:04:22Z,oebl,person,S/Schifferer_Josef_1906_1944,Q98908074,2583922383,source for place of birth; source for occupation
+2026-12-17T07:04:23Z,hessbio,person,5731,Q139000194,2583922389,source for place of birth; source for place of death; father; mother
+2026-12-17T07:04:24Z,bpn,person,38361261,Q76258671,2583922395,source for date of death; place of birth; place of death
+2026-12-17T07:04:25Z,dodis,person,P51417,Q1355326,2583922401,source for date of birth; source for date of death
+2026-12-17T07:04:26Z,lex,person,Karen_Andersdatter,Q2414829,2583922407,source for date of death
+2026-12-17T07:04:28Z,ndb,person,118628119,Q2034109,2583922411,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; father
+2026-12-17T07:04:29Z,oebl,person,S/Schiffmann_Jost-Joseph-Niklas_1822_1883,Q28791101,2583922416,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-17T07:04:29Z,hessbio,person,5732,Q1083877,2583922420,source for place of birth; source for father; source for mother; source for sibling
+2026-12-17T07:04:31Z,bpn,person,38363418,Q1884605,2583922426,source for place of birth; source for place of death
+2026-12-17T07:04:32Z,dodis,person,P5142,Q182921,2583922431,source for place of birth; source for date of death
+2026-12-17T07:04:32Z,lex,person,Karen_Ankersted,Q4568714,2583922435,source for date of death; source for place of birth; source for place of death
