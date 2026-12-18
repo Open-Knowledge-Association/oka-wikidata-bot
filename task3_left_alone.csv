@@ -132957,3 +132957,98 @@ ndb,118652613,Q2522209,Viktor Barnowsky,place of death 'New York' not matched to
 ndb,118652613,Q2522209,Viktor Barnowsky,"date of death: item has a different value, left alone"
 oebl,S/Schmiedl_Adolph-Abraham_1821_1913,Q6041098,"Schmiedl, Adolph Abraham","place of birth: item has a different value, left alone"
 hessbio,6282,Q1609363,"Bismarck, Herbert* Otto Rudolf von",occupation 'Staatssekretär' not mapped
+dodis,P54271,Q184351,Yitzhak Shamir,place of birth 'Ruzhany' not matched to one place item
+ndb,118652702,Q71366,Adolf Bartels,place of birth 'Wesselburen (Schleswig)' not matched to one place item
+hessbio,6283,Q70824,"Neubecker, Ottfried",occupation 'Vexillologe' not mapped
+hessbio,6283,Q70824,"Neubecker, Ottfried",occupation 'Phragistiker' not mapped
+hessbio,6283,Q70824,"Neubecker, Ottfried",occupation 'Insignologe' not mapped
+ndb,11865277X,Q92371,Theodor Barth,place of birth 'Duderstadt (Hannover)' not matched to one place item
+ndb,11865277X,Q92371,Theodor Barth,"date of death: item has a different value, left alone"
+hessbio,6284,Q11912480,"Erbach-Fürstenau, Charlotte Amalie Gräfin zu","date of birth: item and entry give the same day in the Julian and the Gregorian calendar, one of them without saying so; left alone"
+dodis,P5431,Q40904,Werner Heisenberg,"date of death: item has a different value, left alone"
+ndb,118652931,Q87163,Rudolf Hans Bartsch,place of death 'Sankt Peter bei Graz' not matched to one place item
+ndb,118652931,Q87163,Rudolf Hans Bartsch,religion 'mehrkonfessionell' not used: not mapped
+oebl,S/Schmieger_Ignaz-Anton_1812_1887,Q55846406,"Schmieger, Ignaz Anton","place of death 'Zwodau, Böhmen (Zvodava, Tschechien)' not matched to one place item"
+hessbio,6287,Q670747,"Mangelsdorff, Albert",occupation 'Jazzmusiker Posaunist' not mapped
+dodis,P5432,Q65350,Carl Friedrich Weizsäcker,occupation Q901 not added: the item has the more precise Q11063
+dodis,P5432,Q65350,Carl Friedrich Weizsäcker,"spouse 'Weizsäcker-Wille, Gundanela': Dodis P5403 is on no single item; not used"
+dodis,P5432,Q65350,Carl Friedrich Weizsäcker,"child 'Weizsäcker, Ernst-Ulrich von': Dodis P72434 is on no single item; not used"
+lex,Kenny_Rogers,Q217160,Kenny Rogers,"place of birth 'Houston, Texas, USA' not matched to one place item"
+lex,Kenny_Rogers,Q217160,Kenny Rogers,"place of death 'Colbert, Georgia, USA' not matched to one place item"
+ndb,118653067,Q23063021,Antonius von Pforr,date of death '15. Jahrhundert' not used: not an exact date
+ndb,118653067,Q23063021,Antonius von Pforr,occupation 'Prosaiker' not mapped
+oebl,S/Schmieger_Wilhelm_1887_1950,Q1378435,"Schmieger, Wilhelm (Willy)",occupation 'Sportjournalist' not mapped
+oebl,S/Schmieger_Wilhelm_1887_1950,Q1378435,"Schmieger, Wilhelm (Willy)",occupation 'Fußballer' not mapped
+oebl,S/Schmieger_Wilhelm_1887_1950,Q1378435,"Schmieger, Wilhelm (Willy)","date of birth: item has a different value, left alone"
+hessbio,6288,Q694300,"Hennig, Arno* Richard",place of birth 'Wolkau heute Ketzerbachtal (Sachsen)' not matched to one place item
+dodis,P54334,Q9685,Diana Princess of (Wales),place of birth 'Sandringham' not matched to one place item
+dodis,P54334,Q9685,Diana Princess of (Wales),occupation 'Princess' not mapped
+ndb,118653156,Q1678546,Elieser Behrens,occupation 'Hofagent' not mapped
+ndb,118653156,Q1678546,Elieser Behrens,occupation 'Kammeragent' not mapped
+ndb,118653156,Q1678546,Elieser Behrens,occupation 'Hoffaktor in Hannover' not mapped
+ndb,118653156,Q1678546,Elieser Behrens,"date of death: item has a different value, left alone"
+ndb,118653156,Q1678546,Elieser Behrens,"place of birth: item has a different value, left alone"
+dodis,P54346,Q22513,Zhu De,place of birth 'Yilong' not matched to one place item
+dodis,P54346,Q22513,Zhu De,occupation 'Officer' not mapped
+ndb,118653377,Q60247,Johann Bernhard Basedow,date of birth '11.9.1724 (nicht 1723) Hamburg' not used: not an exact date
+hessbio,6290,Q102824787,"Spindler, Johann Christoph Ludwig* von",place of death 'Agathof Bettenhausen bei Kassel' not matched to one place item
+hessbio,6290,Q102824787,"Spindler, Johann Christoph Ludwig* von",occupation 'Finanzrat' not mapped
+bpn,39669530,Q67198209,Willem Simon Swart,"date of death: item has a different value, left alone"
+dodis,P54351,Q122910,Bertrand Bouvier,occupation Q901 not added: the item has the more precise Q1622272
+ndb,118653407,Q64150,Albert Bassermann,"date of birth: item has a different value, left alone"
+hessbio,6291,Q1081698,"Scharfenberg, Karl Friedrich Christian*",occupation 'Physikus' not mapped
+hessbio,6291,Q1081698,"Scharfenberg, Karl Friedrich Christian*","father 'Scharfenberg, Johann Friedrich': entry 6292 is on no single item; not used"
+dodis,P54356,Q365209,Konstantinos Tsatsos,date of birth: the item has 1899-07-01 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+hessbio,6294,Q55684105,"Spindler, Christian Friedrich von",place of death 'Michelstadt Odenwald' not matched to one place item
+hessbio,6294,Q55684105,"Spindler, Christian Friedrich von",occupation 'Hofrat' not mapped
+hessbio,6294,Q55684105,"Spindler, Christian Friedrich von","child 'Spindler, Georg Friedrich von': entry 6293 is on no single item; not used"
+hessbio,6294,Q55684105,"Spindler, Christian Friedrich von",date of birth 1679-04-13 not used: calendar unclear before 1700 there
+dodis,P54374,Q8297379,Mu Gu,place of birth 'Rongcheng' not matched to one place item
+dodis,P54374,Q8297379,Mu Gu,"date of death: item has a different value, left alone"
+ndb,118653423,Q58793,Adolf Bastian,place of death 'Port of Spain (Trinidad)' not matched to one place item
+hessbio,6295,Q75327283,"Hessenstein, Wilhelm Graf von",place of birth 'Weißenstein (Wilhelmshöhe) bei Kassel Schloss' not matched to one place item
+hessbio,6295,Q75327283,"Hessenstein, Wilhelm Graf von",occupation 'Geheimer Rat' not mapped
+hessbio,6295,Q75327283,"Hessenstein, Wilhelm Graf von",occupation 'Rittmeister' not mapped
+hessbio,6295,Q75327283,"Hessenstein, Wilhelm Graf von",occupation 'Kämmerer' not mapped
+ndb,118653520,Q159591,Alexander von Battenberg,occupation 'Fürst von Bulgarien' not mapped
+ndb,118653520,Q159591,Alexander von Battenberg,occupation 'Graf von Hartenau' not mapped
+ndb,118653520,Q159591,Alexander von Battenberg,occupation 'Prinz von Hessen und bei Rhein' not mapped
+ndb,118653520,Q159591,Alexander von Battenberg,"religion: item has a different value, left alone"
+oebl,S/Schmitten_Eduard_1814_1863,Q61198422,"Schmitten, Eduard (Heinrich Wilhelm)",date of death 'nach 1863' not used: not a plain date
+oebl,S/Schmitten_Eduard_1814_1863,Q61198422,"Schmitten, Eduard (Heinrich Wilhelm)","place of birth 'Sielen, Kurhessen, ? (Trendelburg, Deutschland)[nach]' not matched to one place item"
+oebl,S/Schmitten_Eduard_1814_1863,Q61198422,"Schmitten, Eduard (Heinrich Wilhelm)",place of death '? (?)' not matched to one place item
+dodis,P54383,Q99305344,Herbert Zehnder,place of birth 'Nilvingen' not matched to one place item
+ndb,11865361X,Q72106,Bruno Bauch,place of birth 'Groß-Nossen (Schlesien)' not matched to one place item
+hessbio,6297,Q518550,"Neckermann, Josef* Carl",place of death 'Dreieich-Götzenhain' not matched to one place item
+hessbio,6297,Q518550,"Neckermann, Josef* Carl",occupation 'Großunternehmer' not mapped
+hessbio,6297,Q518550,"Neckermann, Josef* Carl",occupation 'Dressurreiter' not mapped
+ndb,118653644,Q74807,Wolf Wilhelm Graf von Baudissin,place of birth 'Sophienhof bei Kiel' not matched to one place item
+ndb,118653644,Q74807,Wolf Wilhelm Graf von Baudissin,"religion: item has a different value, left alone"
+hessbio,6298,Q685860,"Nagler, Karl Ferdinand Friedrich von",occupation 'Generalpostmeister' not mapped
+bpn,39695618,Q2783550,Maria Gertruida Noothoven van Goor,place of birth 'Sloten (Amsterdam)' not matched to one place item
+lex,Kerstin_Thorborg,Q2059092,Kerstin Thorborg,"place of birth: item has a different value, left alone"
+hessbio,6299,Q1732448,"Nahrgang, Karl",place of death 'Eppstein (Taunus)' not matched to one place item
+dodis,P54417,Q602876,Liu Huaqing,occupation 'Officer' not mapped
+ndb,118653725,Q20898010,Johannes Bauer,place of birth 'Wiesloch (Baden)' not matched to one place item
+ndb,118653725,Q20898010,Johannes Bauer,"date of death: item has a different value, left alone"
+hessbio,630,Q70046681,"Adamy, Rudolf* Wilhelm",occupation 'Museumsinspektor' not mapped
+hessbio,630,Q70046681,"Adamy, Rudolf* Wilhelm","date of death: item has a different value, left alone"
+dodis,P5442,Q22303,Jingwei Wang,place of birth 'Sanshui' not matched to one place item
+ndb,118653857,Q65888,Rudolf Baumbach,place of birth 'Kranichfeld/Ilm' not matched to one place item
+oebl,S/Schmitz_Siegfried_1886_1941,Q61198423,"Schmitz, Siegfried (Schimschon)",occupation 'Zionist' not mapped
+bpn,39702540,Q82575471,Auke Anne Tadema,place of death 'Heemstede' not matched to one place item
+dodis,P54420,Q504372,Ye Jianying,place of birth 'Mei County' not matched to one place item
+dodis,P54420,Q504372,Ye Jianying,occupation 'Officer' not mapped
+ndb,118653954,Q121772,Gallus Jakob Baumgartner,place of birth 'Altstätten (Rheintal)' not matched to one place item
+ndb,118653954,Q121772,Gallus Jakob Baumgartner,place of death 'Sankt Fiden bei Sankt Gallen' not matched to one place item
+ndb,118653954,Q121772,Gallus Jakob Baumgartner,"date of birth: item has a different value, left alone"
+ndb,118653954,Q121772,Gallus Jakob Baumgartner,"religion: item has a different value, left alone"
+hessbio,6301,Q1281414,"Naso, Eckart von",occupation 'Chefdramaturg' not mapped
+dodis,P54421,Q58758,Hanns Martin Schleyer,occupation 'Industralist' not mapped
+dodis,P54421,Q58758,Hanns Martin Schleyer,occupation 'Officer' not mapped
+ndb,118654179,Q234219,Beatrix von Burgund,date of birth 'circa 1140-44' not used: not an exact date
+ndb,118654179,Q234219,Beatrix von Burgund,place of burial 'Dom zu Speyer' not matched to one place item
+ndb,118654179,Q234219,Beatrix von Burgund,occupation 'Kaiserin' not mapped
+ndb,118654179,Q234219,Beatrix von Burgund,occupation 'Gemahlin Friedrichs I' not mapped
+ndb,118654179,Q234219,Beatrix von Burgund,occupation 'Herzogin von Schwaben' not mapped
+ndb,118654179,Q234219,Beatrix von Burgund,"religion: item has a different value, left alone"
