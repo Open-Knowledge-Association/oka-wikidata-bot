@@ -136988,3 +136988,57 @@ ndb,118705814,Q102822,Jacobus Henricus van`t Hoff,"place of birth 'Rotterdam' ma
 ndb,118705814,Q102822,Jacobus Henricus van`t Hoff,"date of death: item has a different value, left alone"
 hessbio,7111,Q1725615,"Klee, Marie-Elisabeth* Clara Wilhelmine Cornelia",place of death 'Nonnenhof (bei Bobenheim-Roxheim)' not matched to one place item
 hessbio,7111,Q1725615,"Klee, Marie-Elisabeth* Clara Wilhelmine Cornelia",occupation 'Archivassistentin' not mapped
+ndb,118705881,Q1539877,Gottlieb Wilhelm Hoffmann,place of birth 'Ostelsheim bei Calw' not matched to one place item
+ndb,118705881,Q1539877,Gottlieb Wilhelm Hoffmann,place of death 'Korntal bei Stuttgart' not matched to one place item
+ndb,118705881,Q1539877,Gottlieb Wilhelm Hoffmann,religion 'mehrkonfessionell' not used: not mapped
+ndb,118705881,Q1539877,Gottlieb Wilhelm Hoffmann,occupation 'Pietist' not mapped
+ndb,118705881,Q1539877,Gottlieb Wilhelm Hoffmann,occupation 'Gründer der Kornthaler Gemeinde' not mapped
+hessbio,7112,Q135399822,"Heyl zu Herrnsheim, Eva-Marie Freifrau von",place of birth 'Groß-Rietz' not matched to one place item
+lex,Lee_Anderson,Q76736589,Lee Anderson,"place of birth 'Ashfield, Nottinghamshire' not matched to one place item"
+oebl,S/Schukic_Lazar_1852_1938,Q61198972,"Schukić, Lazar (Lazzaro)","place of birth 'Mitrowitz, slawon. Militärgrenze (Sremska Mitrovica, Juguslawien, ?)' not matched to one place item"
+bpn,42209751,Q39487271,Jos Molemans,place of birth 'Neerpelt' not matched to one place item
+bpn,42209751,Q39487271,Jos Molemans,place of death 'Sint-Katelijne-Waver' not matched to one place item
+lex,Lee_De_Forest,Q354863,Lee De Forest,"place of birth 'Council Bluffs, Iowa, USA' not matched to one place item"
+lex,Lee_De_Forest,Q354863,Lee De Forest,"place of death 'Hollywood, Californien, USA' not matched to one place item"
+ndb,118706055,Q560573,Paul Hofhaimer,place of birth 'Radstadt (Tauern)' not matched to one place item
+ndb,118706055,Q560573,Paul Hofhaimer,"place of death 'Salzburg' matched Q694307, which lies 483 km from where the work places it; not used"
+ndb,118706055,Q560573,Paul Hofhaimer,date of birth: the item has 1459-01-25 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+hessbio,7114,Q131768490,"Heyl zu Herrnsheim, Maximilian* Otto Rudolf Cornelius Freiherr von",place of death 'Rennhof bei Lampertheim' not matched to one place item
+lex,Lee_Falk,Q554900,Lee Falk,"date of birth: item has a different value, left alone"
+ndb,11870608X,Q72367,Fritz Hofmann,place of birth 'Kölleda (Thüringen)' not matched to one place item
+oebl,S/Schulbaum_Moses_1833_1918,Q61198976,"Schulbaum (Szulbaum), Moses (Mosze)","place of birth 'Jezierzany, Galizien (Ozerna, Ukraine)' not matched to one place item"
+hessbio,7115,Q15433333,"Heyl zu Herrnsheim, Cornelius* Wilhelm Karl Freiherr von","place of death: item has a different value, left alone"
+ndb,11870611X,Q68800,Johann von Hofmann,"religion: item has a different value, left alone"
+oebl,S/Schulcz_Ferenc_1838_1870,Q61199021,"Schulcz, Ferenc (Franz)","date of birth: item has a different value, left alone"
+oebl,S/Schulcz_Ferenc_1838_1870,Q61199021,"Schulcz, Ferenc (Franz)","place of death: item has a different value, left alone"
+bpn,42222423,Q107736448,Jacob ten Brink,date of baptism 1690-06-09 not used: calendar unclear before 1701 there
+lex,Lee_Harvey_Oswald,Q48745,Lee Harvey Oswald,"place of birth 'New Orleans, Louisiana, USA' not matched to one place item"
+lex,Lee_Harvey_Oswald,Q48745,Lee Harvey Oswald,"place of death 'Dallas, Texas, USA' not matched to one place item"
+ndb,118706160,Q2544795,Walter Hofmann,occupation 'Volksbibliothekar' not mapped
+oebl,S/Schuldes_Julius_1849_1935,Q61198985,"Schuldes, Julius","place of birth: item has a different value, left alone"
+bpn,42231254,Q2274950,Hartog de Hartog Lémon,"date of death: item has a different value, left alone"
+ndb,118706187,Q64278,Christian Hofmann von Hofmannswaldau,place of birth 'Breslau' not matched to one place item
+ndb,118706187,Q64278,Christian Hofmann von Hofmannswaldau,place of death 'Breslau' not matched to one place item
+ndb,118706187,Q64278,Christian Hofmann von Hofmannswaldau,date of birth: the item has 1616-12-25 with deprecated rank (marked wrong); not added again
+ndb,118706187,Q64278,Christian Hofmann von Hofmannswaldau,date of death 1679-04-18 not used: calendar unclear before 1700 there
+oebl,S/Schulek_Frigyes_1841_1919,Q460169,"Schulek, Frigyes (Friedrich)",place of birth: the item has Q1781 with deprecated rank (marked wrong); not added again
+hessbio,7118,Q94856931,"Heyl, Daniel Cornelius* Friedrich","father: item has a different value, left alone"
+bpn,42237490,Q21553227,Karel Hendrik Eduard de Jong,"place of birth 'Biebrich aan de Rijn, Duitsland' not matched to one place item"
+ndb,118706195,Q1704832,Josef Hofmiller,place of birth 'Kranzegg (Allgäu)' not matched to one place item
+oebl,S/Schulek_Vilmos_1843_1905,Q636630,"Schulek, Vilmos (Wilhelm)","place of birth: item has a different value, left alone"
+hessbio,7119,Q1547140,"Heyl, Leonhard II",occupation 'Tabakhändler' not mapped
+hessbio,7119,Q1547140,"Heyl, Leonhard II",occupation 'Tabakfabrikant' not mapped
+hessbio,7119,Q1547140,"Heyl, Leonhard II",occupation 'Geheimer Kommerzienrat' not mapped
+hessbio,7119,Q1547140,"Heyl, Leonhard II",occupation 'Handelskammerpräsident' not mapped
+hessbio,7119,Q1547140,"Heyl, Leonhard II",occupation 'Gemeindevertreter' not mapped
+bpn,42238663,Q25707048,Johan Baeck,place of death 'Utrecht' not matched to one place item
+ndb,118706217,Q959748,Franz Hogenberg,date of birth 'um 1538 Mecheln' not used: not an exact date
+ndb,118706217,Q959748,Franz Hogenberg,place of birth 'Mecheln' not matched to one place item
+ndb,118706217,Q959748,Franz Hogenberg,place of death 'Köln (?)' uncertain; not used
+oebl,S/Schulenburg_Hans-Daniel-Matthias_1834_1898,Q55886680,"Schulenburg, Hans Daniel Matthias Gf. von der","place of death 'Lemberg/Lwów, Galizien (Ľviv, Ukraine)' not matched to one place item"
+ndb,118706268,Q3805781,Jakob Hannibal Graf von Hohenems,place of birth 'Bludenz' not matched to one place item
+ndb,118706268,Q3805781,Jakob Hannibal Graf von Hohenems,place of death 'Hohenems' not matched to one place item
+ndb,118706268,Q3805781,Jakob Hannibal Graf von Hohenems,occupation 'kaiserlicher und päpstlicher General' not mapped
+ndb,118706268,Q3805781,Jakob Hannibal Graf von Hohenems,occupation 'Soldunternehmer' not mapped
+ndb,118706268,Q3805781,Jakob Hannibal Graf von Hohenems,date of death 1587-12-27 not used: calendar unclear before 1700 there
+hessbio,7120,Q29635141,"Heyl, Johann Cornelius",occupation 'Holzhändler' not mapped
