@@ -145116,3 +145116,475 @@ ndb,118778463,Q1362304,Louis Rémy de la Fosse,place of birth 'in der Languedoc 
 oebl,S/Sterka-Sulucz-Kerpenyes_Alexander_1794_1867,Q651621,"Sterka Sulucz (Şterca Şuluţiu) de Kerpenyes, Alexander (Alexandru)",occupation 'Metropolit' not mapped
 bpn,47896896,Q30056603,Cornelis (III) Floris,place of death 'Antwerpen' not matched to one place item
 bpn,47896896,Q30056603,Cornelis (III) Floris,date of death 1615-05-12 not used: calendar unclear before 1701 there
+ndb,118778552,Q694523,Wilhelm Lamormaini,place of birth 'La Moire Mannie bei Dochamps (belgische Provinz Luxemburg)' not matched to one place item
+ndb,118778552,Q694523,Wilhelm Lamormaini,occupation 'Jesuit' not mapped
+ndb,118778552,Q694523,Wilhelm Lamormaini,occupation 'kaiserlicher Beichtvater' not mapped
+ndb,118778552,Q694523,Wilhelm Lamormaini,"date of birth: item and entry give the same day in the Julian and the Gregorian calendar, one of them without saying so; left alone"
+ndb,118778552,Q694523,Wilhelm Lamormaini,date of death 1648-02-28 not used: calendar unclear before 1700 there
+hessbio,890,Q1909716,"Beltz, Matthias",place of birth 'Wohnfeld Vogelsberg' not matched to one place item
+ndb,118778676,Q86888,Johann Georg von Langen,place of birth 'Schloß Oberstadt bei Suhl (Thüringen)' not matched to one place item
+ndb,118778676,Q86888,Johann Georg von Langen,place of death 'Schloß Jägersborg bei Kopenhagen' not matched to one place item
+ndb,118778676,Q86888,Johann Georg von Langen,religion 'evangelisch?' not used: uncertain
+ndb,118778676,Q86888,Johann Georg von Langen,date of birth: the item has 1699-03-22 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+hessbio,8900,Q131768590,"Machenhauer, Friedrich August Wilhelm",occupation 'Gastwirt' not mapped
+hessbio,8900,Q131768590,"Machenhauer, Friedrich August Wilhelm","father 'Machenhauer, Georg Christoph': entry 2999 is on no single item; not used"
+ndb,118778722,Q1449722,Hubert Languet,religion 'mehrkonfessionell' not used: not mapped
+bpn,47906764,Q13447106,Cornelis Nicolaas van Goor,place of birth 'Kralingen (Rotterdam)' not matched to one place item
+bpn,47908467,Q3906646,Adriaan Eliza Herman Goekoop,"place of birth: item has a different value, left alone"
+ndb,118778862,Q89246,Josef Freiherr von Laßberg,religion 'katholisch?' not used: uncertain
+ndb,118778862,Q89246,Josef Freiherr von Laßberg,occupation 'Handschriftensammler' not mapped
+ndb,118778862,Q89246,Josef Freiherr von Laßberg,occupation 'fürstenbergischer Beamter' not mapped
+hessbio,8903,Q135399351,"Engelbronner, Johann Conrad",place of birth 'Kleef (Nordrhein Westfalen)' not matched to one place item
+bpn,47908483,Q5739721,Herman Frederik Carel ten Kate,"place of death 'Carthago, Tunisië' not matched to one place item"
+bpn,47908483,Q5739721,Herman Frederik Carel ten Kate,"date of birth: item has a different value, left alone"
+lex,Matthias_Grünewald,Q154338,Matthias Grünewald,"date of death: item has a different value, left alone"
+oebl,S/Stern_Alexander_1892_1945,Q98908195,"Stern, Alexander",date of death 'nach Mai 1945' not used: not a plain date
+oebl,S/Stern_Alexander_1892_1945,Q98908195,"Stern, Alexander",place of birth 'Wiennach Mai' not matched to one place item
+oebl,S/Stern_Alexander_1892_1945,Q98908195,"Stern, Alexander",place of death '? (?)' not matched to one place item
+oebl,S/Stern_Alexander_1892_1945,Q98908195,"Stern, Alexander",occupation 'Wirtschaftspublizist' not mapped
+hessbio,8904,Q60839560,"Piderit, Philipp Jacob","date of birth: item has a different value, left alone"
+bpn,47909565,Q29575455,Nicolaas Adrianus Franciscus Witteman,place of birth 'Nieuwendam (Amsterdam)' not matched to one place item
+ndb,118779281,Q2173309,Rudolf Lehmann,place of death 'Breslau' not matched to one place item
+ndb,118779281,Q2173309,Rudolf Lehmann,"date of death: item has a different value, left alone"
+hessbio,8905,Q71973,"Mauvillon, Jakob Eléazar (de)",occupation 'Ökonom' not mapped
+ndb,11877932X,Q105840,Hans Leisegang,place of birth 'Blankenburg (Thüringen)' not matched to one place item
+hessbio,8908,Q1743659,"Langer, Matthias",occupation 'Textilarbeiter' not mapped
+bpn,47911813,Q1065745,Charles Paul Landon,"date of death: item has a different value, left alone"
+ndb,118779486,Q93604,Lotte Lenya,place of death 'New York' not matched to one place item
+oebl,S/Stern_Arthur_1874_1942,Q711605,"Stern, Arthur",occupation 'Filmkaufmann' not mapped
+oebl,S/Stern_Arthur_1874_1942,Q711605,"Stern, Arthur",occupation '-produzent' not mapped
+oebl,S/Stern_Arthur_1874_1942,Q711605,"Stern, Arthur","date of death: item has a different value, left alone"
+oebl,S/Stern_Arthur_1874_1942,Q711605,"Stern, Arthur","place of birth: item has a different value, left alone"
+hessbio,8909,Q55892871,"Panzerbieter, Friedrich Andreas",occupation 'Konsistorialassessor' not mapped
+hessbio,8909,Q55892871,"Panzerbieter, Friedrich Andreas",occupation 'Präses des Definitoriums' not mapped
+hessbio,8909,Q55892871,"Panzerbieter, Friedrich Andreas",occupation 'Pädagogiarch' not mapped
+lex,Matthias_Moth,Q5995276,Matthias Moth,date of birth 27.3.1649 not used: calendar before 1700 unclear
+ndb,118779508,Q84593,Max Lenz,"religion: item has a different value, left alone"
+oebl,S/Stern_Bernhard_1867_1929,Q19141518,"Stern, Bernhard (Wulf Benjamin)",date of birth '1./13. 6. 1867' not used: not a plain date
+oebl,S/Stern_Bernhard_1867_1929,Q19141518,"Stern, Bernhard (Wulf Benjamin)","GND ID 117391468 is of someone died 1927, not 1929; not copied"
+oebl,S/Stern_Bernhard_1867_1929,Q19141518,"Stern, Bernhard (Wulf Benjamin)","the entry's life years do not fit the item's (death 1929 in the entry, 1927 on the item): the identifier is probably on another person's item; nothing added"
+bpn,47923024,Q63330028,Jan Philip Leopold Bruylants,place of birth 'Antwerpen' not matched to one place item
+bpn,47923024,Q63330028,Jan Philip Leopold Bruylants,place of death 'Antwerpen' not matched to one place item
+lex,Matthias_Saxtorph,Q6095691,Matthias Saxtorph,place of birth 'Mejrup' not matched to one place item
+ndb,118779656,Q1170070,Philipp Lersch,religion 'altkatholisch' not used: not mapped
+bpn,47923938,Q18603294,Hendrik Paulides,place of birth 'Utrecht' not matched to one place item
+hessbio,8911,Q61864,"Linde, Carl Ritter von",place of birth 'Berndorf Oberfranken' not matched to one place item
+hessbio,8911,Q61864,"Linde, Carl Ritter von",occupation 'Kältetechniker' not mapped
+ndb,118779893,Q177427,Magnus Gottfried Lichtwer,place of birth 'Wurzen (Sachsen)' not matched to one place item
+ndb,118779893,Q177427,Magnus Gottfried Lichtwer,"date of death: item has a different value, left alone"
+oebl,S/Stern_Hugo_1875_1941,Q60822939,"Stern, Hugo",occupation 'Sprachphysiologe' not mapped
+oebl,S/Stern_Hugo_1875_1941,Q60822939,"Stern, Hugo",occupation 'Laryngologe' not mapped
+hessbio,8912,Q18115593,"Mauvillon, Eleazar de",place of birth 'Tarascon (Provence)' not matched to one place item
+hessbio,8912,Q18115593,"Mauvillon, Eleazar de",occupation 'Romanist' not mapped
+hessbio,8912,Q18115593,"Mauvillon, Eleazar de","date of death: item has a different value, left alone"
+ndb,118779923,Q77906,Francis Lieber,place of death 'New York' not matched to one place item
+ndb,118779923,Q77906,Francis Lieber,"date of birth: item has a different value, left alone"
+oebl,S/Stern_Josef_1797_1871,Q94847365,"Stern, Josef",occupation 'Bienenforscher' not mapped
+oebl,S/Stern_Josef_1797_1871,Q94847365,"Stern, Josef","place of birth: item has a different value, left alone"
+hessbio,8913,Q20653442,"Krumm, Johannes Heinrich*",place of death 'Eisenach' not matched to one place item
+hessbio,8913,Q20653442,"Krumm, Johannes Heinrich*",occupation 'Lederwarenfabrikant' not mapped
+hessbio,8913,Q20653442,"Krumm, Johannes Heinrich*",religion 'evangelisch; konfessionslos' not used: not mapped
+ndb,11877994X,Q91729,Friedrich Lienhard,place of birth 'Rothbach (Unteres Elsaß)' not matched to one place item
+ndb,11877994X,Q91729,Friedrich Lienhard,place of death 'Eisenach' not matched to one place item
+oebl,S/Stern_Josef_1849_1924,Q1705838,"Stern, Josef",place of death 'Gmunden (OÖ)' not matched to one place item
+ndb,118779958,Q1947991,Moritz Liepmann,place of birth 'Danzig' not matched to one place item
+hessbio,8915,Q131769109,"Krumm, Heinrich* Joseph",occupation 'Lederwarenfabrikant' not mapped
+oebl,S/Stern_Julius_1854_1937,Q98908196,"Stern, Julius",occupation 'Bankfachmann' not mapped
+hessbio,8916,Q55854129,"Krumm, Moritz* Theodor",occupation 'Lederwarenindustrieller' not mapped
+ndb,118780042,Q73063,Bernhard von Lindenau,place of birth 'Altenburg (Thüringen)' not matched to one place item
+ndb,118780042,Q73063,Bernhard von Lindenau,place of death 'Altenburg (Thüringen)' not matched to one place item
+ndb,118780042,Q73063,Bernhard von Lindenau,"date of death: item has a different value, left alone"
+oebl,S/Stern_Julius_1865_1939,Q94847349,"Stern, Julius","place of birth 'Rudolfsheim, NÖ(Wien)' not matched to one place item"
+oebl,S/Stern_Julius_1865_1939,Q94847349,"Stern, Julius",place of death 'Brüssel (Belgien)' not matched to one place item
+oebl,S/Stern_Julius_1865_1939,Q94847349,"Stern, Julius",GND ID 1036551369 was merged into 1012743764; 1012743764 given
+hessbio,8917,Q55854128,"Krumm, Ludwig* Friedrich",occupation 'Portefeuille-Arbeiter' not mapped
+hessbio,8917,Q55854128,"Krumm, Ludwig* Friedrich",occupation 'Lederwarenfabrikant' not mapped
+lex,Matti_Pohto,Q6052387,Matti Pohto,place of birth 'Isokyrö i det vestlige Finland' not matched to one place item
+lex,Matti_Pohto,Q6052387,Matti Pohto,"place of death 'Viborg/Viipuri, dengang en del af Finland, nu Vyborg i Rusland' not matched to one place item"
+lex,Matti_Pohto,Q6052387,Matti Pohto,"date of death: item has a different value, left alone"
+ndb,118780077,Q629856,Johann Lingelbach,date of death 'vermutlich 1670 oder 1687' not used: not an exact date
+ndb,118780077,Q629856,Johann Lingelbach,religion 'evangelisch?' not used: uncertain
+oebl,S/Stern_Leopold_1826_1900,Q61268691,"Stern, Leopold","place of birth 'Mährisch Weißkirchen/Hranice, Mähren (Hranice, kr. Olomoucký, Tschechien)' not matched to one place item"
+hessbio,8918,Q135399369,"Wetzel, Justus Heinrich",place of birth 'Waldkappel fälschlicherweise auch Ziegenhayn genannt' not matched to one place item
+oebl,S/Stern_Maurice-Reinhold_1860_1938,Q15834476,"Stern, Maurice Reinhold von","place of death: item has a different value, left alone"
+hessbio,8919,Q94871263,"Glaß, Johann Jakob",occupation 'Hofmeister' not mapped
+hessbio,8919,Q94871263,"Glaß, Johann Jakob",occupation 'Inspektor' not mapped
+bpn,47948616,Q2307374,Jhr.Mr. Bonne de Savornin Lohman,place of death 'Utrecht' not matched to one place item
+hessbio,892,Q1405112,"Bender, Ferdinand","religion: item has a different value, left alone"
+ndb,118780212,Q84734,Christian August Lobeck,place of death 'Königsberg (Preußen)' not matched to one place item
+ndb,118780212,Q84734,Christian August Lobeck,"date of death: item has a different value, left alone"
+ndb,118780247,Q126967,Jakob Locher,date of birth 'Ende Juli 1471 Ehingen/Donau' not used: not an exact date
+ndb,118780247,Q126967,Jakob Locher,place of birth 'Ehingen/Donau' not matched to one place item
+ndb,118780247,Q126967,Jakob Locher,date of death: the item has 1528-12-04 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+oebl,S/Stern_Robert_1855_1930,Q94847217,"Stern, Robert",occupation 'Handelswissenschaftler' not mapped
+hessbio,8922,Q135399848,"Röder von Diersburg, Ernst* Friedrich Wilhelm Freiherr von",occupation 'Oberpostkommissar' not mapped
+hessbio,8922,Q135399848,"Röder von Diersburg, Ernst* Friedrich Wilhelm Freiherr von",occupation 'Oberpostdirektor' not mapped
+ndb,118780328,Q111638,Ernst Lohmeyer,date of death '(hingerichtet) 19.9.1946 geändert aus:' not used: not an exact date
+ndb,118780328,Q111638,Ernst Lohmeyer,place of birth 'Dorsten (Westfalen)' not matched to one place item
+ndb,118780328,Q111638,Ernst Lohmeyer,place of death 'bei Hanshagen' not matched to one place item
+ndb,118780328,Q111638,Ernst Lohmeyer,"religion: item has a different value, left alone"
+oebl,S/Stern_Samuel_1830_1915,Q61268692,"Stern, Samuel",place of birth 'Halász (Ungarn)' not matched to one place item
+hessbio,8923,Q1556670,"Zangen, Gustav von",occupation 'Regierungsrat' not mapped
+hessbio,8923,Q1556670,"Zangen, Gustav von",occupation 'Kammerherr' not mapped
+hessbio,8923,Q1556670,"Zangen, Gustav von","father 'Zangen, Ludwig* Georg Friedrich von': entry 8928 is on no single item; not used"
+hessbio,8923,Q1556670,"Zangen, Gustav von","date of death: item has a different value, left alone"
+ndb,118780344,Q1468110,Johann Wilhelm Lombard,occupation 'Geheimer Kabinettsrat' not mapped
+hessbio,8924,Q55684775,"Zangen, Karl Christian Robert* von",occupation 'Adjutant' not mapped
+hessbio,8924,Q55684775,"Zangen, Karl Christian Robert* von",occupation 'Kammerherr' not mapped
+hessbio,8924,Q55684775,"Zangen, Karl Christian Robert* von","father 'Zangen, Ludwig* Georg Friedrich von': entry 8928 is on no single item; not used"
+bpn,47961821,Q2960664,Charles François Ferdinand Antoine Florent le Preud'homme d'Hailly de Nieuport,"the entry's life years do not fit the item's (birth 1752 in the entry, 1746 on the item; death 1846 in the entry, 1827 on the item): the identifier is probably on another person's item; nothing added"
+ndb,118780514,Q150735,Lothar I.,place of birth 'wohl in Aquitanien' not matched to one place item
+ndb,118780514,Q150735,Lothar I.,occupation 'fränkischer Kaiser' not mapped
+oebl,S/Sternad_Rudolf_1880_1944,Q23497986,"Sternad, Rudolf","date of death: item has a different value, left alone"
+hessbio,8925,Q55852376,"Hochstädten, Anna Magdalena Freifrau von","father: item has a different value, left alone"
+oebl,S/Sternbach_Hermann_1880_1942,Q19211040,"Sternbach, Hermann (Hersch)",date of death 'wahrscheinl. 16. 8. 1942' not used: not a plain date
+oebl,S/Sternbach_Hermann_1880_1942,Q19211040,"Sternbach, Hermann (Hersch)","place of birth 'Drohobycz, Galizien (Drohobyč, obl. L'viv, Ukraine)' not matched to one place item"
+hessbio,8926,Q131768707,"Appel, Johann Heinrich",occupation 'Küchenknecht' not mapped
+bpn,47962454,Q3308244,Michaël Helmich,"place of death: item has a different value, left alone"
+ndb,118780689,Q694498,Nikolaus Graf von Luckner,date of death '(hingerichtet) 4.1.1794 Paris. (geändert' not used: not an exact date
+ndb,118780689,Q694498,Nikolaus Graf von Luckner,religion 'mehrkonfessionell' not used: not mapped
+ndb,118780689,Q694498,Nikolaus Graf von Luckner,occupation 'Marschall von Frankreich' not mapped
+oebl,S/Sternbach_Ludwik_1905_1942,Q98908197,"Sternbach, Ludwik",date of death '17. oder 18. 8. 1942' not used: not a plain date
+oebl,S/Sternbach_Ludwik_1905_1942,Q98908197,"Sternbach, Ludwik",place of death '? (?)' not matched to one place item
+hessbio,8927,Q131768553,"Zangen, Emil* Kurt Alexander Christian von",place of death 'Heppenheim (Bergstraße)' not matched to one place item
+ndb,118780751,Q63399,Ludwig IV.,place of death 'Otranto' not matched to one place item
+ndb,118780751,Q63399,Ludwig IV.,place of burial 'Kloster Reinhardsbrunn' not matched to one place item
+ndb,118780751,Q63399,Ludwig IV.,occupation 'Landgraf von Thüringen' not mapped
+ndb,118780751,Q63399,Ludwig IV.,occupation 'Pfalzgraf von Sachsen' not mapped
+ndb,118780751,Q63399,Ludwig IV.,"religion: item has a different value, left alone"
+oebl,S/Sternbach_Maria-Theresia_1775_1829,Q21032246,"Sternbach, Maria Theresia Freiin von",occupation 'Landesverteidigerin' not mapped
+hessbio,8929,Q55685118,"Zangen, Justus* Joseph Ludwig von",place of birth 'Allendorf an der Lumda' not matched to one place item
+hessbio,8929,Q55685118,"Zangen, Justus* Joseph Ludwig von",occupation 'Landwehr-Bataillonschef' not mapped
+ndb,11878076X,Q55130991,Ludwig der Ältere von Eyb,place of birth 'Sommersdorf bei Ansbach' not matched to one place item
+ndb,11878076X,Q55130991,Ludwig der Ältere von Eyb,date of birth: the item has 1417-02-20 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,11878076X,Q55130991,Ludwig der Ältere von Eyb,date of death: the item has 1502-01-29 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+oebl,S/Sternbach_Paul-Anton-Maria_1869_1948,Q2063480,"Sternbach, Paul Anton Maria Frh. von","place of death 'Villa Ottone/Uttenheim, Italien (?, ?)' not matched to one place item"
+bpn,47968293,Q21029389,Berend Berenstein,"date of death: item has a different value, left alone"
+ndb,118780778,Q58836,Emil Ludwig,place of birth 'Breslau' not matched to one place item
+ndb,118780778,Q58836,Emil Ludwig,place of death 'Moscio bei Ascona (Schweiz)' not matched to one place item
+ndb,118780778,Q58836,Emil Ludwig,religion 'mehrkonfessionell' not used: not mapped
+oebl,S/Sternbach_Samuel-Leo_1864_1940,Q820894,"Sternbach, Samuel Leo(n)","place of birth 'Drohobycz, Galizien (Drohobyč, obl. L'viv, Ukraine)' not matched to one place item"
+hessbio,8930,Q131768898,"Pfeiffer, Georg* Theodor",occupation 'Kommerzienrat' not mapped
+lex,Mauri_Kunnas,Q1084428,Mauri Kunnas,place of birth 'Vammala' not matched to one place item
+ndb,118780786,Q90826,Friedrich Wilhelm Lübke,place of birth 'Enkhausen Kreis Arnsberg (Westfalen)' not matched to one place item
+ndb,118780786,Q90826,Friedrich Wilhelm Lübke,place of death 'Augaard Kreis Flensburg' not matched to one place item
+ndb,118780786,Q90826,Friedrich Wilhelm Lübke,religion 'katholisch?' not used: uncertain
+hessbio,8931,Q55684310,"Deines, Johann Michael Ritter von",occupation 'Geheimer Finanzrat' not mapped
+ndb,118781030,Q16674986,Fritz Machatschek,place of birth 'Wischau (Mähren)' not matched to one place item
+oebl,S/Sternberg_Adalbert-Wenzel_1868_1930,Q15735535,"Sternberg, Adalbert Wenzel (Vojtěch Václav) Gf. von","place of birth 'Pohrlitz, Mähren (Pohořelice, Tschechien)' not matched to one place item"
+hessbio,8932,Q131768643,"Deines, Johann Friedrich",occupation 'Bäckermeister' not mapped
+hessbio,8932,Q131768643,"Deines, Johann Friedrich",occupation 'Mehlhändler' not mapped
+hessbio,8932,Q131768643,"Deines, Johann Friedrich",occupation 'Landscheider' not mapped
+hessbio,8932,Q131768643,"Deines, Johann Friedrich",occupation 'Kommerzienrat' not mapped
+bpn,47973448,Q2707820,Cornelius Schonaeus,"date of birth: item has a different value, left alone"
+lex,Maurice_André,Q153432,Maurice André,"place of birth 'Alés, Frankrig' not matched to one place item"
+ndb,118781065,Q78604,Fritz Machlup,"place of death 'Princeton (New Jersey, USA)' not matched to one place item"
+oebl,S/Sternberg_Adolf_1839_1903,Q98908199,"Sternberg, Adolf",place of birth: the item has Q1781 with deprecated rank (marked wrong); not added again
+hessbio,8935,Q55684239,"Bernauer, Willi",occupation 'IHK-Präsident' not mapped
+lex,Maurice_Barrès,Q314957,Maurice Barrès,"place of birth 'Charles, Vosges' not matched to one place item"
+lex,Maurice_Barrès,Q314957,Maurice Barrès,"date of death: item has a different value, left alone"
+lex,Maurice_Barrès,Q314957,Maurice Barrès,"place of death: item has a different value, left alone"
+ndb,118781286,Q91482,Anneliese Maier,religion 'mehrkonfessionell' not used: not mapped
+hessbio,8936,Q131769843,"Krutzki, Karl Heinz",occupation 'IHK-Präsident' not mapped
+lex,Maurice_Bishop,Q468234,Maurice Bishop,"date of birth: item has a different value, left alone"
+oebl,S/Sternberg_Julian_1868_1945,Q60822944,"Sternberg, Julian",place of death 'Havanna (Kuba)' not matched to one place item
+hessbio,8937,Q104523538,"Bach, Hans-Peter",occupation 'IHK-Präsident' not mapped
+bpn,47980574,Q21640929,Petrus Schouten,place of birth 'Hoorn' not matched to one place item
+ndb,118781472,Q465717,Hermann von Mallinckrodt,place of birth 'Minden' not matched to one place item
+oebl,S/Sternberg_Kaspar_1761_1838,Q78564,"Sternberg, Kaspar (Maria) Gf. von","place of death 'Březina, Böhmen (?, Tschechien)' not matched to one place item"
+oebl,S/Sternberg_Kaspar_1761_1838,Q78564,"Sternberg, Kaspar (Maria) Gf. von",occupation 'Geognost' not mapped
+hessbio,8939,Q131768425,"Griebel, Ernst Paul*",occupation 'IHK-Präsident' not mapped
+hessbio,894,Q131769051,"Bender, Johannes",occupation 'Geistlicher Rat' not mapped
+bpn,47987714,Q465619,Nicolaes Gillis,place of birth 'Antwerpen' not matched to one place item
+lex,Maurice_Bloomfield,Q114496,Maurice Bloomfield,"date of death: item has a different value, left alone"
+ndb,118781537,Q1613266,Hermann von Mangoldt,occupation 'Staats- und Völkerrechtler' not mapped
+oebl,S/Sternberg_Maximilian_1863_1934,Q61268693,"Sternberg, Maximilian",occupation 'Sozialmediziner' not mapped
+ndb,118781588,Q1612051,Hermann Mannheim,place of birth 'Libau' not matched to one place item
+ndb,118781588,Q1612051,Hermann Mannheim,place of death 'Orpington bei London' not matched to one place item
+ndb,118781588,Q1612051,Hermann Mannheim,occupation 'Kriminologe' not mapped
+oebl,S/Sternberg_Otto_1873_1938,Q98848262,"Sternberg, Ottó",place of birth '? (?)' not matched to one place item
+oebl,S/Sternberg_Otto_1873_1938,Q98848262,"Sternberg, Ottó",place of death '? (?)' not matched to one place item
+hessbio,8942,Q1929113,"Römer, Michael",place of birth 'Oberellenbach Kreis Hersfeld-Rotenburg' not matched to one place item
+hessbio,8942,Q1929113,"Römer, Michael",occupation 'IHK-Präsident' not mapped
+ndb,118781634,Q63558,Edwin Freiherr von Manteuffel,"place of death 'Karlsbad' matched Q542659, which lies 347 km from where the work places it; not used"
+ndb,118781634,Q63558,Edwin Freiherr von Manteuffel,occupation 'Statthalter von Elsaß-Lothringen' not mapped
+hessbio,8943,Q1580520,"Langmann, Hans Joachim",place of birth 'Groß Upahl heute Gülzow-Prüzen (Mecklenburg-Vorpommern)' not matched to one place item
+hessbio,8943,Q1580520,"Langmann, Hans Joachim",occupation 'BDI-Präsident' not mapped
+bpn,47998386,Q41337405,Jean George Teissier,"date of birth: item has a different value, left alone"
+ndb,118781677,Q762937,August Marahrens,place of death 'Kloster Loccum' not matched to one place item
+ndb,118781677,Q762937,August Marahrens,occupation 'Landesbischof von Hannover' not mapped
+oebl,S/Sterneck_Berthold_1887_1943,Q19275150,"Sterneck, Berthold","GND ID 131919989 is of someone born 1890, not 1887; not copied"
+hessbio,8944,Q95290478,"Ropertz, Hans-Rolf","date of birth: item has a different value, left alone"
+hessbio,8945,Q18001895,"Silber-Bonz, Gert",occupation 'IHK-Präsident' not mapped
+bpn,48014165,Q4315047,Samuel van de Putte,"place of death 'Batavia, Nederlands-Indië' not matched to one place item"
+bpn,48014165,Q4315047,Samuel van de Putte,"date of death: item has a different value, left alone"
+ndb,118781820,Q31167,Siegfried Marcus,place of birth 'Malchin (Mecklenburg)' not matched to one place item
+hessbio,8946,Q131769087,"Ziener, Gerhard",occupation 'Betriebswirt' not mapped
+ndb,118781863,Q311469,Maria Anna,date of birth '22./23.12.1634 Wiener Neustadt' not used: not an exact date
+ndb,118781863,Q311469,Maria Anna,place of burial 'Escorial' not matched to one place item
+ndb,118781863,Q311469,Maria Anna,religion 'katholisch?' not used: uncertain
+ndb,118781863,Q311469,Maria Anna,occupation 'Erzherzogin von Österreich' not mapped
+ndb,118781863,Q311469,Maria Anna,occupation 'Königin von Spanien' not mapped
+ndb,118781863,Q311469,Maria Anna,date of death 1696-05-16 not used: calendar unclear before 1700 there
+ndb,118781863,Q311469,Maria Anna,"place of birth: item has a different value, left alone"
+hessbio,8947,Q1294437,"Holtzmann, Oskar* Karl Adolf","date of birth: item has a different value, left alone"
+hessbio,8947,Q1294437,"Holtzmann, Oskar* Karl Adolf","religion: item has a different value, left alone"
+lex,Maurice_Dobb,Q560942,Maurice Dobb,"date of birth: item has a different value, left alone"
+ndb,118781871,Q61649,Maria Antonia Walburga,occupation 'Kurfürstin von Sachsen' not mapped
+ndb,118781871,Q61649,Maria Antonia Walburga,occupation 'Prinzessin von Bayern' not mapped
+ndb,118781871,Q61649,Maria Antonia Walburga,"religion: item has a different value, left alone"
+hessbio,8948,Q2645830,"Schneider, Alfred",occupation 'Regierungspräsident' not mapped
+ndb,118781987,Q70134,Markward von Annweiler,date of death 'September 1202' not used: not an exact date
+ndb,118781987,Q70134,Markward von Annweiler,occupation 'Herzog von Ravenna' not mapped
+ndb,118781987,Q70134,Markward von Annweiler,occupation 'Markgraf von Ankona' not mapped
+hessbio,8949,Q55684376,"Storck, Johann Justus",occupation 'Subrektor' not mapped
+bpn,48021297,Q17424021,Jean Baptiste Morel,date of birth 1662-10-26 not used: calendar unclear before 1701 there
+lex,Maurice_Duruflé,Q183256,Maurice Duruflé,"place of death: item has a different value, left alone"
+ndb,118782010,Q1195721,Marner,date of death '13. Jahrhundert' not used: not an exact date
+hessbio,895,Q55684104,"Bender, Johann Andreas Simon*",occupation 'Prokurist' not mapped
+bpn,48023906,Q816904,Benedictus Buns,"date of birth: item has a different value, left alone"
+bpn,48023906,Q816904,Benedictus Buns,"place of birth: item has a different value, left alone"
+ndb,118782096,Q213755,Adolf Marschall von Bieberstein,occupation 'Staatssekretär des Auswärtigen Amts' not mapped
+oebl,S/Sterrer_Karl_1844_1918,Q19287695,"Sterrer, Karl d. Ä.","date of death: item has a different value, left alone"
+hessbio,8950,Q131768327,"Klein, Johann Ludwig",occupation 'Oberpfarrer' not mapped
+hessbio,8950,Q131768327,"Klein, Johann Ludwig",occupation 'Inspektor' not mapped
+bpn,48031836,Q1952698,Cornelis de Jonge van Ellemeet,place of death 'Duinrel' not matched to one place item
+bpn,48031836,Q1952698,Cornelis de Jonge van Ellemeet,"date of death: item has a different value, left alone"
+bpn,48034524,Q27067965,Ayke Oostendorp,place of death 'Harlingen' not matched to one place item
+ndb,118782169,Q704472,Marsilius von Inghen,date of birth 'um 1340 in der' not used: not an exact date
+ndb,118782169,Q704472,Marsilius von Inghen,"place of birth 'in der Umgebung von Nimwegen (Provinz Geldern, Niederlande)' not matched to one place item"
+ndb,118782169,Q704472,Marsilius von Inghen,date of death: the item has 1396-08-20 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+oebl,S/Sterz_Vinzenz__1828,Q2527325,"Sterz, Vinzenz",the life data field is not in the usual form; places not read
+lex,Maurice_Grammont,Q977589,Maurice Grammont,place of birth 'Damprichard (Jura)' not matched to one place item
+oebl,S/Sterzinger_Joseph-Elias_1776_1851,Q60822953,"Sterzinger, Joseph Elias",occupation 'Landesverteidiger' not mapped
+oebl,S/Sterzinger_Joseph-Elias_1776_1851,Q60822953,"Sterzinger, Joseph Elias",occupation 'Salzfaktor' not mapped
+hessbio,8954,Q15791040,"Geist, Carl* Friedrich Wilhelm",place of birth 'Reichelsheim (Odenwald)' not matched to one place item
+hessbio,8954,Q15791040,"Geist, Carl* Friedrich Wilhelm",occupation 'Porträtist' not mapped
+lex,Maurice_Greene,Q296309,Maurice Greene,"place of birth 'Kansas City, Kansas, USA' not matched to one place item"
+ndb,118782223,Q431054,Martin von Troppau,date of death 'nach 22.6.1278 Bologna' not used: not an exact date
+ndb,118782223,Q431054,Martin von Troppau,occupation 'Dominikaner' not mapped
+hessbio,8955,Q131768368,"Schuchard, George* Ernst",place of birth 'Cairo (Illinois/USA)' not matched to one place item
+lex,Maurice_Grevisse,Q1390654,Maurice Grevisse,place of birth 'Rulles (Belgien)' not matched to one place item
+lex,Maurice_Grevisse,Q1390654,Maurice Grevisse,place of death 'La Louvière (Belgien)' not matched to one place item
+ndb,118782355,Q15445502,Ferdinand von Martitz,place of birth 'Insterburg (Ostpreußen)' not matched to one place item
+hessbio,8956,Q131768369,"Schuchard, Friedrich Wilhelm",place of birth 'Gilman (Illinois/USA)' not matched to one place item
+hessbio,8956,Q131768369,"Schuchard, Friedrich Wilhelm",religion 'evangelisch-reformiert; katholisch' not used: not mapped
+bpn,48043159,Q65849425,Joseph Jaspars,"place of death 'Oxford, Groot Brittanië' not matched to one place item"
+ndb,118782444,Q97336,Jacob Masen,place of birth '„Dahlem“ (Rheindalen bei Jülich?)' uncertain; not used
+ndb,118782444,Q97336,Jacob Masen,occupation 'Jesuit' not mapped
+ndb,118782444,Q97336,Jacob Masen,date of birth 1606-03-23 not used: calendar unclear before 1700 there
+ndb,118782444,Q97336,Jacob Masen,date of death 1681-09-27 not used: calendar unclear before 1700 there
+ndb,11878255X,Q1365366,Jean Baptiste Mathey,date of birth 'um 1630 Dijon (?)' not used: not an exact date
+ndb,11878255X,Q1365366,Jean Baptiste Mathey,date of death 'Dezember 1695 Paris' not used: not an exact date
+ndb,11878255X,Q1365366,Jean Baptiste Mathey,place of birth 'Dijon (?)' uncertain; not used
+hessbio,8958,Q131768903,"Schuchard, August Ernst Hermann*",place of death 'Hephata bei Treysa' not matched to one place item
+hessbio,8958,Q131768903,"Schuchard, August Ernst Hermann*",occupation 'Anstaltsgründer' not mapped
+bpn,48046596,Q5549987,Gerard Edema,"place of death 'Richemond, Groot-Brittannië' not matched to one place item"
+bpn,48046596,Q5549987,Gerard Edema,"the entry's life years do not fit the item's (birth 1662 in the entry, 1652 on the item; death 1710 in the entry, 1700 on the item): the identifier is probably on another person's item; nothing added"
+lex,Maurice_Jaubert,Q1138157,Maurice Jaubert,"place of death: item has a different value, left alone"
+ndb,118782606,Q63312,Carl Mauch,place of birth 'Stetten im Remstal (Württemberg)' not matched to one place item
+oebl,S/Steudel_Johann-Heinrich_1825_1891,Q1694505,"Steudel, Johann Heinrich","place of birth 'Schaumburgergrund, NÖ(Wien)' not matched to one place item"
+oebl,S/Steudel_Johann-Heinrich_1825_1891,Q1694505,"Steudel, Johann Heinrich",occupation 'Gastwirt' not mapped
+hessbio,8959,Q131770112,"Schuchard, Karl",place of death 'Cairo (Illinois/USA)' not matched to one place item
+ndb,118782622,Q114635,Max Maurenbrecher,place of birth 'Königsberg (Preußen)' not matched to one place item
+ndb,118782622,Q114635,Max Maurenbrecher,place of death 'Osthausen (Thüringen)' not matched to one place item
+ndb,118782622,Q114635,Max Maurenbrecher,"date of birth: item has a different value, left alone"
+ndb,118782622,Q114635,Max Maurenbrecher,"religion: item has a different value, left alone"
+oebl,S/Steurer_Isidor_1847_1914,Q61200361,"Steurer, Isidor (Johann)","place of birth '(Mitter) Olang, Tirol (Valdaora, Italien)' not matched to one place item"
+hessbio,896,Q29556736,"Bender von Bienenthal, Christoph",occupation 'Schultheiß' not mapped
+hessbio,896,Q29556736,"Bender von Bienenthal, Christoph",date of birth 1603-11-20 not used: calendar unclear before 1700 there
+hessbio,896,Q29556736,"Bender von Bienenthal, Christoph",date of death 1666-05-15 not used: calendar unclear before 1700 there
+bpn,48055729,Q3106622,Gillis Nijts,place of death 'Antwerpen' not matched to one place item
+ndb,11878272X,Q104240,Karl Maybach,date of death 'geändert aus: 7.2.1960 [d.' not used: not an exact date
+ndb,11878272X,Q104240,Karl Maybach,place of death 'Friedrichshafen am Bodensee' not matched to one place item
+ndb,11878272X,Q104240,Karl Maybach,occupation 'Motorenkonstrukteur' not mapped
+ndb,11878272X,Q104240,Karl Maybach,occupation 'Automobilkonstrukteur' not mapped
+oebl,S/Steurer_Leopold_1921_1944,Q19289119,"Steurer, Leopold",occupation 'Arbeiter' not mapped
+bpn,48058014,Q18603267,Jan Cobell,"date of birth: item has a different value, left alone"
+oebl,S/Steyrer_Franz-Karl_1882_1950,Q60822958,"Steyrer, Franz Karl","place of birth 'Hohenberg-Furthof (?, NÖ)' not matched to one place item"
+oebl,S/Steyrer_Franz-Karl_1882_1950,Q60822958,"Steyrer, Franz Karl",occupation 'Erdölpionier' not mapped
+hessbio,8961,Q94886674,"Schuchard, Carl Adolf Michael",place of death 'Waldau (Kassel)' not matched to one place item
+hessbio,8961,Q94886674,"Schuchard, Carl Adolf Michael",occupation 'Metropolitan' not mapped
+hessbio,8961,Q94886674,"Schuchard, Carl Adolf Michael","father 'Schuchard, Karl Friedrich': entry 8968 is on no single item; not used"
+ndb,118782746,Q2708930,Gustav Mayer,place of birth 'Prenzlau (Brandenburg)' not matched to one place item
+oebl,S/Steyskal_Karl-Franz_1872_1945,Q61200369,"Steyskal (Stejskal), Karl (Carl) Franz von","place of birth 'Sokoly, Mähren (Sokolí, Tschechien)' not matched to one place item"
+hessbio,8962,Q131768421,"Schuchardt, Julius* Nikolaus",occupation 'Steuer-Revisor' not mapped
+hessbio,8962,Q131768421,"Schuchardt, Julius* Nikolaus",occupation 'Rendant' not mapped
+hessbio,8962,Q131768421,"Schuchardt, Julius* Nikolaus","father 'Schuchardt, Johann Bernhard*': entry 8970 is on no single item; not used"
+hessbio,8962,Q131768421,"Schuchardt, Julius* Nikolaus","date of death: item has a different value, left alone"
+lex,Maurice_Merleau-Ponty,Q212639,Maurice Merleau-Ponty,"place of birth 'Charente-Maritime, Frankrig' not matched to one place item"
+hessbio,8964,Q131768673,"Schuchardt, Christian",occupation 'Münzgraveur' not mapped
+hessbio,8964,Q131768673,"Schuchardt, Christian","father 'Schuchardt, Johann Bernhard*': entry 8970 is on no single item; not used"
+ndb,118782819,Q1467484,Fritz Medicus,place of birth 'Stadtlauringen (Unterfranken)' not matched to one place item
+hessbio,8965,Q131768768,"Schuchard, Johann Bernhard*","father 'Schuchard, Johann Georg*': entry 8969 is on no single item; not used"
+bpn,48072635,Q578670,Hendrikus Johannes Smit,"date of death: item has a different value, left alone"
+oebl,S/Stiassny_Ignaz_1849_1909,Q61200378,"Stiaßny (Stiassny), Ignaz",occupation '-agent' not mapped
+hessbio,8966,Q131768588,"Schuchard, Johann Konrad Karl*",place of death 'Heiligenrode' not matched to one place item
+hessbio,8966,Q131768588,"Schuchard, Johann Konrad Karl*","father 'Schuchard, Johann Georg*': entry 8969 is on no single item; not used"
+bpn,48076058,Q98959524,Jan Steen,date of baptism 1685-01-21 not used: calendar unclear before 1701 there
+lex,Maurice_Prendergast,Q248707,Maurice Prendergast,"place of birth 'St. John’s, Newfoundland, Canada' not matched to one place item"
+lex,Maurice_Prendergast,Q248707,Maurice Prendergast,"date of birth: item has a different value, left alone"
+ndb,118782894,Q570577,Meinhard,date of birth 'um 1200/05' not used: not an exact date
+ndb,118782894,Q570577,Meinhard,date of death 'Januar/Februar 1258' not used: not an exact date
+ndb,118782894,Q570577,Meinhard,occupation 'Graf von Görz und Tirol' not mapped
+oebl,S/Stiassny_Wilhelm_1842_1910,Q132290,"Stiassny (Stiaßny), Wilhelm","place of birth 'Preßburg, Ungarn (Bratislava, Slowakei) oder Wien (?, ?)' not matched to one place item"
+hessbio,8967,Q131768280,"Schuchard, Philipp",place of death 'Rambach' not matched to one place item
+bpn,48076743,Q2872529,Aleid van Holland,place of burial 'Henegouwen' not matched to one place item
+lex,Maurice_Prou,Q3301297,Maurice Prou,place of birth 'Sens' not matched to one place item
+lex,Maurice_Prou,Q3301297,Maurice Prou,place of death 'Néris-les-Bains' not matched to one place item
+ndb,118782908,Q697204,Meinhard II.,date of birth 'um 1238' not used: not an exact date
+ndb,118782908,Q697204,Meinhard II.,place of death 'Greifenburg' not matched to one place item
+ndb,118782908,Q697204,Meinhard II.,place of burial 'Stift Stams' not matched to one place item
+ndb,118782908,Q697204,Meinhard II.,occupation 'Markgraf von Görz und Tirol' not mapped
+ndb,118782908,Q697204,Meinhard II.,occupation 'Herzog von Kärnten' not mapped
+ndb,118782908,Q697204,Meinhard II.,mother 'Adelheid' (GND 138724032) is on no single item; not linked
+ndb,118782908,Q697204,Meinhard II.,child 'Albrecht' (GND 136912427) is on no single item; not linked
+ndb,118782908,Q697204,Meinhard II.,child 'Ludwig' (GND 137093691) is on no single item; not linked
+oebl,S/Stibic_Zdenko_1882_1940,Q95437476,"Stibic, Zdenko (Zdeněk Jiří)",occupation 'Genossenschaftsfunktionär' not mapped
+bpn,48077485,Q691402,Philips IV,"place of birth: item has a different value, left alone"
+ndb,118782932,Q1581307,Hans Meiser,occupation 'evangelischer Landesbischof von Bayern' not mapped
+ndb,118782932,Q1581307,Hans Meiser,"religion: item has a different value, left alone"
+hessbio,8971,Q131770125,"Schuchard, Johann Conrad*",place of death 'Hersfeld' not matched to one place item
+hessbio,8971,Q131770125,"Schuchard, Johann Conrad*",occupation 'Gesamtrichter' not mapped
+hessbio,8971,Q131770125,"Schuchard, Johann Conrad*",occupation 'Gerichtsbeamter' not mapped
+hessbio,8971,Q131770125,"Schuchard, Johann Conrad*","father 'Schuchard, Heinrich Ludwig': entry 8973 is on no single item; not used"
+hessbio,8971,Q131770125,"Schuchard, Johann Conrad*","child 'Schuchard, Karl Friedrich': entry 8968 is on no single item; not used"
+hessbio,8974,Q131768371,"Schuchard, Johann Karl",occupation 'Stadtsyndikus' not mapped
+bpn,48090126,Q2825010,Adriaan Collaert,place of birth 'Antwerpen' not matched to one place item
+bpn,48090126,Q2825010,Adriaan Collaert,place of death 'Antwerpen' not matched to one place item
+bpn,48090126,Q2825010,Adriaan Collaert,date of death 1618-06-29 not used: calendar unclear before 1701 there
+ndb,118782959,Q62087,Otto Meißner,place of birth 'Bischweiler (Elsaß)' not matched to one place item
+ndb,118782959,Q62087,Otto Meißner,occupation 'Chef des Büros des Reichspräsidenten' not mapped
+oebl,S/Stich_Ignaz_1863_1926,Q22352966,"Stich, Ignaz","place of birth 'Fahndorf (?, NÖ)' not matched to one place item"
+oebl,S/Stich_Ignaz_1863_1926,Q22352966,"Stich, Ignaz",occupation 'Volksbildner' not mapped
+hessbio,8975,Q131768372,"Schuchard, Johann Bernhard",place of birth 'ca. 1713 Hamm (Westfalen)' not matched to one place item
+hessbio,8975,Q131768372,"Schuchard, Johann Bernhard",occupation 'Juris consultus' not mapped
+hessbio,8975,Q131768372,"Schuchard, Johann Bernhard",occupation 'Stadtsyndikus' not mapped
+ndb,118782975,Q506381,Meister der heiligen Veronika,date of death '15. Jahrhundert' not used: not an exact date
+lex,Maurice_Sendak,Q314771,Maurice Sendak,"place of birth 'Brooklyn, New York, USA.' not matched to one place item"
+lex,Maurice_Sendak,Q314771,Maurice Sendak,"place of death 'Danbury, Connecticut, USA.' not matched to one place item"
+lex,Maurice_Sendak,Q314771,Maurice Sendak,"date of death: item has a different value, left alone"
+ndb,118783009,Q1918702,Meister von Osnabrück,date of death '16. Jahrhundert' not used: not an exact date
+oebl,S/Stieber_Georg_1820_1871,Q60822964,"Stieber, P. Georg",occupation 'Ordensprovinzial' not mapped
+hessbio,8977,Q55684484,"Schuchardt, Johann Bernhard",occupation 'Reservatkommissar' not mapped
+hessbio,8977,Q55684484,"Schuchardt, Johann Bernhard","father 'Schuchardt, Georg': entry 8979 is on no single item; not used"
+hessbio,8977,Q55684484,"Schuchardt, Johann Bernhard","child 'Schuchard, Heinrich Ludwig': entry 8973 is on no single item; not used"
+hessbio,8977,Q55684484,"Schuchardt, Johann Bernhard",date of birth 1687-07-16 not used: calendar unclear before 1700 there
+bpn,48094452,Q42306914,Paul Verbruggen,place of birth 'Boom' not matched to one place item
+bpn,48094452,Q42306914,Paul Verbruggen,place of death 'Deurne (Antwerpen?)' not matched to one place item
+ndb,118783017,Q1127143,Conrat Meit,date of birth 'um 1475 Worms' not used: not an exact date
+ndb,118783017,Q1127143,Conrat Meit,date of death 'um 1550/51' not used: not an exact date
+hessbio,8978,Q131770147,"Schuchard, Georg Christoph Bernhard","father 'Schuchard, Georg': entry 8979 is on no single item; not used"
+hessbio,8978,Q131770147,"Schuchard, Georg Christoph Bernhard",date of birth 1677-12-18 not used: calendar unclear before 1700 there
+bpn,48096931,Q18421671,Eva Charlotte Boelen,"date of death: item has a different value, left alone"
+ndb,11878305X,Q1695799,Johann Peter Melchior,place of death 'Nymphenburg bei München' not matched to one place item
+ndb,11878305X,Q1695799,Johann Peter Melchior,occupation 'Porzellanmodelleur' not mapped
+hessbio,898,Q29556740,"Bender von Bienenthal, Jakob",occupation 'Schöffe' not mapped
+hessbio,898,Q29556740,"Bender von Bienenthal, Jakob",date of birth 1644-03-12 not used: calendar unclear before 1700 there
+hessbio,898,Q29556740,"Bender von Bienenthal, Jakob",date of death 1695-11-10 not used: calendar unclear before 1700 there
+ndb,118783181,Q105229,Johann Burchard Mencke,religion 'lutherisch?' not used: uncertain
+ndb,118783181,Q105229,Johann Burchard Mencke,occupation 'kursächsischer Hof- und Justizrat' not mapped
+ndb,118783181,Q105229,Johann Burchard Mencke,date of birth 1674-04-08 not used: calendar unclear before 1700 there
+hessbio,8980,Q131768374,"Schuchardt, Wilhelm",place of birth 'Völkershausen (Wanfried)' not matched to one place item
+hessbio,8980,Q131768374,"Schuchardt, Wilhelm",occupation 'Metropolitan' not mapped
+hessbio,8980,Q131768374,"Schuchardt, Wilhelm","father 'Schuchardt, Eduard Wilhelm': entry 8963 is on no single item; not used"
+lex,Maurice_Wilkins,Q184659,Maurice Wilkins,"date of death: item has a different value, left alone"
+lex,Maurice_Wilkins,Q184659,Maurice Wilkins,"place of death: item has a different value, left alone"
+ndb,118783262,Q57109,Josef Mengele,place of death 'Bertigoa bei São Paulo (Brasilien)' not matched to one place item
+hessbio,8981,Q131768727,"Suabedissen, Theodor August",place of birth 'Trusen (Kreis Schmalkalden)' not matched to one place item
+hessbio,8981,Q131768727,"Suabedissen, Theodor August","child 'Suabedissen, Karl Adolf': entry 24282 is on no single item; not used"
+lex,Maurice_Yaméogo,Q442765,Maurice Yaméogo,"date of death: item has a different value, left alone"
+ndb,118783270,Q76718,Anton Raphael Mengs,place of birth 'Aussig (Böhmen)' not matched to one place item
+ndb,118783270,Q76718,Anton Raphael Mengs,religion 'mehrkonfessionell' not used: not mapped
+ndb,118783270,Q76718,Anton Raphael Mengs,occupation 'Direktor der Malerakademie in Dresden' not mapped
+ndb,118783297,Q71815,Justus Menius,religion 'mehrkonfessionell' not used: not mapped
+oebl,S/Stiefsohn_Ignaz_1911_1936,Q60822973,"Stiefsohn, Ignaz",occupation 'Flugpionier' not mapped
+lex,Maurice_de_Guérin,Q551574,Maurice de Guérin,"place of birth 'Le Cayla, Albi, Tarn' not matched to one place item"
+lex,Maurice_de_Guérin,Q551574,Maurice de Guérin,place of death 'smst.' not matched to one place item
+ndb,118783319,Q735685,Johannes Mentelin,date of birth 'um 1410 Schlettstadt (Elsaß)' not used: not an exact date
+ndb,118783319,Q735685,Johannes Mentelin,place of birth 'Schlettstadt (Elsaß)' not matched to one place item
+oebl,S/Stieger_Franz_1843_1938,Q55910887,"Stieger, Franz",occupation 'Eisenbahnfachmann' not mapped
+hessbio,8985,Q1670668,"Bernbeck, Johann Wilhelm Ludwig*",occupation 'Bezirkseinnehmer' not mapped
+hessbio,8985,Q1670668,"Bernbeck, Johann Wilhelm Ludwig*",occupation 'Müller' not mapped
+ndb,118783335,Q362753,Nicolaus Mercator,date of birth 'zwischen 1619 und 1623' not used: not an exact date
+ndb,118783335,Q362753,Nicolaus Mercator,date of death '4. oder 14.1. oder' not used: not an exact date
+ndb,118783335,Q362753,Nicolaus Mercator,place of birth 'bei Cismar oder in Eutin' not matched to one place item
+ndb,118783335,Q362753,Nicolaus Mercator,"place of death: item has a different value, left alone"
+ndb,118783483,Q86844,Wenzel Cäsar Messenhauser,date of death '(hingerichtet) 16.11.1848 Wien. (katholisch)' not used: not an exact date
+ndb,118783483,Q86844,Wenzel Cäsar Messenhauser,place of birth 'Proßnitz (Mähren)' not matched to one place item
+ndb,118783483,Q86844,Wenzel Cäsar Messenhauser,occupation 'Kommandant der Wiener Nationalgarde' not mapped
+oebl,S/Stiegler_Karl_1876_1932,Q90223,"Stiegler, Karl","GND ID 12928064X is of someone died 1922, not 1932; not copied"
+oebl,S/Stiegler_Karl_1876_1932,Q90223,"Stiegler, Karl","date of birth: item has a different value, left alone"
+lex,Maurikios,Q181764,Maurikios,place of birth 'Arabissos' not matched to one place item
+lex,Maurikios,Q181764,Maurikios,place of death 'Kalchedon' not matched to one place item
+ndb,118783491,Q70366,Oskar Messter,occupation 'Filmpionier' not mapped
+hessbio,8988,Q131769092,"Bernbeck, Johann Daniel",place of death 'Heuchelheim' not matched to one place item
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich",place of birth 'Girkhausen' not matched to one place item
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich",place of death 'Herborn' not matched to one place item
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich",occupation 'Generalsuperintendent' not mapped
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich",occupation 'Kirchenrat' not mapped
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich",date of birth 1676-03-20 not used: calendar unclear before 1700 there
+hessbio,8989,Q1694492,"Schramm, Johann Heinrich","religion: item has a different value, left alone"
+lex,Maurits_Hansen,Q1342647,Maurits Hansen,"place of birth 'Modum, Norge' not matched to one place item"
+ndb,118783572,Q1448270,Franz Metzner,place of birth 'Wscherau bei Pilsen' not matched to one place item
+ndb,118783580,Q107795,Gustav von Mevissen,place of birth 'Dülken/Niederrhein' not matched to one place item
+ndb,118783580,Q107795,Gustav von Mevissen,occupation 'Finanzmann' not mapped
+oebl,S/Stiepel_Wilhelm-Friedrich-Johann_1854_1941,Q55683404,"Stiepel, Wilhelm Friedrich Johann von",GND ID 1036652009 was merged into 1073348377; 1073348377 given
+hessbio,8991,Q2172772,"Grau, Rudolf* Friedrich",place of birth 'Heringen (Werra)' not matched to one place item
+hessbio,8991,Q2172772,"Grau, Rudolf* Friedrich","religion: item has a different value, left alone"
+bpn,48128242,Q2217469,Daam Fockema,place of birth 'Dokkum' not matched to one place item
+ndb,118783599,Q443722,Peter Baron von Meyendorff,religion 'evangelisch?' not used: uncertain
+ndb,118783599,Q443722,Peter Baron von Meyendorff,"date of birth: item has a different value, left alone"
+ndb,118783599,Q443722,Peter Baron von Meyendorff,date of death: the item has 1863-03-07 in the Julian calendar model and the entry the same digits in the Gregorian one; left alone: one of the two calendar models is wrong
+ndb,118783610,Q76183,Joseph Meyer,religion 'evangelisch?' not used: uncertain
+ndb,118783610,Q76183,Joseph Meyer,occupation 'Gründer des Bibliographischen Instituts' not mapped
+oebl,S/Stierle_Maria-Henrietta_1755_1830,Q61200408,"Stierle, Maria Henrietta",date of death 'vor 19. 3. 1830' not used: not a plain date
+hessbio,8993,Q94811104,"Schmidt-Polex, Hans Walter",occupation 'Generaldirektor' not mapped
+bpn,48145438,Q99852230,Helen Aldert van den Berg-Noë,"place of birth 'Semarang, Nederlands-Indie' not matched to one place item"
+ndb,118783629,Q106735,Kurt Hans Meyer,place of birth 'Dorpat' not matched to one place item
+ndb,118783629,Q106735,Kurt Hans Meyer,place of death 'Mentone (Südfrankreich)' not matched to one place item
+ndb,118783629,Q106735,Kurt Hans Meyer,religion 'evangelisch?' not used: uncertain
+oebl,S/Stifft-Gottlieb_Angela_1881_1941,Q533413,"Stifft-Gottlieb, Angela",occupation 'Museumsbeamtin' not mapped
+hessbio,8994,Q1040453,"Schmidt-Polex, Carl",occupation 'Geheimer Justizrat' not mapped
+ndb,118783653,Q124090,Wilhelm Meyer-Lübke,place of birth 'Dübendorf bei Zürich' not matched to one place item
+ndb,118783653,Q124090,Wilhelm Meyer-Lübke,religion 'reformiert?' not used: uncertain
+oebl,S/Stifft_Andreas-Joseph_1760_1836,Q498594,"Stifft, Andreas Joseph Frh. von","place of death 'Schloß Schönbrunn, NÖ(Wien)' not matched to one place item"
+hessbio,8995,Q117913047,"Schmidt-Polex, Philipp* Nicolaus",occupation 'Handelsmann' not mapped
+ndb,118783688,Q105899,Melchior Meyr,place of birth 'Ehringen (Ries)' not matched to one place item
+oebl,S/Stifft_Andreas_1787_1861,Q60822979,"Stifft, Andreas d. Ä. Frh. von",occupation 'Ökonom' not mapped
+oebl,S/Stifft_Andreas_1787_1861,Q60822979,"Stifft, Andreas d. Ä. Frh. von",occupation 'Finanzfachmann' not mapped
+bpn,48150499,Q2681468,Petrus Hendrik Marie Roovers,"date of death: item has a different value, left alone"
+ndb,118783718,Q1352704,Michael von Cesena,place of birth 'Ficchio bei Cesena' not matched to one place item
+ndb,118783718,Q1352704,Michael von Cesena,occupation 'Generalmeister des Franziskanerordens' not mapped
+hessbio,8997,Q113786348,"Stern, Jacob Samuel Hayum",occupation 'Weinhändler' not mapped
+ndb,118783726,Q68133,Johann David Michaelis,religion 'evangelisch?' not used: uncertain
+hessbio,8998,Q55685407,"Stern, Carl August Maximilian Franz","father 'Stern, Johannes': entry 8999 is on no single item; not used"
+hessbio,8998,Q55685407,"Stern, Carl August Maximilian Franz","date of death: item has a different value, left alone"
+ndb,118783815,Q553186,Hans Müelich,date of death '(10.3. ?) 1573 München.' not used: not an exact date
+hessbio,900,Q87176,"Benedix, Julius Roderich*",occupation 'Lustspieldichter' not mapped
+lex,Max_Born,Q58978,Max Born,"place of birth 'Breslau, Tyskland, nuværende Wrocław, Polen' not matched to one place item"
+hessbio,9000,Q131768870,"Castendyck, Wilhelm* Friedrich Karl",occupation 'Hüttenbeamter' not mapped
+bpn,48170165,Q2552010,Jetze Tjalma,place of birth 'Veen (N.Br.)' not matched to one place item
+ndb,118783882,Q84263,Wilhelm Miklas,place of birth 'Krems/Donau' not matched to one place item
+ndb,118783882,Q84263,Wilhelm Miklas,occupation 'österreichischer Bundespräsident' not mapped
+hessbio,9001,Q55684159,"Castendyck, Karl* Ferdinand Friedrich Wilhelm Ludwig",occupation 'Oberpfarrer' not mapped
+hessbio,9001,Q55684159,"Castendyck, Karl* Ferdinand Friedrich Wilhelm Ludwig","date of death: item has a different value, left alone"
+ndb,118783955,Q1467534,Fritz Milkau,place of birth 'Lötzen (Ostpreußen)' not matched to one place item
+ndb,118783998,Q72477,Ferdinand von Miller,place of birth 'Fürstenfeldbruck bei München' not matched to one place item
+ndb,118783998,Q72477,Ferdinand von Miller,religion 'katholisch?' not used: uncertain
+hessbio,9003,Q55684096,"Castendyck, Friedrich Christian Ludwig* (Louis)",place of birth 'Ulm bei Ehringshausen' not matched to one place item
+hessbio,9003,Q55684096,"Castendyck, Friedrich Christian Ludwig* (Louis)",place of death 'Gemünden (Westerwald)' not matched to one place item
+hessbio,9003,Q55684096,"Castendyck, Friedrich Christian Ludwig* (Louis)",occupation 'Steuerverwalter' not mapped
+lex,Max_Bæhring,Q12326465,Max Bæhring,"date of death: item has a different value, left alone"
+ndb,118784013,Q216127,Johann Martin Miller,religion 'evangelisch?' not used: uncertain
+oebl,S/Stigleitner_Hans_1899_1945,Q94846645,"Stigleitner, Hans",occupation 'Finanzfachmann' not mapped
+hessbio,9005,Q131770115,"Castendyk, Christian Friedrich Carl",occupation 'Rentamtmann' not mapped
+bpn,48198295,Q2554430,Adam Ernst van Haren,date of birth 1683-10-25 not used: calendar unclear before 1701 there
+ndb,118784293,Q830421,Ludwig Mitteis,place of birth 'Laibach (Krain)' not matched to one place item
+ndb,118784293,Q830421,Ludwig Mitteis,religion 'katholisch?' not used: uncertain
+ndb,118784293,Q830421,Ludwig Mitteis,occupation 'Romanist' not mapped
+hessbio,9007,Q55681128,"Castendyck, Friedrich Hermann",occupation 'Inspektor' not mapped
+hessbio,9007,Q55681128,"Castendyck, Friedrich Hermann","father 'Castendyck, Karl* Heinrich': entry 9008 is on no single item; not used"
+hessbio,9007,Q55681128,"Castendyck, Friedrich Hermann","child 'Castendyck, Johann Jakob Ludwig* (Louis)': entry 9004 is on no single item; not used"
+ndb,118784390,Q1581424,Hans Möbius,religion 'evangelisch?' not used: uncertain
+oebl,S/Stigler_Wilhelm_1846_1918,Q94846637,"Stigler, Wilhelm (Gustav)","date of death: item has a different value, left alone"
