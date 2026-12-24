@@ -174099,3 +174099,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-24T21:01:33Z,ndb,person,123451590,Q117240,2587061706,source for religion; source for occupation
 2026-12-24T21:01:34Z,bpn,person,67702869,Q1929489,2587061715,place of birth
 2026-12-24T21:01:34Z,lex,person,Stanton_Macdonald-Wright,Q2348151,,no change
+2026-12-24T21:07:05Z,ndb,person,123451647,Q27505555,2587063498,source for place of birth; source for place of death; source for occupation; occupation; source for spouse
+2026-12-24T21:07:06Z,bpn,person,67703004,Q3140632,2587063504,source for place of birth; source for place of death
+2026-12-24T21:07:07Z,lex,person,Staurakios,Q237587,2587063514,source for date of death; source for place of death
+2026-12-24T21:07:08Z,ndb,person,123455634,Q6307808,2587063527,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; source for spouse; source for child
+2026-12-24T21:07:09Z,bpn,person,67708305,Q93430,2587063538,source for place of birth; source for place of death
+2026-12-24T21:07:09Z,lex,person,Stavros_Niarchos,Q965209,,no change
+2026-12-24T21:07:10Z,ndb,person,123468493,Q304411,2587063551,source for date of birth; occupation
+2026-12-24T21:07:10Z,bpn,person,67711836,Q43298247,,no change
+2026-12-24T21:07:11Z,lex,person,Steen_Bach_Nielsen,Q12336976,2587063560,source for date of birth (existing reference completed)
+2026-12-24T21:07:12Z,ndb,person,12347082X,Q28052398,2587063573,source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T21:07:13Z,bpn,person,67713806,Q65428745,2587063586,source for place of birth
+2026-12-24T21:07:13Z,lex,person,Steen_Bostrup,Q1419406,,no change
+2026-12-24T21:07:14Z,ndb,person,123472091,Q94791960,2587063599,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T21:07:15Z,bpn,person,67714299,Q41319166,2587063611,place of birth
+2026-12-24T21:07:15Z,lex,person,Steen_Brahe,Q3430228,,no change
+2026-12-24T21:07:16Z,ndb,person,12347258X,Q2559852,2587063621,source for date of birth; source for date of death
+2026-12-24T21:07:17Z,bpn,person,67715436,Q26719533,2587063637,source for place of birth; place of death
+2026-12-24T21:07:18Z,lex,person,Steen_Christiansen,Q12336982,2587063650,source for date of birth; source for place of birth
+2026-12-24T21:07:19Z,ndb,person,123473640,Q2033990,2587063666,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; child
+2026-12-24T21:07:20Z,bpn,person,67719725,Q2791156,2587063678,source for date of birth; source for place of birth
+2026-12-24T21:07:21Z,lex,person,Steen_Eiler_Rasmussen,Q640949,2587063684,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:07:22Z,ndb,person,123475139,Q87077,2587063692,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T21:07:23Z,bpn,person,67735225,Q13425680,2587063699,source for place of death
+2026-12-24T21:07:24Z,lex,person,Steen_Gade,Q12336991,2587063705,source for date of birth
+2026-12-24T21:07:25Z,ndb,person,123475252,Q1672533,2587063714,place of burial; religion; source for occupation
+2026-12-24T21:07:26Z,bpn,person,67737616,Q17361146,2587063724,source for place of birth; source for place of death
+2026-12-24T21:07:26Z,lex,person,Steen_Hasselbalch,Q21817175,,no change
+2026-12-24T21:07:27Z,ndb,person,123479851,Q15407124,2587063733,religion
+2026-12-24T21:07:28Z,bpn,person,67741628,Q110039206,2587063740,source for date of birth
+2026-12-24T21:07:29Z,lex,person,Steen_Hvass,Q12336999,2587063748,source for date of birth
+2026-12-24T21:07:29Z,ndb,person,123481880,Q324041,,no change
+2026-12-24T21:07:30Z,bpn,person,67749840,Q3479831,2587063754,source for place of birth
+2026-12-24T21:07:31Z,lex,person,Steen_Koerner,Q17100081,2587063764,source for date of birth
+2026-12-24T21:07:32Z,ndb,person,123482593,Q17123991,2587063768,source for occupation
+2026-12-24T21:07:33Z,bpn,person,67751287,Q78773750,2587063774,place of birth; place of death
+2026-12-24T21:07:33Z,lex,person,Steen_Pade,Q12337016,,no change
+2026-12-24T21:07:34Z,ndb,person,12348314X,Q997090,2587063783,source for religion; occupation
+2026-12-24T21:07:35Z,bpn,person,67757590,Q20017488,2587063793,date of baptism
+2026-12-24T21:07:35Z,lex,person,Steen_Rasmussen,Q6063990,,no change
+2026-12-24T21:07:36Z,ndb,person,12348796X,Q1177452,2587063799,religion; source for occupation
+2026-12-24T21:07:37Z,bpn,person,67768971,Q20204100,2587063807,source for place of birth; source for place of death
+2026-12-24T21:07:38Z,lex,person,Steen_Riisgaard,Q7605868,2587063813,source for date of birth (existing reference completed)
+2026-12-24T21:07:39Z,ndb,person,12349057X,Q62930,2587063821,source for date of birth; source for date of death; religion
+2026-12-24T21:07:39Z,bpn,person,67770916,Q104726019,,no change
+2026-12-24T21:07:40Z,lex,person,Steen_Springborg,Q6185963,2587063828,source for date of birth; source for date of death
+2026-12-24T21:07:41Z,ndb,person,123493889,Q22951829,2587063838,source for date of birth; source for date of death; source for place of death; religion; source for occupation; sibling
+2026-12-24T21:07:42Z,bpn,person,67772029,Q1940324,2587063850,source for place of birth; source for place of death
+2026-12-24T21:07:43Z,lex,person,Steen_Steensen_Blicher,Q347953,2587063863,LEX ID Steen_Steensen_Blicher deprecated (now LEX St._St._Blicher); LEX ID St._St._Blicher; source for date of birth; source for date of death; source for place of death
+2026-12-24T21:07:44Z,ndb,person,123493900,Q1617522,2587063872,source for religion; occupation; source for occupation
+2026-12-24T21:07:44Z,bpn,person,67782503,Q2449266,,no change
+2026-12-24T21:08:40Z,lex,person,Steen_Stig_Lommer,Q4568552,2587064485,source for date of birth
+2026-12-24T21:08:41Z,ndb,person,123493994,Q1910121,2587064494,religion; source for occupation
+2026-12-24T21:08:42Z,bpn,person,67786953,Q2292845,2587064502,source for place of birth; source for place of death
+2026-12-24T21:08:44Z,lex,person,Stefan_4._Batory,Q54030,2587064515,other names; source for date of birth
+2026-12-24T21:08:44Z,ndb,person,123494494,Q95393,2587064520,source for place of death; source for occupation
+2026-12-24T21:08:45Z,bpn,person,67787921,Q2319396,2587064530,source for date of death
+2026-12-24T21:08:47Z,lex,person,Stefan_Banach,Q180217,2587064539,source for date of birth; source for date of death
+2026-12-24T21:08:47Z,ndb,person,123494672,Q697110,2587064548,source for date of birth; source for date of death; source for place of death; source for father; source for sibling
+2026-12-24T21:08:48Z,bpn,person,67791298,Q27651875,2587064556,source for place of birth; source for place of death
+2026-12-24T21:08:49Z,lex,person,Stefan_Edberg,Q189542,2587064570,source for date of birth
+2026-12-24T21:08:50Z,ndb,person,123495911,Q1458971,2587064579,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; sibling; source for child; child
+2026-12-24T21:08:50Z,bpn,person,67798323,Q2434872,,no change
+2026-12-24T21:08:52Z,lex,person,Stefan_George,Q57187,2587064589,source for date of birth; source for date of death
+2026-12-24T21:08:52Z,ndb,person,123496543,Q1693299,2587064599,source for date of birth; source for date of death; religion; occupation; source for child
+2026-12-24T21:08:54Z,bpn,person,67802885,Q106799215,2587064612,source for place of birth; source for place of death
+2026-12-24T21:08:54Z,lex,person,Stefan_Heym,Q76534,,no change
+2026-12-24T21:08:54Z,ndb,person,123498570,Q461515,2587064621,source for date of death; source for place of death; religion; source for spouse
+2026-12-24T21:08:55Z,bpn,person,67802978,Q106519502,2587064629,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:08:55Z,lex,person,Stefan_Islandi,Q12337059,,no change
+2026-12-24T21:08:56Z,ndb,person,123500761,Q19963970,2587064636,source for date of death
+2026-12-24T21:08:58Z,bpn,person,67805852,Q6120669,2587064645,source for date of birth
+2026-12-24T21:08:58Z,lex,person,Stefan_Kieniewicz,Q4809178,,no change
+2026-12-24T21:08:58Z,ndb,person,123503019,Q15440604,2587064652,occupation
+2026-12-24T21:08:59Z,bpn,person,67815753,Q26250768,2587064665,source for place of birth; source for place of death
+2026-12-24T21:09:01Z,lex,person,Stefan_Löfven,Q2740012,2587064673,source for date of birth
+2026-12-24T21:09:02Z,ndb,person,123506018,Q1048026,2587064681,source for date of birth; source for date of death; source for place of death; occupation; source for occupation; source for father; source for child
+2026-12-24T21:09:02Z,bpn,person,67818945,Q4974836,2587064689,source for date of death; source for place of birth; source for place of death
+2026-12-24T21:09:02Z,lex,person,Stefan_Parkman,Q6035920,,no change
+2026-12-24T21:09:03Z,ndb,person,123506204,Q6060007,2587064695,source for occupation
+2026-12-24T21:09:03Z,bpn,person,67819048,Q2743998,,no change
+2026-12-24T21:09:04Z,lex,person,Stefan_Seidler,Q108704318,2587064701,source for place of birth
+2026-12-24T21:09:05Z,ndb,person,123508029,Q55193035,2587064709,source for occupation
+2026-12-24T21:09:06Z,bpn,person,67823424,Q28973684,2587064718,source for date of birth; source for date of death
+2026-12-24T21:09:07Z,lex,person,Stefan_Stambolov,Q313833,2587064729,source for place of death
+2026-12-24T21:09:09Z,ndb,person,123511615,Q23566206,2587064738,source for date of birth; source for occupation; occupation
+2026-12-24T21:09:09Z,bpn,person,67826510,Q55278301,,no change
+2026-12-24T21:09:09Z,lex,person,Stefan_Viggo_Pedersen,Q28538365,2587064750,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:09:10Z,ndb,person,123514363,Q91180,2587064761,source for date of birth; source for place of death; source for religion; source for occupation
+2026-12-24T21:09:11Z,bpn,person,67829765,Q98522572,2587064772,source for date of death; source for place of birth; source for place of death
+2026-12-24T21:09:11Z,lex,person,Stefan_Wolpe,Q213905,,no change
+2026-12-24T21:09:12Z,ndb,person,123516463,Q28599414,2587064785,source for occupation; occupation
+2026-12-24T21:09:12Z,bpn,person,67830737,Q2305359,,no change
+2026-12-24T21:09:14Z,lex,person,Stefan_Zweig,Q78491,2587064801,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:09:14Z,ndb,person,123520649,Q55136691,2587064811,source for date of birth; source for date of death; source for occupation
+2026-12-24T21:09:16Z,bpn,person,67843455,Q2075774,2587064824,source for place of birth; source for place of death
+2026-12-24T21:09:17Z,lex,person,Stefan_den_Store,Q218134,2587064841,source for date of birth; source for date of death
+2026-12-24T21:09:18Z,ndb,person,123521262,Q55191188,2587064849,source for date of birth; source for date of death; source for occupation
+2026-12-24T21:09:18Z,bpn,person,67853237,Q52156958,2587064860,source for place of birth; source for place of death
+2026-12-24T21:09:20Z,lex,person,Stefano_Benni,Q561116,2587064872,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:09:20Z,ndb,person,123527252,Q55193250,2587064884,source for date of birth; source for date of death; source for place of death; source for religion; occupation
+2026-12-24T21:10:14Z,bpn,person,67853435,Q45200362,,no change
+2026-12-24T21:10:14Z,lex,person,Stefano_Guazzo,Q3972532,2587065453,source for date of birth; source for date of death; source for place of death
+2026-12-24T21:10:15Z,ndb,person,123529751,Q1000323,2587065471,occupation
+2026-12-24T21:10:16Z,bpn,person,67855002,Q2606916,2587065487,place of birth; place of death
+2026-12-24T21:10:17Z,lex,person,Stefano_Maderno,Q1348891,2587065511,source for date of birth
+2026-12-24T21:10:18Z,ndb,person,123530822,Q877716,2587065525,source for date of birth; source for place of death; religion; occupation; source for father
+2026-12-24T21:10:19Z,bpn,person,67855774,Q2424166,2587065544,source for place of birth; source for place of death
+2026-12-24T21:10:19Z,lex,person,Stefano_della_Bella,Q921242,,no change
+2026-12-24T21:10:20Z,ndb,person,12353139X,Q125007,2587065562,source for date of birth; source for date of death; place of burial; religion; occupation; source for child
+2026-12-24T21:10:21Z,bpn,person,67856592,Q109812142,2587065575,place of birth; place of death; sex or gender
+2026-12-24T21:10:22Z,lex,person,Stefanos_Sarafis,Q935986,2587065593,source for date of birth; source for date of death
+2026-12-24T21:10:23Z,ndb,person,12353190X,Q1801481,2587065612,source for date of death; religion; source for occupation; occupation
+2026-12-24T21:10:24Z,bpn,person,67858412,Q2495909,2587065621,source for date of death; source for place of birth; place of death
+2026-12-24T21:10:25Z,lex,person,Stefanos_Tsitsipas,Q24450982,2587065635,source for date of birth; source for place of birth
+2026-12-24T21:10:26Z,ndb,person,123531942,Q1038894,2587065647,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; source for father
+2026-12-24T21:10:27Z,bpn,person,67871037,Q116045608,2587065662,date of birth (more precise); date of death (more precise)
+2026-12-24T21:10:28Z,lex,person,Steffen_Aarfing,Q12337049,2587065675,source for date of birth
+2026-12-24T21:10:29Z,ndb,person,123536405,Q1506026,2587065693,date of baptism; source for date of death; religion; occupation; source for occupation; father
+2026-12-24T21:10:29Z,bpn,person,67881555,Q193655,,no change
+2026-12-24T21:10:30Z,lex,person,Steffen_Brandt,Q7606609,2587065702,source for date of birth
+2026-12-24T21:10:31Z,ndb,person,123540682,Q700298,2587065720,source for date of death; source for place of birth; source for place of death; source for occupation; source for sibling; child
+2026-12-24T21:10:32Z,bpn,person,67882890,Q111490077,2587065729,date of death (more precise); source for place of death
+2026-12-24T21:10:33Z,lex,person,Steffen_Heiberg,Q12002851,2587065736,source for date of birth
+2026-12-24T21:10:34Z,ndb,person,12354078X,Q45841267,2587065747,source for date of birth; source for occupation; occupation
+2026-12-24T21:10:35Z,bpn,person,67885830,Q97125703,2587065759,source for place of birth
+2026-12-24T21:10:36Z,lex,person,Steffen_Hejlskov_Larsen,Q59629673,2587065767,source for date of birth; source for date of death
+2026-12-24T21:10:37Z,ndb,person,12354274X,Q1860966,2587065781,occupation
+2026-12-24T21:10:38Z,bpn,person,67893051,Q18552569,2587065789,source for place of birth; source for place of death
+2026-12-24T21:10:39Z,lex,person,Steffen_Jacobsen,Q9255378,2587065799,source for date of birth; place of birth
+2026-12-24T21:10:40Z,ndb,person,123545501,Q828775,2587065812,source for date of birth; source for place of death; occupation; source for occupation; sibling
+2026-12-24T21:10:41Z,bpn,person,67893969,Q28747126,2587065821,source for date of birth; place of birth
+2026-12-24T21:10:42Z,lex,person,Steffen_Larsen,Q29526362,2587065828,source for date of birth; source for place of birth
+2026-12-24T21:10:43Z,ndb,person,123546915,Q72754,2587065841,source for date of birth; source for date of death; source for place of death; source for occupation; sibling
+2026-12-24T21:10:43Z,bpn,person,67897533,Q1127938,,no change
+2026-12-24T21:10:44Z,lex,person,Steffen_Steffensen,Q94852002,2587065853,source for date of birth; source for date of death
+2026-12-24T21:10:45Z,ndb,person,123547512,Q117434,2587065864,source for date of birth; source for date of death
+2026-12-24T21:10:45Z,bpn,person,67898704,Q332634,,no change
+2026-12-24T21:10:46Z,lex,person,Steffi_Graf,Q11662,2587065874,source for date of birth
+2026-12-24T21:10:47Z,ndb,person,123550181,Q55193214,2587065885,source for date of birth; source for date of death; occupation
+2026-12-24T21:10:48Z,bpn,person,67899743,Q131281614,2587065896,source for date of birth; source for date of death; place of birth; place of death
+2026-12-24T21:10:48Z,lex,person,Stefán_Hörður_Grímsson,Q2338950,,no change
+2026-12-24T21:10:49Z,ndb,person,123551307,Q45214,2587065907,source for date of birth; source for place of birth; source for religion; source for occupation; sibling; source for spouse
+2026-12-24T21:10:50Z,bpn,person,67903213,Q2063440,2587065916,source for place of birth; source for place of death
+2026-12-24T21:10:51Z,lex,person,Stefán_Jóhann_Stefánsson,Q962257,2587065928,source for date of birth; source for date of death
+2026-12-24T21:10:52Z,ndb,person,12355232X,Q16439531,2587065943,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father; source for sibling; sibling; source for child
+2026-12-24T21:10:52Z,bpn,person,67905361,Q24189073,,no change
+2026-12-24T21:10:53Z,lex,person,Stein_Bagger,Q1810367,2587065956,source for date of birth
+2026-12-24T21:10:54Z,ndb,person,123555426,Q79114,2587065970,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T21:10:55Z,bpn,person,67909922,Q3541368,2587065986,source for place of birth; source for place of death
+2026-12-24T21:10:56Z,lex,person,Stein_Mehren,Q621733,2587065999,source for date of birth; source for date of death
+2026-12-24T21:11:51Z,ndb,person,123556562,Q1792731,2587066678,source for date of death; religion
+2026-12-24T21:11:52Z,bpn,person,67913108,Q109997303,,refused by Wikidata: nosuchrevid
+2026-12-24T21:11:53Z,lex,person,Stein_Rokkan,Q319704,2587066702,source for date of birth; source for date of death; source for place of death
+2026-12-24T21:11:54Z,ndb,person,123557372,Q93371,2587066718,source for date of birth; source for date of death; source for place of birth; religion
+2026-12-24T21:11:55Z,bpn,person,67913712,Q20203253,2587066727,source for date of death
+2026-12-24T21:11:56Z,lex,person,Stein_Winge,Q3355004,2587066740,source for date of birth; source for date of death; source for place of birth
+2026-12-24T21:11:57Z,ndb,person,123561485,Q96492,2587066751,source for date of birth; source for date of death; religion; source for occupation
+2026-12-24T21:11:58Z,bpn,person,67915929,Q19802266,2587066767,place of birth; place of death
+2026-12-24T21:11:58Z,lex,person,Steinar_Kvale,Q12002945,,no change
+2026-12-24T21:11:59Z,ndb,person,123564077,Q2544596,2587066777,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T21:12:00Z,bpn,person,67932014,Q26936718,2587066785,source for place of birth; source for place of death
+2026-12-24T21:12:01Z,lex,person,Steinbjørn_B._Jacobsen,Q3358128,2587066796,source for date of birth; source for date of death
+2026-12-24T21:12:02Z,ndb,person,123564816,Q1730979,2587066809,source for date of birth; source for date of death; source for place of birth; place of death (more precise); religion
+2026-12-24T21:12:03Z,bpn,person,67947199,Q2834359,2587066823,place of birth; place of death
+2026-12-24T21:12:03Z,lex,person,Steingrímur_Hermannsson,Q358173,,no change
+2026-12-24T21:12:04Z,ndb,person,123565103,Q113503,2587066838,source for date of birth; source for date of death; source for place of death; religion
+2026-12-24T21:12:05Z,bpn,person,67948372,Q100715305,2587066850,source for place of birth; source for place of death
+2026-12-24T21:12:06Z,lex,person,Steingrímur_Thorsteinsson,Q584402,2587066861,other names; source for date of birth; source for date of death
+2026-12-24T21:12:07Z,ndb,person,123566487,Q29640314,2587066876,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father; source for child
+2026-12-24T21:12:08Z,bpn,person,67954039,Q7192815,2587066889,source for place of birth; source for place of death
+2026-12-24T21:12:08Z,lex,person,Steinn_Steinarr,Q1649254,,no change
+2026-12-24T21:12:09Z,ndb,person,123572770,Q1527732,2587066900,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; child
+2026-12-24T21:12:10Z,bpn,person,67955788,Q20089487,2587066919,source for date of death; source for place of birth; source for place of death
+2026-12-24T21:12:10Z,lex,person,Steinunn_Sigurðardóttir,Q356302,,no change
+2026-12-24T21:12:11Z,ndb,person,123576733,Q69057,2587066930,source for place of death; source for religion; source for occupation
+2026-12-24T21:12:12Z,bpn,person,67967456,Q18385225,2587066945,source for place of birth; source for place of death
+2026-12-24T21:12:13Z,lex,person,Stellan_Mörner,Q6001694,2587066959,source for date of birth; source for date of death; source for place of birth
+2026-12-24T21:12:14Z,ndb,person,123578922,Q1047896,2587066974,religion; source for occupation
+2026-12-24T21:12:15Z,bpn,person,67970145,Q3180716,2587066990,source for place of birth; source for place of death
+2026-12-24T21:12:16Z,lex,person,Stellan_Skarsgård,Q208667,2587067006,other names; source for date of birth; source for place of birth
+2026-12-24T21:12:17Z,ndb,person,123579783,Q454769,2587067019,source for place of death; religion; source for sibling; source for child
+2026-12-24T21:12:19Z,bpn,person,67981850,Q12658,2587067038,source for date of birth; source for place of birth
+2026-12-24T21:12:19Z,lex,person,Sten_Andersson,Q1346478,,no change
+2026-12-24T21:12:19Z,ndb,person,123581478,Q1827660,2587067051,source for date of death; source for occupation
+2026-12-24T21:12:20Z,bpn,person,67981857,Q2346017,2587067061,source for place of death
+2026-12-24T21:12:21Z,lex,person,Sten_Bielke,Q5575631,2587067075,source for place of death
+2026-12-24T21:12:22Z,ndb,person,123589797,Q642071,2587067089,source for occupation
+2026-12-24T21:12:23Z,bpn,person,67988471,Q1606987,2587067099,source for place of death
+2026-12-24T21:12:24Z,lex,person,Sten_Broman,Q1807561,2587067113,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:12:25Z,ndb,person,123590272,Q540693,2587067134,source for occupation
+2026-12-24T21:12:26Z,bpn,person,67995686,Q28146731,2587067146,source for place of birth; source for place of death
+2026-12-24T21:12:27Z,lex,person,Sten_Byriel,Q12337086,2587067160,source for date of birth
+2026-12-24T21:12:28Z,ndb,person,123603323,Q18164893,2587067172,source for occupation
+2026-12-24T21:12:29Z,bpn,person,67998843,Q80956,2587067190,source for place of death
+2026-12-24T21:12:29Z,lex,person,Sten_Carlsson,Q5603416,,no change
+2026-12-24T21:12:30Z,ndb,person,123608759,Q119541,2587067198,source for date of birth; source for date of death; source for place of death; source for occupation; child
+2026-12-24T21:12:31Z,bpn,person,68000441,Q109939233,2587067210,source for date of death; source for place of death
+2026-12-24T21:12:32Z,lex,person,Sten_Ebbesen,Q1256714,2587067226,source for date of birth
+2026-12-24T21:12:33Z,ndb,person,123609372,Q122830,2587067240,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for father
+2026-12-24T21:12:34Z,bpn,person,68006040,Q41266157,2587067256,source for place of birth; source for place of death
+2026-12-24T21:13:31Z,lex,person,Sten_Eriksson_Leijonhufvud,Q6188555,2587068010,other names; place of birth; source for place of death
+2026-12-24T21:13:32Z,ndb,person,123611911,Q61833,2587068021,source for date of death; religion; source for father; source for mother
+2026-12-24T21:13:33Z,bpn,person,68009227,Q2197211,2587068040,source for place of death
+2026-12-24T21:13:34Z,lex,person,Sten_Hegeler,Q5796986,2587068052,source for date of birth; source for date of death
+2026-12-24T21:13:35Z,ndb,person,123612357,Q16846690,2587068064,place of burial; religion; source for sibling; source for spouse
+2026-12-24T21:13:36Z,bpn,person,68016575,Q136933380,2587068079,place of birth; place of death; sex or gender
+2026-12-24T21:13:37Z,lex,person,Sten_Kaalø,Q12337089,2587068094,other names; source for date of birth
+2026-12-24T21:13:38Z,ndb,person,123612799,Q23059946,2587068109,source for place of death; place of burial; religion; occupation; sibling
+2026-12-24T21:13:39Z,bpn,person,68016689,Q2212338,2587068126,source for place of birth; source for place of death
+2026-12-24T21:13:40Z,lex,person,Sten_Konow,Q477514,2587068145,source for date of birth; source for place of birth; source for place of death
+2026-12-24T21:13:41Z,ndb,person,123613280,Q55124181,2587068161,occupation
+2026-12-24T21:13:42Z,bpn,person,68022013,Q18692807,2587068179,source for place of death
+2026-12-24T21:13:43Z,lex,person,Sten_Lykke_Madsen,Q29051762,2587068202,source for date of birth; source for date of death; source for place of birth
+2026-12-24T21:13:44Z,ndb,person,123613760,Q55847471,2587068222,date of death (more precise); place of birth; religion; source for occupation; father
+2026-12-24T21:13:45Z,bpn,person,68022027,Q60239187,2587068244,source for place of birth
+2026-12-24T21:13:47Z,lex,person,Stendhal,Q502,2587068267,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:13:47Z,ndb,person,123614597,Q1419526,2587068280,source for religion; source for occupation
+2026-12-24T21:13:47Z,bpn,person,68024003,Q350662,,no change
+2026-12-24T21:13:47Z,lex,person,Stenkil,Q362163,,no change
+2026-12-24T21:13:48Z,ndb,person,123619122,Q558983,2587068301,source for date of death; religion
+2026-12-24T21:13:48Z,bpn,person,68025211,Q16580735,,no change
+2026-12-24T21:13:49Z,lex,person,Stepan_Bandera,Q157280,2587068319,source for date of birth; source for date of death
+2026-12-24T21:13:50Z,ndb,person,123621089,Q1768281,2587068337,source for date of death; source for place of death; source for religion; source for occupation; sibling
+2026-12-24T21:13:50Z,bpn,person,68027768,Q551963,,no change
+2026-12-24T21:13:51Z,lex,person,Stephan_Andersen,Q299536,2587068352,source for date of birth
+2026-12-24T21:13:52Z,ndb,person,123622085,Q1506001,2587068367,source for place of birth; source for place of death; source for occupation
+2026-12-24T21:13:52Z,bpn,person,68033040,Q22001947,,no change
+2026-12-24T21:13:53Z,lex,person,Stephan_Arndes,Q104068,2587068385,source for date of birth; source for date of death
+2026-12-24T21:13:54Z,ndb,person,12362214X,Q28920156,2587068401,source for religion
+2026-12-24T21:13:55Z,bpn,person,68036277,Q21787618,2587068410,place of birth; source for place of death
+2026-12-24T21:13:55Z,lex,person,Stephan_Born,Q96798,,no change
+2026-12-24T21:13:56Z,ndb,person,123622271,Q1541579,2587068421,date of birth (more precise); date of death (more precise); source for place of birth; source for place of death; father
+2026-12-24T21:13:57Z,bpn,person,68039878,Q1845271,2587068434,source for place of birth
+2026-12-24T21:13:57Z,lex,person,Stephan_Guðmundsson_Stephansson,Q3962674,,no change
+2026-12-24T21:13:58Z,ndb,person,12362259X,Q55126105,2587068448,source for date of birth; source for date of death; religion; source for occupation; occupation
+2026-12-24T21:13:59Z,bpn,person,68055316,Q13134408,2587068466,source for date of birth; source for place of birth; source for place of death
+2026-12-24T21:13:59Z,lex,person,Stephan_Hermlin,Q77744,,no change
+2026-12-24T21:14:00Z,ndb,person,123623987,Q7811648,2587068479,source for date of birth; source for religion
+2026-12-24T21:14:01Z,bpn,person,68056282,Q6217085,2587068490,source for place of birth; source for place of death
+2026-12-24T21:14:02Z,lex,person,Stephan_Hurwitz,Q12337153,2587068500,source for date of birth; source for date of death
+2026-12-24T21:14:03Z,ndb,person,123624878,Q1696266,2587068512,source for place of birth; source for place of death; place of burial; source for occupation; source for child
+2026-12-24T21:14:04Z,bpn,person,68058196,Q2092303,2587068528,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:14:05Z,lex,person,Stephan_Klotz,Q5914689,2587068540,other names; source for place of death
+2026-12-24T21:14:06Z,ndb,person,123624940,Q1986817,2587068552,religion
+2026-12-24T21:14:07Z,bpn,person,68068980,Q29560232,2587068564,source for place of birth
+2026-12-24T21:14:08Z,lex,person,Stephan_Ladislaus_Endlicher,Q78605,2587068580,source for date of birth; source for date of death
+2026-12-24T21:14:09Z,ndb,person,123625505,Q983340,2587068590,source for occupation
+2026-12-24T21:14:10Z,bpn,person,68073318,Q109482497,2587068599,source for date of birth; source for date of death; place of birth
+2026-12-24T21:14:11Z,lex,person,Stephan_Lochner,Q290812,2587068612,source for date of death; source for place of death
+2026-12-24T21:14:12Z,ndb,person,123627591,Q55126192,2587068618,source for date of birth; source for date of death; religion; source for occupation
+2026-12-24T21:15:09Z,bpn,person,68079076,Q55678342,2587069292,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:15:09Z,lex,person,Stephan_Nyeland,Q12337157,2587069300,source for date of birth; source for date of death
+2026-12-24T21:15:11Z,ndb,person,123631041,Q108635,2587069309,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-24T21:15:11Z,bpn,person,68080838,Q2444389,,no change
+2026-12-24T21:15:12Z,lex,person,Stephan_Sinding,Q1337281,2587069321,source for date of birth; source for date of death
+2026-12-24T21:15:13Z,ndb,person,123633982,Q507984,2587069329,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T21:15:14Z,bpn,person,68081174,Q15906824,2587069340,source for place of birth; source for place of death
+2026-12-24T21:15:15Z,lex,person,Stephanie_Lose,Q20484845,2587069346,source for date of birth; source for place of birth
+2026-12-24T21:15:16Z,ndb,person,123634202,Q62607,2587069355,source for date of birth; source for date of death; place of death (more precise); religion; source for occupation; sibling
+2026-12-24T21:15:16Z,bpn,person,68081486,Q124370685,2587069363,source for date of death
+2026-12-24T21:15:18Z,lex,person,Stephanus_Johannis_Stephanius,Q440702,2587069371,other names; source for place of birth
+2026-12-24T21:15:18Z,ndb,person,123634660,Q55126056,2587069377,source for date of birth; source for date of death; source for religion; occupation
+2026-12-24T21:15:20Z,bpn,person,68084612,Q113559660,2587069392,source for place of birth; source for place of death
+2026-12-24T21:15:21Z,lex,person,Stephen_A._Douglas,Q433174,2587069402,source for date of birth; source for date of death
+2026-12-24T21:15:21Z,ndb,person,123635233,Q325735,,no change
+2026-12-24T21:15:22Z,bpn,person,68085029,Q21553341,2587069411,place of death
+2026-12-24T21:15:23Z,lex,person,Stephen_Adolphe_Wurm,Q577978,2587069420,source for date of birth; source for date of death
+2026-12-24T21:15:24Z,ndb,person,12363976X,Q61927,2587069429,source for date of birth; source for date of death; occupation; spouse
+2026-12-24T21:15:25Z,bpn,person,68085193,Q2152821,2587069437,source for place of birth
+2026-12-24T21:15:26Z,lex,person,Stephen_Barclay,Q260546,2587069449,other names; source for date of birth
+2026-12-24T21:15:27Z,ndb,person,123640849,Q1445645,2587069460,source for occupation
+2026-12-24T21:15:28Z,bpn,person,68089881,Q41332095,2587069471,source for place of death
+2026-12-24T21:15:29Z,lex,person,Stephen_C._Foster,Q305202,2587069484,source for date of birth; source for date of death
+2026-12-24T21:15:30Z,ndb,person,123642477,Q116898,2587069494,source for date of birth; occupation
+2026-12-24T21:15:31Z,bpn,person,68092279,Q117732,2587069505,source for place of death
+2026-12-24T21:15:31Z,lex,person,Stephen_Cleobury,Q3973172,,no change
+2026-12-24T21:15:32Z,ndb,person,123643783,Q55125080,2587069516,source for date of birth; source for occupation
+2026-12-24T21:15:33Z,bpn,person,68099194,Q20857369,2587069528,place of birth; place of death
+2026-12-24T21:15:34Z,lex,person,Stephen_Crane,Q206534,2587069539,source for date of birth; source for date of death
+2026-12-24T21:15:35Z,ndb,person,12364500X,Q117497,2587069546,source for date of birth; source for date of death; source for place of death; source for spouse
+2026-12-24T21:15:35Z,bpn,person,68106087,Q19059715,,no change
+2026-12-24T21:15:36Z,lex,person,Stephen_E._Moorbath,Q23771174,2587069555,source for date of birth; source for date of death
+2026-12-24T21:15:36Z,ndb,person,123648394,Q1696821,,no change
+2026-12-24T21:15:37Z,bpn,person,68123739,Q3183586,2587069572,source for date of birth; source for date of death
+2026-12-24T21:15:37Z,lex,person,Stephen_Frears,Q55258,,no change
+2026-12-24T21:15:38Z,ndb,person,123649374,Q55126194,2587069580,source for date of birth; source for date of death; religion; source for occupation
+2026-12-24T21:15:38Z,bpn,person,68124741,Q50759327,,no change
+2026-12-24T21:15:39Z,lex,person,Stephen_Gray,Q315197,2587069589,source for place of death
+2026-12-24T21:15:40Z,ndb,person,123658144,Q593624,2587069603,religion; source for occupation
+2026-12-24T21:15:40Z,bpn,person,68125060,Q2857017,,no change
+2026-12-24T21:15:40Z,lex,person,Stephen_Greenblatt,Q639065,,no change
+2026-12-24T21:15:41Z,ndb,person,123658292,Q568255,2587069614,source for date of death; source for place of death; source for occupation
+2026-12-24T21:15:42Z,bpn,person,68125072,Q27863873,2587069626,place of birth
+2026-12-24T21:15:43Z,lex,person,Stephen_Hales,Q312017,2587069637,source for date of death; source for place of birth; source for place of death
+2026-12-24T21:15:44Z,ndb,person,123659582,Q55193402,2587069646,source for date of birth; source for date of death; source for occupation
+2026-12-24T21:15:45Z,bpn,person,68131374,Q2416994,2587069658,source for place of death
+2026-12-24T21:15:46Z,lex,person,Stephen_Harper,Q206,2587069671,source for date of birth
+2026-12-24T21:15:47Z,ndb,person,123660882,Q1677535,2587069683,source for date of birth; source for date of death; source for occupation; source for father
+2026-12-24T21:15:48Z,bpn,person,68132801,Q62887534,2587069697,place of birth; place of death
+2026-12-24T21:15:50Z,lex,person,Stephen_Hawking,Q17714,2587069721,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:45:03Z,ndb,person,123662427,Q1696799,2587079910,source for date of birth; source for place of birth; source for place of death; source for religion; occupation
+2026-12-24T21:45:04Z,bpn,person,68136443,Q21344647,2587079916,source for place of birth
+2026-12-24T21:45:05Z,lex,person,Stephen_Hendry,Q295201,2587079928,source for date of birth
+2026-12-24T21:45:06Z,ndb,person,123666368,Q763165,2587079939,source for date of birth; source for date of death; source for place of death; religion; child
+2026-12-24T21:45:06Z,bpn,person,68145775,Q2802589,,no change
+2026-12-24T21:45:07Z,lex,person,Stephen_Jay_Gould,Q180619,2587079956,source for date of birth; source for date of death
+2026-12-24T21:45:08Z,ndb,person,123668174,Q89067,2587079973,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; child
+2026-12-24T21:45:08Z,bpn,person,68162434,Q61102525,,no change
+2026-12-24T21:45:10Z,lex,person,Stephen_King,Q39829,2587079990,source for date of birth
+2026-12-24T21:45:10Z,ndb,person,1236700643,Q139004935,2587080005,date of birth (more precise); date of death (more precise); place of birth; religion; source for occupation
+2026-12-24T21:45:10Z,bpn,person,68168104,Q27955907,,no change
+2026-12-24T21:45:11Z,lex,person,Stephen_Miller,Q27996060,2587080020,source for date of birth; source for place of birth
+2026-12-24T21:45:12Z,ndb,person,123672678,Q41337007,2587080037,source for occupation
+2026-12-24T21:45:13Z,bpn,person,68174212,Q113532406,2587080054,source for date of birth; date of death (more precise)
+2026-12-24T21:45:14Z,lex,person,Stephen_Milling,Q4992421,2587080073,source for date of birth
+2026-12-24T21:45:15Z,ndb,person,123675030,Q1370193,2587080089,source for religion; source for occupation; occupation
+2026-12-24T21:45:16Z,bpn,person,68182643,Q2405449,2587080109,source for place of death
+2026-12-24T21:45:16Z,lex,person,Stephen_Neill,Q7610088,,no change
+2026-12-24T21:45:17Z,ndb,person,123676770,Q319960,2587080125,source for date of death; source for religion; source for occupation
+2026-12-24T21:45:18Z,bpn,person,68192986,Q372503,2587080143,source for place of death
+2026-12-24T21:45:19Z,lex,person,Stephen_R._Covey,Q313482,2587080162,source for date of birth
+2026-12-24T21:45:20Z,ndb,person,123676797,Q1423478,2587080176,source for date of death; source for religion; source for occupation
+2026-12-24T21:45:20Z,bpn,person,68193314,Q11029222,,no change
+2026-12-24T21:45:21Z,lex,person,Stephen_Smale,Q315394,2587080189,source for date of birth
+2026-12-24T21:45:22Z,ndb,person,123676959,Q1539262,2587080200,source for date of birth; source for date of death; source for place of death; source for religion; source for occupation
+2026-12-24T21:45:23Z,bpn,person,68193785,Q127056942,2587080214,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:45:24Z,lex,person,Stephen_Spender,Q448764,2587080228,source for date of birth; source for date of death
+2026-12-24T21:45:25Z,ndb,person,123676983,Q1234209,2587080241,source for date of death; source for religion; source for occupation
+2026-12-24T21:45:26Z,bpn,person,68194525,Q2647672,2587080253,place of birth; source for place of death
+2026-12-24T21:45:27Z,lex,person,Stephen_Stills,Q354496,2587080265,source for date of birth; source for place of birth
+2026-12-24T21:45:28Z,ndb,person,123677408,Q55193551,2587080278,religion
+2026-12-24T21:45:29Z,bpn,person,68200313,Q3701752,2587080295,source for place of death
+2026-12-24T21:45:30Z,lex,person,Stephen_Toulmin,Q472676,2587080310,source for date of birth; source for date of death
+2026-12-24T21:45:31Z,ndb,person,123677572,Q693907,2587080322,religion
+2026-12-24T21:45:32Z,bpn,person,68202419,Q23903063,2587080335,date of birth; place of birth
+2026-12-24T21:45:33Z,lex,person,Stephenie_Meyer,Q160219,2587080349,source for date of birth
+2026-12-24T21:45:34Z,ndb,person,123678501,Q101670,2587080357,religion; source for occupation
+2026-12-24T21:45:35Z,bpn,person,68202723,Q20031754,2587080371,date of birth (more precise); place of birth; place of death
+2026-12-24T21:45:36Z,lex,person,Steve_Bannon,Q16146870,2587080385,source for date of birth
+2026-12-24T21:45:37Z,ndb,person,123679117,Q2039358,2587080398,source for date of birth; source for place of death; source for father; source for mother; source for sibling; source for spouse; source for child
+2026-12-24T21:45:37Z,bpn,person,68203706,Q15058356,,no change
+2026-12-24T21:45:38Z,lex,person,Steve_Biko,Q214473,2587080411,source for date of birth; source for date of death
+2026-12-24T21:45:39Z,ndb,person,123679486,Q55126168,2587080423,occupation
+2026-12-24T21:45:40Z,bpn,person,68209664,Q23037984,2587080436,place of birth; place of death
+2026-12-24T21:45:42Z,lex,person,Steve_Buscemi,Q104061,2587080453,source for date of birth
+2026-12-24T21:45:42Z,ndb,person,123687772,Q1505745,2587080463,source for place of birth; source for place of death; place of burial; religion; occupation
+2026-12-24T21:45:42Z,bpn,person,68213321,Q18002274,,no change
+2026-12-24T21:45:43Z,lex,person,Steve_Davis,Q310450,2587080475,source for date of birth
+2026-12-24T21:45:44Z,ndb,person,123689473,Q95253,2587080481,religion
+2026-12-24T21:45:45Z,bpn,person,68221427,Q136366739,2587080495,place of birth; place of death; sex or gender
+2026-12-24T21:46:40Z,lex,person,Steve_Jobs,Q19837,2587081188,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:46:40Z,ndb,person,123696313,Q26206452,2587081198,source for date of death; place of burial; religion; source for father; source for sibling
+2026-12-24T21:46:41Z,bpn,person,68223645,Q2482357,2587081211,place of death
+2026-12-24T21:46:41Z,lex,person,Steve_Martin,Q16473,,no change
+2026-12-24T21:46:42Z,ndb,person,123696321,Q55846816,2587081222,religion; source for sibling; child
+2026-12-24T21:46:43Z,bpn,person,68224277,Q43128546,2587081231,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:46:45Z,lex,person,Steve_McQueen,Q159347,2587081241,other names; source for date of birth; source for date of death
+2026-12-24T21:46:45Z,ndb,person,1237061342,Q139001672,2587081246,date of birth (more precise); date of death (more precise); place of death; religion; source for occupation
+2026-12-24T21:46:46Z,bpn,person,68226070,Q2577662,2587081258,place of birth; place of death
+2026-12-24T21:46:46Z,lex,person,Steve_Miller,Q2010571,,no change
+2026-12-24T21:46:47Z,ndb,person,123707129,Q55125403,2587081267,source for date of birth; source for date of death; religion
+2026-12-24T21:46:48Z,bpn,person,68228124,Q21553343,2587081276,source for place of birth
+2026-12-24T21:46:48Z,lex,person,Steve_Reich,Q262791,,no change
+2026-12-24T21:46:49Z,ndb,person,123709660,Q1587753,2587081289,source for date of death; source for religion; occupation; source for sibling
+2026-12-24T21:46:50Z,bpn,person,68233247,Q133588317,2587081300,source for date of birth; place of birth; place of death
+2026-12-24T21:46:52Z,lex,person,Steve_Winwood,Q314397,2587081313,source for date of birth
+2026-12-24T21:46:52Z,ndb,person,123711673,Q55126786,2587081321,occupation
+2026-12-24T21:46:53Z,bpn,person,68238029,Q15879234,2587081334,source for place of birth; source for place of death
+2026-12-24T21:46:54Z,lex,person,Steven_Berkoff,Q529849,2587081341,other names; source for date of birth
+2026-12-24T21:46:55Z,ndb,person,12371348X,Q700798,2587081350,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation
+2026-12-24T21:46:56Z,bpn,person,68238966,Q1386589,2587081360,source for place of birth; source for place of death
+2026-12-24T21:46:57Z,lex,person,Steven_Chu,Q172466,2587081372,source for date of birth
+2026-12-24T21:46:58Z,ndb,person,123716055,Q547389,2587081386,source for date of death; source for place of death; religion; source for occupation; occupation
+2026-12-24T21:46:59Z,bpn,person,68244996,Q1817540,2587081396,place of death
+2026-12-24T21:47:01Z,lex,person,Steven_Gerrard,Q459830,2587081410,other names; source for date of birth
+2026-12-24T21:47:01Z,ndb,person,123723515,Q121768,2587081419,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T21:47:01Z,bpn,person,68247183,Q505646,,no change
+2026-12-24T21:47:02Z,lex,person,Steven_M._Lukes,Q2094482,2587081427,other names; source for date of birth
+2026-12-24T21:47:03Z,ndb,person,12372404X,Q1553968,2587081438,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T21:47:04Z,bpn,person,68255540,Q106364332,2587081447,source for date of birth; source for date of death; source for place of birth
+2026-12-24T21:47:04Z,lex,person,Steven_Seagal,Q82110,,no change
+2026-12-24T21:47:05Z,ndb,person,123726832,Q109609,2587081459,source for date of birth; source for place of birth; source for place of death; source for religion; source for father; source for child
+2026-12-24T21:47:06Z,bpn,person,68258763,Q1605823,2587081468,source for place of birth; source for place of death
+2026-12-24T21:47:06Z,lex,person,Steven_Soderbergh,Q103917,,no change
+2026-12-24T21:47:07Z,ndb,person,123729165,Q817661,2587081478,religion
+2026-12-24T21:47:09Z,bpn,person,68280212,Q32957,2587081488,place of burial
+2026-12-24T21:47:10Z,lex,person,Steven_Spielberg,Q8877,2587081503,source for date of birth
+2026-12-24T21:47:11Z,ndb,person,123730872,Q589090,2587081510,source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T21:47:11Z,bpn,person,68284728,Q19802057,2587081520,source for place of birth; source for place of death
+2026-12-24T21:47:13Z,lex,person,Steven_Weinberg,Q179282,2587081532,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:47:14Z,ndb,person,12373181X,Q216242,2587081542,source for date of birth; source for date of death; place of burial; source for religion; occupation; source for father; source for sibling; source for child; child
+2026-12-24T21:47:14Z,bpn,person,68285227,Q20031829,2587081550,source for date of death; source for place of death
+2026-12-24T21:47:14Z,lex,person,Stian_Herlofsen_Finne-Grønn,Q7616131,,no change
+2026-12-24T21:47:15Z,ndb,person,123737125,Q3940013,2587081566,source for occupation
+2026-12-24T21:47:16Z,bpn,person,68295531,Q13134468,2587081582,place of birth; place of death
+2026-12-24T21:47:18Z,lex,person,Stieg_Larsson,Q186317,2587081599,other names
+2026-12-24T21:47:18Z,ndb,person,123738652,Q121401,2587081614,source for date of birth; source for date of death; source for religion; occupation; child
+2026-12-24T21:47:19Z,bpn,person,68299403,Q2452946,2587081631,source for date of death
+2026-12-24T21:47:20Z,lex,person,Stieg_Trenter,Q457555,2587081644,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-24T21:47:21Z,ndb,person,123742323,Q1991774,2587081659,religion; source for occupation
+2026-12-24T21:48:17Z,bpn,person,68303083,Q90240936,,no change
+2026-12-24T21:48:17Z,lex,person,Stig_Andur_Pedersen,Q85806482,2587082205,date of birth (more precise); source for date of death
+2026-12-24T21:48:18Z,ndb,person,123746191,Q1578365,2587082220,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T21:48:18Z,bpn,person,68308503,Q117352745,,no change
+2026-12-24T21:48:19Z,lex,person,Stig_Blomberg,Q2458287,2587082235,source for date of birth; source for date of death
+2026-12-24T21:48:20Z,ndb,person,123749352,Q15222813,2587082244,source for date of birth; source for date of death; religion; source for occupation; father
+2026-12-24T21:48:21Z,bpn,person,68312534,Q164425,2587082255,source for place of birth; source for place of death
+2026-12-24T21:48:21Z,lex,person,Stig_Borglind,Q5582547,,no change
+2026-12-24T21:48:22Z,ndb,person,123757630,Q1707613,2587082268,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for sibling; source for child
+2026-12-24T21:48:23Z,bpn,person,68314265,Q3211051,2587082283,source for date of birth; source for date of death; source for place of birth; place of death
+2026-12-24T21:48:24Z,lex,person,Stig_Brøgger,Q12337204,2587082297,source for date of birth
+2026-12-24T21:48:24Z,ndb,person,123757703,Q467123,,no change
+2026-12-24T21:48:25Z,bpn,person,68322684,Q41304191,2587082313,source for place of birth; place of death
+2026-12-24T21:48:26Z,lex,person,Stig_Claesson,Q249792,2587082329,source for date of birth; source for date of death
+2026-12-24T21:48:27Z,ndb,person,123759579,Q1405413,2587082341,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-24T21:48:28Z,bpn,person,68326810,Q83287133,2587082354,source for date of birth; source for place of birth; source for place of death
+2026-12-24T21:48:28Z,lex,person,Stig_Dagerman,Q442535,,no change
+2026-12-24T21:48:29Z,ndb,person,123761964,Q277279,2587082371,source for date of death; source for place of death; source for occupation; source for child
+2026-12-24T21:48:29Z,bpn,person,68327532,Q13136471,,no change
+2026-12-24T21:48:30Z,lex,person,Stig_Dalager,Q4154131,2587082387,source for date of birth
+2026-12-24T21:48:31Z,ndb,person,123768101,Q107911,2587082401,occupation
+2026-12-24T21:48:32Z,bpn,person,68327970,Q110083097,2587082420,source for place of birth; source for place of death
+2026-12-24T21:48:33Z,lex,person,Stig_Ekkert,Q98223997,2587082430,source for date of birth
+2026-12-24T21:48:34Z,ndb,person,123768705,Q1692940,2587082439,source for date of death; source for place of birth; source for place of death; source for occupation; occupation; sibling; child
+2026-12-24T21:48:35Z,bpn,person,68329433,Q18225868,2587082448,source for place of birth; source for place of death
+2026-12-24T21:48:36Z,lex,person,Stig_Fogh_Andersen,Q7616438,2587082456,other names; source for date of birth
+2026-12-24T21:48:37Z,ndb,person,123777151,Q1079572,2587082466,source for date of birth; source for date of death; religion; source for occupation; child
+2026-12-24T21:48:38Z,bpn,person,68330039,Q110083042,2587082477,place of birth; place of death; sex or gender
+2026-12-24T21:48:39Z,lex,person,Stig_Guldberg,Q871881,2587082485,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:48:40Z,ndb,person,123778247,Q823213,2587082493,source for date of birth; source for place of death; source for occupation; child
+2026-12-24T21:48:41Z,bpn,person,68332577,Q30167104,2587082502,source for place of birth; source for place of death
+2026-12-24T21:48:42Z,lex,person,Stig_Hoffmeyer,Q12337210,2587082511,source for date of birth; source for date of death
+2026-12-24T21:48:43Z,ndb,person,123778468,Q2060508,2587082525,source for date of death; religion; source for occupation; source for father; source for child; child
+2026-12-24T21:48:44Z,bpn,person,68334212,Q28956525,2587082534,place of birth; place of death
+2026-12-24T21:48:45Z,lex,person,Stig_Iuul,Q12337214,2587082543,source for date of birth; source for date of death
+2026-12-24T21:48:46Z,ndb,person,123779952,Q456174,2587082554,religion
+2026-12-24T21:48:47Z,bpn,person,68337033,Q69883610,2587082563,source for date of birth; source for place of death
+2026-12-24T21:48:48Z,lex,person,Stig_Kreutzfeldt,Q12337213,2587082569,source for date of birth
+2026-12-24T21:48:49Z,ndb,person,123782147,Q12365240,2587082584,occupation
+2026-12-24T21:48:49Z,bpn,person,68345544,Q81311800,,no change
+2026-12-24T21:48:49Z,lex,person,Stig_L._Andersson,Q7616441,,no change
+2026-12-24T21:48:50Z,ndb,person,123791111,Q23583137,2587082596,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T21:48:51Z,bpn,person,68348655,Q46712965,2587082607,source for place of birth; source for place of death
+2026-12-24T21:48:51Z,lex,person,Stig_Larsson,Q913028,,no change
+2026-12-24T21:48:52Z,ndb,person,123791715,Q567031,2587082617,source for date of birth; source for date of death; religion; source for occupation; child
+2026-12-24T21:48:53Z,bpn,person,68358669,Q130220706,2587082627,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:48:54Z,lex,person,Stig_Lindberg,Q353605,2587082639,source for date of birth
+2026-12-24T21:48:55Z,ndb,person,123797411,Q319623,2587082646,source for occupation
+2026-12-24T21:48:56Z,bpn,person,68359349,Q981558,2587082656,source for place of birth
+2026-12-24T21:48:57Z,lex,person,Stig_Lommer,Q5962765,2587082667,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:49:07Z,ndb,person,123798345,Q79113,2587082750,source for date of birth; source for date of death; source for place of death; source for occupation; father
+2026-12-24T21:49:07Z,bpn,person,68361248,Q15909916,2587082756,source for date of birth; place of burial
+2026-12-24T21:49:09Z,lex,person,Stig_Møller,Q12337215,2587082768,source for date of birth; source for date of death
+2026-12-24T21:49:10Z,ndb,person,123798566,Q353832,2587082775,source for place of death; religion
+2026-12-24T21:49:11Z,bpn,person,68370922,Q107363577,2587082785,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T21:49:12Z,lex,person,Stig_Rossen,Q2349375,2587082793,source for date of birth
+2026-12-24T21:49:12Z,ndb,person,123801516,Q1798048,2587082803,source for place of birth; source for place of death; religion
+2026-12-24T21:49:12Z,bpn,person,68374091,Q43263734,,no change
+2026-12-24T21:49:14Z,lex,person,Stig_Strömholm,Q446338,2587082812,source for date of birth
+2026-12-24T21:49:14Z,ndb,person,123806771,Q1707503,2587082819,source for occupation; occupation
+2026-12-24T21:49:14Z,bpn,person,68374872,Q18576859,,no change
+2026-12-24T21:49:16Z,lex,person,Stig_Thorsboe,Q12337221,2587082833,source for date of birth; source for date of death
+2026-12-24T21:49:16Z,ndb,person,12381054X,Q1992309,2587082843,source for date of death; source for occupation
+2026-12-24T21:49:16Z,bpn,person,68378246,Q110082342,,no change
+2026-12-24T21:49:17Z,lex,person,Stig_Veibel,Q109833609,2587082854,source for date of birth; source for date of death
+2026-12-24T21:49:17Z,ndb,person,123817668,Q1079670,,no change
+2026-12-24T21:49:18Z,bpn,person,68389964,Q24681913,2587082867,source for place of birth; place of death
+2026-12-24T21:49:18Z,lex,person,Stig_Wennerström,Q1389049,,no change
+2026-12-24T21:49:18Z,ndb,person,123826101,Q24192518,,no change
+2026-12-24T21:49:19Z,bpn,person,68396990,Q22338398,2587082875,source for place of birth; source for place of death
+2026-12-24T21:49:19Z,lex,person,Stig_Westerberg,Q1994924,,no change
+2026-12-24T21:49:21Z,ndb,person,123827051,Q55130978,2587082888,source for date of birth; source for date of death; occupation
+2026-12-24T21:49:22Z,bpn,person,68398939,Q24188968,2587082899,source for place of birth
+2026-12-24T21:49:23Z,lex,person,Stig_Ørskov,Q12337228,2587082911,source for date of birth; place of birth
+2026-12-24T21:49:23Z,ndb,person,123828171,Q1039295,2587082923,source for date of birth; source for date of death; source for place of birth; source for father; sibling
+2026-12-24T21:49:25Z,bpn,person,68399106,Q1878039,2587082936,source for place of birth; place of death
+2026-12-24T21:49:26Z,lex,person,Stina_Ekblad,Q4129949,2587082952,source for date of birth
+2026-12-24T21:49:27Z,ndb,person,123829631,Q55127169,2587082966,source for occupation
+2026-12-24T21:49:27Z,bpn,person,68399320,Q2544486,2587082978,source for place of death
+2026-12-24T21:49:28Z,lex,person,Stine_Askov,Q67625031,2587082993,source for date of birth; source for place of birth
+2026-12-24T21:49:30Z,ndb,person,123831695,Q1591029,2587083010,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation; source for father; source for child
+2026-12-24T21:49:31Z,bpn,person,68408773,Q110083279,2587083025,sex or gender
+2026-12-24T21:49:32Z,lex,person,Stine_Ballisager_Pedersen,Q33083334,2587083038,source for date of birth
+2026-12-24T21:49:33Z,ndb,person,123834252,Q1692982,2587083052,source for occupation
+2026-12-24T21:49:34Z,bpn,person,68409593,Q22668960,2587083067,source for place of birth; source for place of death
+2026-12-24T21:49:34Z,lex,person,Stine_Bosse,Q5495887,2587083081,source for date of birth; source for place of birth
+2026-12-24T21:49:35Z,ndb,person,123841844,Q1423270,2587083094,source for date of death; source for occupation
+2026-12-24T21:49:36Z,bpn,person,68416897,Q57151214,2587083103,source for date of birth
+2026-12-24T21:49:37Z,lex,person,Stine_Eiberg_Jørgensen,Q85951656,2587083113,source for date of birth (existing reference completed); source for place of birth (existing reference completed)
+2026-12-24T21:49:39Z,ndb,person,123844207,Q85287,2587083122,source for date of birth; source for date of death; source for place of death; religion
+2026-12-24T21:49:40Z,bpn,person,68419638,Q2571061,2587083131,source for place of birth; source for place of death
+2026-12-24T21:49:41Z,lex,person,Stine_Larsen,Q21286555,2587083138,LEX ID Stine_Larsen deprecated (now LEX Stine_Sandbech); LEX ID Stine_Sandbech; source for date of birth
+2026-12-24T21:49:42Z,ndb,person,123847737,Q114053,2587083151,source for occupation
+2026-12-24T21:49:43Z,bpn,person,68421252,Q2003950,2587083164,source for date of death; source for place of birth; source for place of death
+2026-12-24T21:49:44Z,lex,person,Stine_Pilgaard,Q16065190,2587083173,source for date of birth; source for place of birth
+2026-12-24T21:49:45Z,ndb,person,123851491,Q125112,2587083184,source for date of birth; source for date of death; source for place of birth; religion
+2026-12-24T21:49:45Z,bpn,person,68424972,Q19973183,,no change
+2026-12-24T21:49:45Z,lex,person,Stine_Schrøder_Jensen,Q37491481,,no change
+2026-12-24T21:49:46Z,ndb,person,123854504,Q15857435,2587083192,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T21:49:47Z,bpn,person,68429002,Q2221120,2587083206,source for place of birth; source for place of death
