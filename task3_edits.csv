@@ -162099,3 +162099,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-24T05:48:40Z,ndb,person,11906555X,Q1039440,2586645347,source for occupation
 2026-12-24T05:48:41Z,oebl,person,V/Vondracek_Rudolf_1881_1938,Q22582953,2586645353,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
 2026-12-24T05:48:41Z,bpn,person,54602558,Q66829078,,no change
+2026-12-24T05:49:52Z,lex,person,Oscar_Ivar_Levertin,Q668328,2586645899,source for date of birth; source for date of death; source for place of death
+2026-12-24T05:49:52Z,ndb,person,119065681,Q73366,2586645907,source for date of birth; source for occupation
+2026-12-24T05:49:54Z,oebl,person,V/Vondrak_Vaclav_1859_1925,Q2981001,2586645913,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:49:54Z,bpn,person,54605455,Q122936021,2586645923,source for date of birth; source for date of death
+2026-12-24T05:49:55Z,lex,person,Oscar_Jacobsen,Q131607620,2586645930,source for date of birth (existing reference completed); source for date of death (existing reference completed)
+2026-12-24T05:49:56Z,ndb,person,119065932,Q93401,2586645937,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T05:49:57Z,oebl,person,V/Vonwiller_Emil_1825_1902,Q101047777,2586645942,source for date of birth; source for date of death; source for place of birth; place of death; source for occupation; source for father
+2026-12-24T05:49:58Z,bpn,person,54607262,Q2275893,2586645953,source for place of birth; source for place of death
+2026-12-24T05:49:59Z,lex,person,Oscar_Lewis,Q1381703,2586645961,source for date of birth; source for date of death
+2026-12-24T05:50:00Z,ndb,person,119066327,Q321679,2586645971,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T05:50:01Z,oebl,person,V/Vonwiller_Heinrich_1854_1913,Q101047749,2586645979,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:50:02Z,bpn,person,54607893,Q2684406,2586645986,source for place of birth
+2026-12-24T05:50:03Z,lex,person,Oscar_Luigi_Scalfaro,Q1228,2586645990,source for date of birth; source for date of death
+2026-12-24T05:50:04Z,ndb,person,11906667X,Q120355,2586646002,source for date of birth; source for date of death; source for place of birth; father
+2026-12-24T05:50:05Z,oebl,person,V/Vonwiller_Nikolaus_1783_1854,Q101047654,2586646008,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for child
+2026-12-24T05:50:05Z,bpn,person,54609474,Q12156468,,no change
+2026-12-24T05:50:06Z,lex,person,Oscar_Matthiesen,Q12330487,2586646014,source for date of death; source for place of death
+2026-12-24T05:50:07Z,ndb,person,119066874,Q65313,2586646019,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-24T05:50:08Z,oebl,person,V/Vorbuchner_Johann-Paul_1782_1853,Q101063568,2586646026,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:50:09Z,bpn,person,54613387,Q2364762,2586646034,source for place of birth; source for place of death
+2026-12-24T05:50:09Z,lex,person,Oscar_Minkowski,Q76681,,no change
+2026-12-24T05:50:11Z,ndb,person,119066882,Q77099,2586646045,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T05:50:11Z,oebl,person,V/Vorel_Jan_1869_1925,Q97142596,2586646052,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:50:11Z,bpn,person,54619692,Q28064112,,no change
+2026-12-24T05:50:13Z,lex,person,Oscar_Montelius,Q312397,2586646062,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:50:13Z,ndb,person,119066947,Q2591950,2586646070,source for place of birth; religion; source for occupation; occupation; source for father
+2026-12-24T05:50:14Z,oebl,person,V/Vorlicek_Frantisek-Ladislav_1828_1865,Q56650136,2586646085,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:50:15Z,bpn,person,54620561,Q27050354,2586646093,source for place of birth; source for place of death
+2026-12-24T05:50:17Z,lex,person,Oscar_Niemeyer,Q134165,2586646105,other names; source for date of birth; source for date of death
+2026-12-24T05:50:18Z,ndb,person,119066955,Q454842,2586646117,source for date of death; religion
+2026-12-24T05:50:18Z,oebl,person,V/Vorobkevyc_Isidor-Ivanovyc_1836_1903,Q695400,2586646130,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:50:19Z,bpn,person,54623420,Q27661512,2586646141,place of death
+2026-12-24T05:50:20Z,lex,person,Oscar_Parland,Q459710,2586646153,source for date of birth; source for date of death
+2026-12-24T05:50:21Z,ndb,person,119066963,Q2591849,2586646163,source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T05:50:22Z,oebl,person,V/Vorovka_Karel_1842_1914,Q89094672,2586646175,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:50:23Z,bpn,person,54626630,Q5572100,2586646192,source for place of birth
+2026-12-24T05:50:24Z,lex,person,Oscar_Patric_Sturzen-Becker,Q4993043,2586646206,other names
+2026-12-24T05:50:25Z,ndb,person,119067099,Q142309,2586646215,source for place of death
+2026-12-24T05:50:26Z,oebl,person,V/Vorovka_Karel_1879_1929,Q12028594,2586646227,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T05:50:27Z,bpn,person,54630948,Q56036033,2586646237,source for date of birth; source for place of birth
+2026-12-24T05:50:29Z,lex,person,Oscar_Peterson,Q105349,2586646251,source for date of birth; source for date of death
+2026-12-24T05:50:29Z,ndb,person,119067145,Q106108,2586646258,source for date of birth; source for place of death; religion; source for occupation
+2026-12-24T05:50:30Z,oebl,person,V/Vosmik_Cenek_1860_1944,Q11171350,2586646270,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:50:31Z,bpn,person,54639279,Q113988990,2586646280,date of baptism; source for place of death
+2026-12-24T05:50:33Z,lex,person,Oscar_Pettiford,Q497183,2586646294,source for date of birth; source for date of death; source for place of death
+2026-12-24T05:50:33Z,ndb,person,119067218,Q1331894,2586646298,source for date of birth; religion; occupation
+2026-12-24T05:50:35Z,oebl,person,V/Vosnjak_Josip_1834_1911,Q5242758,2586646310,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T05:50:35Z,bpn,person,54640090,Q13476278,2586646314,place of death
+2026-12-24T05:50:37Z,lex,person,Oscar_Romero,Q293455,2586646324,LEX ID Oscar_Romero deprecated (now LEX Óscar_Romero); LEX ID Óscar_Romero; source for date of birth; source for date of death; source for place of death
+2026-12-24T05:50:37Z,ndb,person,119067277,Q67064,2586646330,source for date of birth; source for date of death; source for place of birth; occupation; source for occupation; source for father
+2026-12-24T05:51:33Z,oebl,person,V/Vosnjak_Mihael_1837_1920,Q21198016,2586646781,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:51:34Z,bpn,person,54641632,Q1984647,2586646791,source for place of birth
+2026-12-24T05:51:36Z,lex,person,Oscar_Roty,Q2621732,2586646802,source for date of birth
+2026-12-24T05:51:36Z,ndb,person,119067323,Q110036,2586646813,source for date of birth; source for date of death; religion; source for occupation
+2026-12-24T05:51:37Z,oebl,person,V/Voss_Wilhelm-August_1849_1895,Q21611900,2586646817,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:51:38Z,bpn,person,54641810,Q113165398,2586646826,place of birth; place of death
+2026-12-24T05:51:38Z,lex,person,Oscar_Straus,Q206667,,no change
+2026-12-24T05:51:40Z,ndb,person,119067501,Q527201,2586646833,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; occupation
+2026-12-24T05:51:40Z,oebl,person,V/Votocek_Emil_1872_1950,Q907961,2586646841,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:51:41Z,bpn,person,54646783,Q27019736,2586646849,source for place of birth; source for place of death
+2026-12-24T05:51:43Z,lex,person,Oscar_Torp,Q355258,2586646857,source for date of birth; source for date of death; source for place of death
+2026-12-24T05:51:43Z,ndb,person,119067897,Q177962,2586646865,source for date of birth; source for place of death; occupation
+2026-12-24T05:51:44Z,oebl,person,V/Votruba_Vilem_1870_1939,Q11900185,2586646876,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:51:45Z,bpn,person,54653386,Q55904302,2586646882,date of birth (more precise); date of death (more precise); place of death
+2026-12-24T05:51:47Z,lex,person,Oscar_Wilde,Q30875,2586646893,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:51:48Z,ndb,person,119067986,Q1402556,2586646899,source for date of birth; source for date of death; source for occupation
+2026-12-24T05:51:48Z,oebl,person,V/Vozicky_Frantisek-P_1867_1929,Q95471949,2586646905,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T05:51:50Z,bpn,person,54656159,Q2614277,2586646912,source for place of birth; source for place of death
+2026-12-24T05:51:51Z,lex,person,Oscar_Zariski,Q381307,2586646920,source for date of birth; source for date of death
+2026-12-24T05:51:52Z,ndb,person,119068133,Q108022,2586646926,source for occupation
+2026-12-24T05:51:52Z,oebl,person,V/Vrabcevic_Stjepan_1808_1880,Q16112981,2586646931,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:51:54Z,bpn,person,54656846,Q17351348,2586646941,source for place of birth; source for place of death
+2026-12-24T05:51:55Z,lex,person,Oscar_de_la_Renta,Q288029,2586646948,source for date of death
+2026-12-24T05:51:55Z,ndb,person,119068141,Q1337336,2586646956,source for occupation
+2026-12-24T05:51:57Z,oebl,person,V/Vrana_Frantisek_1853_1882,Q12017320,2586646961,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:51:58Z,bpn,person,54657107,Q2681376,2586646970,source for place of birth
+2026-12-24T05:51:59Z,lex,person,Oshima_Nagisa,Q55403,2586646977,source for date of birth; source for date of death
+2026-12-24T05:52:00Z,ndb,person,119068605,Q91417,2586646985,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; source for child
+2026-12-24T05:52:01Z,oebl,person,V/Vrany_Josef_1874_1937,Q12026748,2586646995,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:52:01Z,bpn,person,54663235,Q113981146,2586647001,source for place of birth
+2026-12-24T05:52:03Z,lex,person,Osip_Mandelsjtam,Q189950,2586647013,other names; source for date of birth; source for date of death
+2026-12-24T05:52:04Z,ndb,person,119069261,Q78517,2586647019,source for date of birth; source for date of death; source for place of birth; source for occupation; source for sibling
+2026-12-24T05:52:05Z,oebl,person,V/Vraz_Enrique-Stanislav_1860_1932,Q1344133,2586647027,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T05:52:05Z,bpn,person,54666492,Q3495818,,no change
+2026-12-24T05:52:06Z,lex,person,Oskar_Andersson,Q365594,2586647031,source for date of birth; source for date of death
+2026-12-24T05:52:07Z,ndb,person,119070359,Q87025,2586647038,source for occupation
+2026-12-24T05:52:08Z,oebl,person,V/Vraz_Stanko_1810_1851,Q472123,2586647046,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:52:08Z,bpn,person,54666535,Q108167260,,no change
+2026-12-24T05:52:08Z,lex,person,Oskar_Barnack,Q61109,,no change
+2026-12-24T05:52:09Z,ndb,person,119070561,Q68455,2586647054,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:52:10Z,oebl,person,V/Vrba_Karel_1845_1922,Q15358993,2586647062,source for occupation
+2026-12-24T05:52:11Z,bpn,person,54669772,Q2603763,2586647068,source for place of birth; source for place of death
+2026-12-24T05:52:11Z,lex,person,Oskar_Halecki,Q327932,,no change
+2026-12-24T05:52:12Z,ndb,person,119070596,Q1038357,2586647074,source for date of birth; source for date of death; place of death (more precise); religion; source for occupation
+2026-12-24T05:52:13Z,oebl,person,V/Vrba_Rudolf-Vaclav_1860_1939,Q94916116,2586647080,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T05:52:14Z,bpn,person,54678075,Q20113641,2586647086,source for place of birth; source for place of death
+2026-12-24T05:52:14Z,lex,person,Oskar_Hansen,Q5788579,2586647096,other names
+2026-12-24T05:52:15Z,ndb,person,119070707,Q2032062,2586647103,place of death; religion; occupation
+2026-12-24T05:52:17Z,oebl,person,V/Vrints-Treuenfeld-Zu-Falkenstein_Alexander-Maximilian_1872_1932,Q99289105,2586647112,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:52:17Z,bpn,person,54678274,Q20031783,,no change
+2026-12-24T05:53:14Z,lex,person,Oskar_Hertwig,Q68753,2586647569,source for date of birth; source for date of death
+2026-12-24T05:53:15Z,ndb,person,119070812,Q78666,2586647577,source for date of birth; source for place of death; source for occupation
+2026-12-24T05:53:15Z,oebl,person,V/Vrints-Treuenfeld-Zu-Falkenstein_Maximilian-Alexander_1844_1900,Q99289075,2586647582,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:53:16Z,bpn,person,54678720,Q13641295,2586647589,source for place of birth; source for place of death
+2026-12-24T05:53:18Z,lex,person,Oskar_Kokoschka,Q154260,2586647603,source for date of birth; source for date of death; source for place of birth
+2026-12-24T05:53:19Z,ndb,person,119071339,Q2524458,2586647607,source for date of birth; source for place of birth; source for place of death; source for religion; source for occupation; source for father
+2026-12-24T05:53:20Z,oebl,person,V/Vrints-Treuenfeld-Zu-Falkenstein_Maximilian-Theobald_1802_1896,Q19829952,2586647617,source for occupation; occupation
+2026-12-24T05:53:20Z,bpn,person,54679389,Q110082408,,no change
+2026-12-24T05:53:21Z,lex,person,Oskar_Lafontaine,Q110719,2586647626,source for date of birth
+2026-12-24T05:53:22Z,ndb,person,11907141X,Q1262238,2586647632,source for date of birth; source for date of death; source for place of birth; source for religion; occupation
+2026-12-24T05:53:23Z,oebl,person,V/Vrtatko_Antonin-Jaroslav_1815_1892,Q10853923,2586647645,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:53:24Z,bpn,person,54683658,Q55126741,2586647656,place of birth; place of death
+2026-12-24T05:53:25Z,lex,person,Oskar_Lange,Q455664,2586647669,other names; source for date of birth; source for date of death
+2026-12-24T05:53:26Z,ndb,person,119071487,Q86613,2586647678,source for date of birth; source for date of death; source for occupation
+2026-12-24T05:53:27Z,oebl,person,V/Vrzal_Augustin_1864_1930,Q30051010,2586647687,source for date of birth; source for date of death; source for place of death; source for occupation; occupation
+2026-12-24T05:53:28Z,bpn,person,54687448,Q63323570,2586647699,source for date of death; source for place of birth; source for place of death; place of burial
+2026-12-24T05:53:28Z,lex,person,Oskar_Lindberg,Q180503,,no change
+2026-12-24T05:53:29Z,ndb,person,11907155X,Q86263,2586647711,source for occupation
+2026-12-24T05:53:30Z,oebl,person,V/Vseticka_Bohuslav-Dimitrij-Janovic_1893_1942,Q9176315,2586647730,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:53:30Z,bpn,person,54688744,Q2140939,,no change
+2026-12-24T05:53:30Z,lex,person,Oskar_Loerke,Q68110,,no change
+2026-12-24T05:53:31Z,ndb,person,119071584,Q109963,2586647741,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-24T05:53:32Z,oebl,person,V/Vucetic_Ilija_1844_1904,Q12752264,2586647754,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:53:32Z,bpn,person,54700038,Q106072254,,no change
+2026-12-24T05:53:32Z,lex,person,Oskar_Merikanto,Q455630,,no change
+2026-12-24T05:53:33Z,ndb,person,119071614,Q19132911,2586647765,source for religion; source for occupation; occupation
+2026-12-24T05:53:34Z,oebl,person,V/Vucetic_Ivan_1858_1925,Q1284975,2586647778,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:53:35Z,bpn,person,54700169,Q2576585,2586647786,source for place of birth
+2026-12-24T05:53:36Z,lex,person,Oskar_Schindler,Q60029,2586647801,source for date of birth; source for date of death
+2026-12-24T05:53:37Z,ndb,person,119071789,Q2173700,2586647813,source for date of birth; source for date of death; source for place of birth; occupation; source for occupation; source for father; source for spouse; source for child
+2026-12-24T05:53:38Z,oebl,person,V/Vucetic_Paskoje_1871_1925,Q25458327,2586647821,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:53:39Z,bpn,person,54704174,Q98121472,2586647836,source for date of death; source for place of birth
+2026-12-24T05:53:40Z,lex,person,Oskar_Schlemmer,Q458816,2586647848,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:53:41Z,ndb,person,119071916,Q1525183,2586647853,source for date of birth; source for place of death; occupation; father
+2026-12-24T05:53:42Z,oebl,person,V/Vucetich-Bieliz_Giovanni_1835_1887,Q20923931,2586647859,source for date of birth (existing reference completed); source for date of death (existing reference completed); source for place of birth (existing reference completed); source for place of death (existing reference completed); source for occupation
+2026-12-24T05:53:43Z,bpn,person,54705181,Q41319251,2586647867,source for place of birth; source for place of death
+2026-12-24T05:53:44Z,lex,person,Oskar_Werner,Q84489,2586647875,other names; source for date of birth; source for date of death
+2026-12-24T05:53:45Z,ndb,person,11907205X,Q44556,2586647886,source for date of birth; source for place of death; religion; source for occupation
+2026-12-24T05:53:46Z,oebl,person,V/Vucetich-Bieliz_Stefano_1819_1875,Q98925495,2586647891,source for occupation
+2026-12-24T05:53:47Z,bpn,person,54705793,Q23614994,2586647897,source for place of birth; source for place of death
+2026-12-24T05:53:48Z,lex,person,Oskar_Zwintscher,Q253339,2586647901,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-24T05:53:49Z,ndb,person,11907253X,Q66695,2586647909,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T05:53:50Z,oebl,person,V/Vucetich_Michele_1780_1870,Q98925496,2586647916,occupation
+2026-12-24T05:53:51Z,bpn,person,54708507,Q41273714,2586647924,source for place of birth; source for place of death
+2026-12-24T05:53:52Z,lex,person,Oskar_von_Miller,Q76456,2586647933,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:53:53Z,ndb,person,119072793,Q84667,2586647942,source for occupation; occupation
+2026-12-24T05:53:54Z,oebl,person,V/Vujanovski_Stefan_1737_1829,Q60767979,2586647950,place of birth; place of death; source for occupation
+2026-12-24T05:53:55Z,bpn,person,54712057,Q2631931,2586647956,source for place of death
+2026-12-24T05:53:56Z,lex,person,Oskari_Tokoi,Q204852,2586647961,source for date of birth
+2026-12-24T05:53:57Z,ndb,person,119073129,Q1446907,2586647970,source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; source for child
+2026-12-24T05:54:53Z,oebl,person,V/Vujatovic-Sarov_Andrija_1841_1924,Q22074662,2586648440,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:54:54Z,bpn,person,54713393,Q3418082,2586648446,place of birth
+2026-12-24T05:54:55Z,lex,person,Osman_1.,Q83100,2586648452,other names
+2026-12-24T05:54:56Z,ndb,person,119073161,Q118726,2586648461,source for date of birth; religion; source for occupation; child
+2026-12-24T05:54:57Z,oebl,person,V/Vujic_Vikentije_1874_1939,Q9328688,2586648465,source for date of death; source for place of birth; source for occupation
+2026-12-24T05:54:58Z,bpn,person,54715105,Q42320353,2586648474,source for place of birth
+2026-12-24T05:54:58Z,lex,person,Osman_2.,Q172056,,no change
+2026-12-24T05:54:59Z,ndb,person,11907334X,Q1597894,2586648481,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:55:00Z,oebl,person,V/Vujinovic_Nikola_1809_1865,Q101063570,2586648487,source for date of birth; place of birth; source for place of death; source for occupation
+2026-12-24T05:55:01Z,bpn,person,54719729,Q3140968,2586648494,source for place of birth
+2026-12-24T05:55:01Z,lex,person,Osmund_Hansen,Q1457968,,no change
+2026-12-24T05:55:01Z,ndb,person,119073420,Q442336,,no change
+2026-12-24T05:55:02Z,oebl,person,V/Vukotinovic_Ljudevit_1813_1893,Q3437113,2586648501,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:55:03Z,bpn,person,54722730,Q1161256,2586648506,source for date of death; source for place of birth
+2026-12-24T05:55:03Z,lex,person,Ossip_Zadkine,Q160172,,no change
+2026-12-24T05:55:04Z,ndb,person,119073706,Q1537921,2586648516,source for date of birth; source for date of death; source for place of death; place of burial; source for occupation
+2026-12-24T05:55:05Z,oebl,person,V/Vukovic-Podkapelski_Janko_1871_1918,Q685032,2586648522,source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T05:55:06Z,bpn,person,54737467,Q516990,2586648533,source for place of birth; source for place of death
+2026-12-24T05:55:07Z,lex,person,Osvald_Helmuth,Q3363420,2586648539,source for date of birth; source for date of death
+2026-12-24T05:55:08Z,ndb,person,11907396X,Q569450,2586648549,occupation; source for occupation
+2026-12-24T05:55:09Z,oebl,person,V/Vukovic-Vucijidol_Antun_1850_1930,Q18325500,2586648558,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T05:55:10Z,bpn,person,54739647,Q115823328,2586648564,source for date of death; place of birth; place of death
+2026-12-24T05:55:10Z,lex,person,Osvald_Sirén,Q733791,,no change
+2026-12-24T05:55:11Z,ndb,person,119074052,Q103488,2586648572,source for date of birth; source for date of death; religion; source for occupation; source for sibling
+2026-12-24T05:55:12Z,oebl,person,V/Vukovics-Beregszo_Seboe_1811_1872,Q1461209,2586648577,source for date of death; source for place of birth; source for occupation
+2026-12-24T05:55:13Z,bpn,person,54744040,Q1991083,2586648585,source for place of birth; source for place of death
+2026-12-24T05:55:14Z,lex,person,Oswald_Ducrot,Q3357508,2586648595,other names; source for date of birth; source for date of death
+2026-12-24T05:55:15Z,ndb,person,119074079,Q113758,2586648599,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation
+2026-12-24T05:55:16Z,oebl,person,V/Vulcan_Iosif_1841_1907,Q568275,2586648606,source for place of death; source for occupation
+2026-12-24T05:55:17Z,bpn,person,54747668,Q279341,2586648615,source for place of birth
+2026-12-24T05:55:17Z,lex,person,Oswald_Heer,Q117021,,no change
+2026-12-24T05:55:18Z,ndb,person,119074117,Q86003,2586648624,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; occupation; source for father; source for sibling
+2026-12-24T05:55:19Z,oebl,person,V/Vurnik_Janez_1819_1889,Q12792127,2586648633,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:55:20Z,bpn,person,54747675,Q12500218,2586648639,source for place of death
+2026-12-24T05:55:22Z,lex,person,Oswald_Mathias_Ungers,Q67316,2586648649,source for date of birth; source for date of death
+2026-12-24T05:55:22Z,ndb,person,119074486,Q19857592,2586648651,occupation
+2026-12-24T05:55:23Z,oebl,person,V/Vurnik_Janez_1849_1911,Q18587262,2586648658,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:55:24Z,bpn,person,54756871,Q83287001,2586648669,source for place of death
+2026-12-24T05:55:25Z,lex,person,Oswald_Mosley,Q332400,2586648679,source for date of birth; source for date of death
+2026-12-24T05:55:26Z,ndb,person,119074664,Q105954,2586648687,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for spouse
+2026-12-24T05:55:27Z,oebl,person,V/Vychodil_Josef_1845_1913,Q13434504,2586648693,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:55:28Z,bpn,person,54770184,Q20325573,2586648705,source for place of birth; source for place of death
+2026-12-24T05:55:29Z,lex,person,Oswald_Pohl,Q57679,2586648715,source for date of birth; source for date of death
+2026-12-24T05:55:30Z,ndb,person,119074672,Q110975,2586648727,source for date of birth; source for date of death; source for occupation; child
+2026-12-24T05:55:31Z,oebl,person,V/Vychodil_Pavel_1862_1938,Q12044104,2586648739,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:55:32Z,bpn,person,54770342,Q3165149,2586648750,source for date of birth; source for place of birth
+2026-12-24T05:55:34Z,lex,person,Oswald_Spengler,Q57112,2586648765,source for date of birth; source for date of death
+2026-12-24T05:55:34Z,ndb,person,119074729,Q2075605,2586648776,religion; source for occupation
+2026-12-24T05:55:35Z,oebl,person,V/Vyhlidal_Jan_1861_1937,Q95104406,2586648790,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:55:36Z,bpn,person,54770376,Q20734871,2586648804,place of death
+2026-12-24T05:56:33Z,lex,person,Oswald_Szemerényi,Q2036489,,no change
+2026-12-24T05:56:33Z,ndb,person,119074923,Q109394,2586649270,source for date of birth; source for date of death; source for occupation; occupation; father; sibling; source for sibling
+2026-12-24T05:56:35Z,oebl,person,V/Vyhnis_Cenek_1842_1897,Q11171361,2586649284,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:35Z,bpn,person,54771110,Q1084604,,no change
+2026-12-24T05:56:36Z,lex,person,Oswald_Theodore_Avery,Q315129,2586649296,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:56:37Z,ndb,person,119074958,Q260817,2586649309,source for occupation
+2026-12-24T05:56:37Z,oebl,person,V/Vykoukal_Frantisek-V_1857_1933,Q15830071,2586649322,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:56:38Z,bpn,person,54772944,Q55857957,2586649334,place of birth
+2026-12-24T05:56:40Z,lex,person,Oswald_de_Andrade,Q561169,2586649350,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:56:40Z,ndb,person,119075687,Q102297,2586649359,source for date of birth; source for date of death; source for place of birth; source for religion; source for occupation
+2026-12-24T05:56:41Z,oebl,person,V/Vymazal_Frantisek_1841_1917,Q3561923,2586649372,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:56:42Z,bpn,person,54779299,Q2486928,2586649383,place of birth
+2026-12-24T05:56:43Z,lex,person,Oswaldo_Guayasamín,Q555200,2586649397,source for date of birth; source for place of birth
+2026-12-24T05:56:45Z,ndb,person,119076101,Q453933,2586649415,date of baptism; religion; source for occupation; source for father
+2026-12-24T05:56:45Z,oebl,person,V/Vymola_Karel_1864_1935,Q95456724,2586649423,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:46Z,bpn,person,54781525,Q106693183,2586649437,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:56:47Z,lex,person,Otelo_Saraiva_de_Carvalho,Q1353499,2586649453,source for date of birth; source for place of birth; source for place of death
+2026-12-24T05:56:49Z,ndb,person,11907611X,Q84867,2586649465,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father
+2026-12-24T05:56:49Z,oebl,person,W/Waagen_Wilhelm-Heinrich_1841_1900,Q2655440,,no change
+2026-12-24T05:56:49Z,bpn,person,54782421,Q703287,,no change
+2026-12-24T05:56:49Z,lex,person,Othmar_Schoeck,Q661927,,no change
+2026-12-24T05:56:49Z,ndb,person,119076136,Q55936691,2586649477,religion
+2026-12-24T05:56:50Z,oebl,person,W/Waagner_Rudolf-Philipp_1826_1888,Q1706751,2586649492,source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:51Z,bpn,person,54785093,Q41305433,2586649498,source for place of death
+2026-12-24T05:56:53Z,lex,person,Otho,Q1416,2586649508,source for date of birth; source for date of death
+2026-12-24T05:56:53Z,ndb,person,119076527,Q126006,2586649516,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:54Z,oebl,person,W/Waber_Leopold_1875_1945,Q1289340,2586649527,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:55Z,bpn,person,54791220,Q27077651,2586649538,source for place of birth; source for place of death
+2026-12-24T05:56:57Z,lex,person,Othon_Coubine,Q1342949,2586649549,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:56:58Z,ndb,person,119076950,Q60141,2586649557,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation
+2026-12-24T05:56:58Z,oebl,person,W/Wacek_Wilhelm_1864_1944,Q2486818,2586649563,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:56:59Z,bpn,person,54793651,Q940083,2586649569,source for place of birth
+2026-12-24T05:57:01Z,lex,person,Othon_Friesz,Q708482,2586649579,source for date of birth; source for date of death
+2026-12-24T05:57:02Z,ndb,person,119077701,Q60295,2586649584,source for date of birth; source for date of death; source for place of death
+2026-12-24T05:57:03Z,oebl,person,W/Wach_Aloys_1892_1940,Q2650678,2586649593,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T05:57:03Z,bpn,person,54799699,Q1945819,2586649597,source for date of death; source for place of birth; source for place of death
+2026-12-24T05:57:05Z,lex,person,Otis_Redding,Q217839,2586649609,source for date of birth; source for date of death
+2026-12-24T05:57:05Z,ndb,person,119078163,Q6205376,,no change
+2026-12-24T05:57:05Z,oebl,person,W/Wachholz_Antoni_1814_1873,Q9157553,2586649612,source for place of death; source for occupation
+2026-12-24T05:57:05Z,bpn,person,54800448,Q3352462,,no change
+2026-12-24T05:57:05Z,lex,person,Otokar_Březina,Q712420,,no change
+2026-12-24T05:57:07Z,ndb,person,11907835X,Q30572,2586649619,source for date of birth; source for date of death; religion; source for occupation; father
+2026-12-24T05:57:07Z,oebl,person,W/Wachholz_Leon-Jan_1867_1942,Q4105470,2586649630,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T05:57:07Z,bpn,person,54805702,Q124359,,no change
+2026-12-24T05:57:08Z,lex,person,Otoman_Zar-adusht_Hanish,Q16025188,2586649639,other names; source for date of birth
+2026-12-24T05:57:09Z,ndb,person,119078570,Q97609897,2586649646,religion; occupation
+2026-12-24T05:57:10Z,oebl,person,W/Wachnianyn_Anatol_1841_1908,Q2068561,2586649653,source for date of birth; source for date of death; source for place of birth; source for occupation; occupation
+2026-12-24T05:57:11Z,bpn,person,54807693,Q106070485,2586649657,source for place of birth
+2026-12-24T05:57:11Z,lex,person,Oton_Župančič,Q301171,,no change
+2026-12-24T05:57:12Z,ndb,person,119079127,Q1742017,2586649668,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; source for religion; occupation; source for occupation
+2026-12-24T05:58:12Z,oebl,person,W/Wachsmann_Alois_1898_1942,Q4734258,2586650143,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:12Z,bpn,person,54810185,Q131468570,2586650148,place of death; sex or gender
+2026-12-24T05:58:13Z,lex,person,Ottar_Dahl,Q1777956,2586650159,source for date of birth; source for date of death
+2026-12-24T05:58:14Z,ndb,person,119079208,Q3605397,2586650166,source for date of death; religion; source for occupation; child
+2026-12-24T05:58:15Z,oebl,person,W/Wachsmann_Friedrich_1820_1897,Q4879486,2586650174,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:16Z,bpn,person,54813494,Q113382870,2586650183,place of birth; place of death
+2026-12-24T05:58:16Z,lex,person,Ottaviano_de_Petrucci,Q458014,,no change
+2026-12-24T05:58:17Z,ndb,person,119079445,Q1290682,2586650191,occupation; source for occupation
+2026-12-24T05:58:18Z,oebl,person,W/Wachstein_Bernhard_1868_1935,Q826108,2586650199,source for date of death; source for place of death; source for occupation; occupation
+2026-12-24T05:58:19Z,bpn,person,54814800,Q62589263,2586650210,source for place of birth; source for place of death
+2026-12-24T05:58:20Z,lex,person,Ottavio_Piccolomini,Q697963,2586650219,source for date of birth; source for date of death
+2026-12-24T05:58:21Z,ndb,person,119079461,Q2203981,2586650228,religion; occupation
+2026-12-24T05:58:22Z,oebl,person,W/Wachtel-Elbenbruck_Josef_1842_1924,Q98925497,2586650233,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T05:58:23Z,bpn,person,54815792,Q123468951,2586650245,source for date of birth; source for date of death; place of birth; place of death
+2026-12-24T05:58:23Z,lex,person,Otte_Knudsen_Rud,Q4357070,,no change
+2026-12-24T05:58:24Z,ndb,person,11907947X,Q68334,2586650257,source for date of birth; source for date of death
+2026-12-24T05:58:25Z,oebl,person,W/Wachter_August_1878_1945,Q69441708,2586650265,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T05:58:26Z,bpn,person,54816101,Q18225042,2586650279,source for place of birth
+2026-12-24T05:58:27Z,lex,person,Otte_Krabbe,Q712373,2586650284,source for date of death
+2026-12-24T05:58:29Z,ndb,person,119079615,Q1506439,2586650293,source for occupation; occupation
+2026-12-24T05:58:29Z,oebl,person,W/Wachtl_Fritz_1840_1913,Q55229398,2586650300,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T05:58:30Z,bpn,person,54818308,Q13136928,2586650307,source for place of birth; place of death
+2026-12-24T05:58:31Z,lex,person,Otte_Svendsen,Q12330520,2586650314,source for date of birth (existing reference completed); source for date of death (existing reference completed)
+2026-12-24T05:58:32Z,ndb,person,11907981X,Q111726,2586650323,source for date of death; source for place of birth; source for place of death; father
+2026-12-24T05:58:33Z,oebl,person,W/Wachtl_Siegfried_1868_1934,Q98925498,2586650332,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:33Z,bpn,person,54819643,Q123140615,,no change
+2026-12-24T05:58:34Z,lex,person,Ottmar_Mergenthaler,Q213701,2586650340,source for date of birth; source for date of death
+2026-12-24T05:58:36Z,ndb,person,119080508,Q122996,2586650354,source for date of birth; source for date of death; religion; source for occupation
+2026-12-24T05:58:36Z,oebl,person,W/Wachtler_Guido_1868_1939,Q98925499,2586650361,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:37Z,bpn,person,54819805,Q19754703,2586650372,source for date of birth; source for place of death
+2026-12-24T05:58:38Z,lex,person,Otto_1._-_bayersk_konge,Q44825,2586650383,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-24T05:58:39Z,ndb,person,119080656,Q760934,2586650394,source for occupation
+2026-12-24T05:58:41Z,oebl,person,W/Wacik_Franz_1883_1938,Q1431321,2586650406,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:42Z,bpn,person,54835615,Q759626,2586650417,source for date of death; source for place of birth; source for place of death
+2026-12-24T05:58:43Z,lex,person,Otto_1._-_græsk_konge,Q77067,2586650423,source for date of birth; source for date of death
+2026-12-24T05:58:44Z,ndb,person,119080893,Q348626,2586650430,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation; source for father; source for child
+2026-12-24T05:58:44Z,oebl,person,W/Wacker_Rudolf_1893_1939,Q86770,2586650436,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:45Z,bpn,person,54835886,Q106093607,2586650441,sex or gender
+2026-12-24T05:58:46Z,lex,person,Otto_2._-_greve_af_Pinneberg_i_Sydholsten,Q2039318,2586650448,source for date of birth
+2026-12-24T05:58:48Z,ndb,person,119080958,Q65317,2586650461,source for date of death; source for place of death; religion; source for occupation; occupation; source for sibling
+2026-12-24T05:58:49Z,oebl,person,W/Wackernell-Rechtenthurn_Josef_1842_1921,Q98925500,2586650463,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:50Z,bpn,person,54839955,Q27863832,2586650471,place of birth; place of death
+2026-12-24T05:58:50Z,lex,person,Otto_Andrup,Q5556917,,no change
+2026-12-24T05:58:51Z,ndb,person,119081822,Q68199,2586650479,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T05:58:52Z,oebl,person,W/Wackernell_Joseph-Eduard_1850_1920,Q19214367,2586650486,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T05:58:53Z,bpn,person,54846218,Q5628120,2586650496,source for place of birth; place of death
+2026-12-24T05:58:54Z,lex,person,Otto_B._Halvorsen,Q742596,2586650505,source for date of birth; source for date of death
+2026-12-24T05:58:55Z,ndb,person,119082144,Q104574,2586650514,source for date of birth; source for date of death; occupation; father
+2026-12-24T05:58:56Z,oebl,person,W/Wacquant-Geozelles_Johann_1754_1844,Q94529785,2586650520,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T05:58:57Z,bpn,person,54846495,Q13136347,2586650527,source for place of birth; source for place of death
+2026-12-24T05:59:52Z,lex,person,Otto_B._Lindhardt,Q108811721,2586650979,source for date of birth; source for date of death
+2026-12-24T05:59:53Z,ndb,person,119083175,Q1358108,2586650988,source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; father
+2026-12-24T05:59:54Z,oebl,person,W/Waechter_Johann-Michael_1794_1853,Q1695597,2586650996,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T05:59:55Z,bpn,person,54851914,Q3084996,2586651005,source for date of death; source for place of birth; source for place of death
+2026-12-24T05:59:56Z,lex,person,Otto_B._Wroblewski,Q12330530,2586651013,source for date of birth; source for date of death
+2026-12-24T05:59:57Z,ndb,person,119083388,Q2561528,2586651021,source for date of birth; source for date of death; source for place of birth; source for occupation; mother
+2026-12-24T05:59:58Z,oebl,person,W/Waechter_Josef-Karl_1866_1949,Q28121388,2586651030,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for occupation
+2026-12-24T05:59:59Z,bpn,person,54856814,Q19801956,2586651036,source for place of birth
+2026-12-24T06:00:00Z,lex,person,Otto_Bache,Q1807597,2586651050,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:00:01Z,ndb,person,119083752,Q31704216,2586651057,religion; source for occupation
+2026-12-24T06:00:02Z,oebl,person,W/Waechter_Otto_1901_1949,Q78890,2586651072,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T06:00:03Z,bpn,person,54860528,Q41884680,2586651083,date of birth (more precise); date of death (more precise); place of birth; place of death
+2026-12-24T06:00:04Z,lex,person,Otto_Bauer,Q11730,2586651096,source for date of birth; source for date of death
+2026-12-24T06:00:05Z,ndb,person,119083787,Q67583,2586651108,source for date of birth; source for date of death; place of death (more precise); religion; source for occupation
+2026-12-24T06:00:06Z,oebl,person,W/Waechter_Therese_1802_1879,Q94738914,2586651120,source for place of birth; source for place of death; source for occupation
+2026-12-24T06:00:07Z,bpn,person,54863783,Q111334085,2586651133,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:00:07Z,lex,person,Otto_Benzon,Q4585090,,no change
+2026-12-24T06:00:08Z,ndb,person,119085003,Q113911,2586651147,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T06:00:09Z,oebl,person,W/Waechtler_Ludwig_1842_1916,Q94883345,2586651155,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:00:10Z,bpn,person,54870028,Q19801996,2586651168,place of birth; place of death
+2026-12-24T06:00:11Z,lex,person,Otto_Blixenkrone-Møller,Q12330531,2586651176,source for date of birth; source for date of death; source for place of birth; place of death
+2026-12-24T06:00:11Z,ndb,person,119085100,Q12359876,,no change
+2026-12-24T06:00:12Z,oebl,person,W/Waehner_Franz_1856_1932,Q21153694,2586651185,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T06:00:12Z,bpn,person,54877984,Q13135866,,no change
+2026-12-24T06:00:13Z,lex,person,Otto_Bock,Q18342042,2586651190,source for date of birth; source for date of death
+2026-12-24T06:00:14Z,ndb,person,119085283,Q110707,2586651199,source for date of death; source for place of death; source for religion; source for occupation
+2026-12-24T06:00:15Z,oebl,person,W/Waehner_Theodor_1864_1901,Q98925503,2586651209,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:00:16Z,bpn,person,54878673,Q2725646,2586651216,source for place of birth; source for place of death
+2026-12-24T06:00:17Z,lex,person,Otto_Borch,Q10362784,2586651221,source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:00:18Z,ndb,person,119086395,Q439081,2586651234,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T06:00:19Z,oebl,person,W/Waelder_Gyula_1884_1944,Q1465540,2586651240,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T06:00:20Z,bpn,person,54879789,Q2490354,2586651248,place of death
+2026-12-24T06:00:21Z,lex,person,Otto_Brahm,Q71903,2586651260,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:00:22Z,ndb,person,119087111,Q78166,2586651269,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; sibling; child
+2026-12-24T06:00:23Z,oebl,person,W/Waelsch_Ludwig_1867_1924,Q55678169,2586651281,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:00:24Z,bpn,person,54882307,Q55936708,2586651290,source for date of birth; place of birth
+2026-12-24T06:00:25Z,lex,person,Otto_Brandenburg,Q721310,2586651298,source for date of birth; source for date of death
+2026-12-24T06:00:26Z,ndb,person,119087286,Q214697,2586651310,source for date of birth; source for date of death; source for occupation; source for father; source for child
+2026-12-24T06:00:26Z,oebl,person,W/Waerndorfer_August_1865_1940,Q99665988,,no change
+2026-12-24T06:00:27Z,bpn,person,54883219,Q74622057,2586651317,source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:00:27Z,lex,person,Otto_Braun,Q58667,,no change
+2026-12-24T06:00:28Z,ndb,person,119087804,Q614070,2586651323,source for date of death
+2026-12-24T06:00:29Z,oebl,person,W/Waerndorfer_Fritz_1868_1939,Q89659,2586651330,source for place of birth; source for place of death; occupation
+2026-12-24T06:00:30Z,bpn,person,54883616,Q53334609,2586651339,source for date of birth; source for place of death
+2026-12-24T06:00:31Z,lex,person,Otto_Brenner,Q2038352,2586651349,source for date of birth; source for date of death
+2026-12-24T06:00:32Z,ndb,person,119087863,Q121947,2586651357,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:00:32Z,oebl,person,W/Wagl_Friedrich_1807_1871,Q99341131,,no change
+2026-12-24T06:00:33Z,bpn,person,54888532,Q130318899,2586651364,source for date of birth; date of death (more precise); source for place of birth
+2026-12-24T06:00:34Z,lex,person,Otto_Busse,Q12330537,2586651370,source for date of birth; source for date of death
+2026-12-24T06:00:35Z,ndb,person,119088967,Q68837,2586651381,source for date of birth; source for place of death; source for occupation; occupation; source for father
+2026-12-24T06:01:34Z,oebl,person,W/Wagner-Jauregg_Friedrich_1858_1932,Q98925501,2586651884,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T06:01:35Z,bpn,person,54889698,Q3539445,2586651890,source for place of birth
+2026-12-24T06:01:35Z,lex,person,Otto_Christensen,Q110721442,,no change
+2026-12-24T06:01:36Z,ndb,person,119089165,Q68507,2586651903,source for date of birth; source for occupation
+2026-12-24T06:01:37Z,oebl,person,W/Wagner-Jauregg_Julius_1857_1940,Q78479,2586651909,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:01:37Z,bpn,person,54890699,Q29006830,,no change
+2026-12-24T06:01:38Z,lex,person,Otto_Christian_Hammer,Q519271,2586651914,source for date of birth
+2026-12-24T06:01:39Z,ndb,person,119089181,Q287097,2586651925,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; sibling
+2026-12-24T06:01:40Z,oebl,person,W/Wagner-Unzelmann_Bertha_1822_1858,Q827749,2586651934,source for place of birth; source for place of death; source for occupation
+2026-12-24T06:01:41Z,bpn,person,54891166,Q4501528,2586651942,source for place of death
+2026-12-24T06:01:42Z,lex,person,Otto_D._Lütken,Q5969067,2586651950,source for date of birth; source for date of death
+2026-12-24T06:01:43Z,ndb,person,119089645,Q2508227,2586651955,occupation
+2026-12-24T06:01:44Z,oebl,person,W/Wagner-Wagensburg_Johann-Ferdinand_1811_1908,Q99288360,2586651964,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:01:45Z,bpn,person,54899179,Q55770040,2586651974,source for place of birth; source for place of death
+2026-12-24T06:01:45Z,lex,person,Otto_Didrik_Schack,Q49266570,,no change
+2026-12-24T06:01:46Z,ndb,person,119090198,Q68309,2586651983,source for date of death; source for place of birth; religion; source for occupation; sibling
+2026-12-24T06:01:47Z,oebl,person,W/Wagner-Wetterstaedt_Karl-Walther_1838_1902,Q98925502,2586651991,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:01:48Z,bpn,person,54903691,Q4534534,2586652004,source for place of birth; source for place of death
+2026-12-24T06:01:49Z,lex,person,Otto_Diels,Q76616,2586652018,source for date of birth; source for date of death
+2026-12-24T06:01:50Z,ndb,person,119090201,Q110749,2586652033,source for date of birth; source for date of death; source for place of death; religion; source for occupation; sibling
+2026-12-24T06:01:50Z,oebl,person,W/Wagner-Zolyom_Daniel_1800_1890,Q580789,2586652047,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T06:01:52Z,bpn,person,54911554,Q60646273,2586652063,source for date of death; source for place of birth; source for place of death
+2026-12-24T06:01:53Z,lex,person,Otto_Dietrich,Q61683,2586652076,source for date of birth; source for date of death
+2026-12-24T06:01:54Z,ndb,person,119090600,Q1439877,2586652086,source for date of birth; source for date of death; source for place of death; father; source for child; child
+2026-12-24T06:01:55Z,oebl,person,W/Wagner-Zolyom_Laszlo_1841_1888,Q1463536,2586652093,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T06:01:56Z,bpn,person,54912687,Q131937418,2586652104,date of death (more precise); source for place of birth; place of death
+2026-12-24T06:01:57Z,lex,person,Otto_Dix,Q153104,2586652118,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:01:58Z,ndb,person,119090716,Q84523,2586652126,source for date of birth; source for date of death; source for occupation
+2026-12-24T06:01:59Z,oebl,person,W/Wagner_Adolf_1844_1918,Q98923940,2586652140,source for place of birth; source for place of death; source for occupation
+2026-12-24T06:01:59Z,bpn,person,54919636,Q3161637,,no change
+2026-12-24T06:01:59Z,lex,person,Otto_E._Ravn,Q60310170,2586652150,other names; source for date of birth; source for date of death
+2026-12-24T06:02:01Z,ndb,person,119090856,Q337189,2586652158,source for religion; occupation
+2026-12-24T06:02:02Z,oebl,person,W/Wagner_Adolf_1869_1940,Q21611962,2586652167,source for occupation
+2026-12-24T06:02:02Z,bpn,person,54922170,Q110083023,,refused by Wikidata: nosuchrevid
+2026-12-24T06:17:29Z,lex,person,Otto_Edelmann,Q84621,2586655487,other names; source for date of birth; source for date of death; source for place of death
+2026-12-24T06:17:30Z,ndb,person,119091259,Q70233,2586655496,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; sibling
+2026-12-24T06:17:31Z,oebl,person,W/Wagner_Alexander_1838_1919,Q680053,2586655505,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T06:17:32Z,bpn,person,54931159,Q116151398,2586655516,date of birth (more precise); place of birth
+2026-12-24T06:17:33Z,lex,person,Otto_Eissfeldt,Q74879,2586655526,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:17:34Z,ndb,person,119091275,Q97146,2586655533,source for date of birth; source for date of death; source for place of death; religion; father
+2026-12-24T06:17:35Z,oebl,person,W/Wagner_Anton-Paul_1834_1895,Q608666,2586655542,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:17:36Z,bpn,person,54931572,Q41256490,2586655552,source for place of birth; source for place of death
+2026-12-24T06:17:37Z,lex,person,Otto_Erich_Deutsch,Q78559,2586655562,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:17:38Z,ndb,person,119091852,Q87424,2586655569,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:17:39Z,oebl,person,W/Wagner_Arthur_1883_1942,Q99288280,2586655576,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:17:40Z,bpn,person,54933642,Q124705264,2586655587,source for date of birth; source for date of death
+2026-12-24T06:17:40Z,lex,person,Otto_F._Kernberg,Q78731,,no change
+2026-12-24T06:17:41Z,ndb,person,119092212,Q65749,2586655600,source for date of birth; source for date of death; source for place of death; religion; source for occupation; child
+2026-12-24T06:17:42Z,oebl,person,W/Wagner_Franz_1853_1930,Q97453967,2586655609,source for place of birth; source for place of death; source for occupation
+2026-12-24T06:17:43Z,bpn,person,54937079,Q60272157,2586655617,place of birth; source for place of death
+2026-12-24T06:18:39Z,lex,person,Otto_Fabricius,Q285338,,no change
+2026-12-24T06:18:39Z,ndb,person,119092298,Q64349,2586656238,source for date of birth; source for date of death; place of burial; source for occupation; source for sibling; source for child
+2026-12-24T06:18:40Z,oebl,person,W/Wagner_Fritz_1873_1938,Q15296214,2586656249,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T06:18:41Z,bpn,person,54940956,Q2784866,2586656263,source for place of death
+2026-12-24T06:18:41Z,lex,person,Otto_Fenichel,Q113126,,no change
+2026-12-24T06:18:42Z,ndb,person,119092301,Q72148,2586656272,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-24T06:18:43Z,oebl,person,W/Wagner_Georg-August_1873_1947,Q1503596,2586656279,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:18:44Z,bpn,person,54944307,Q60029195,2586656291,source for place of birth
+2026-12-24T06:18:45Z,lex,person,Otto_Francker,Q17059516,2586656302,source for date of birth; source for date of death
+2026-12-24T06:18:46Z,ndb,person,119092603,Q90617,2586656311,source for occupation
+2026-12-24T06:18:47Z,oebl,person,W/Wagner_Gyula_1851_1937,Q1463524,2586656321,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T06:18:48Z,bpn,person,54948996,Q5171188,2586656333,date of baptism
+2026-12-24T06:18:49Z,lex,person,Otto_Frederiksen,Q125380865,2586656343,source for date of birth; source for date of death
+2026-12-24T06:18:50Z,ndb,person,119092662,Q117516,2586656356,source for date of birth; source for place of death; source for occupation
+2026-12-24T06:18:51Z,oebl,person,W/Wagner_Hedda_1876_1950,Q1593182,2586656365,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T06:18:52Z,bpn,person,54958800,Q52154437,2586656374,source for place of death
+2026-12-24T06:18:53Z,lex,person,Otto_Freiherr_von_Manteuffel,Q63386,2586656384,source for date of birth; source for date of death
+2026-12-24T06:18:53Z,ndb,person,119093049,Q69980,,no change
+2026-12-24T06:18:54Z,oebl,person,W/Wagner_Heinrich_1835_1894,Q20428335,2586656394,source for date of death; source for place of death; source for occupation
+2026-12-24T06:18:55Z,bpn,person,54960202,Q3286593,2586656405,source for place of death
+2026-12-24T06:18:56Z,lex,person,Otto_Frello,Q2038763,2586656417,source for date of birth; source for date of death; source for place of birth; place of death
+2026-12-24T06:18:57Z,ndb,person,119093480,Q57234,2586656427,source for date of birth; source for place of death; religion; source for occupation
+2026-12-24T06:18:58Z,oebl,person,W/Wagner_Heinrich_1863_1922,Q99288212,2586656436,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:18:59Z,bpn,person,54962562,Q19756144,2586656446,source for date of baptism; source for date of death; source for place of death
+2026-12-24T06:19:00Z,lex,person,Otto_Freundlich,Q699326,2586656456,source for date of birth; source for date of death
+2026-12-24T06:19:01Z,ndb,person,119093502,Q62144,2586656471,source for date of birth; source for date of death; source for place of birth; source for father; source for sibling; source for child
+2026-12-24T06:19:02Z,oebl,person,W/Wagner_Jan_1856_1905,Q24510905,2586656482,source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T06:19:02Z,bpn,person,54963242,Q18516556,,no change
+2026-12-24T06:19:03Z,lex,person,Otto_G._Carlsund,Q2610660,2586656494,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:19:04Z,ndb,person,11909360X,Q84181,2586656503,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-24T06:19:05Z,oebl,person,W/Wagner_Janos_1813_1904,Q18435891,2586656515,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:19:06Z,bpn,person,54972428,Q97855737,2586656524,source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:19:07Z,lex,person,Otto_Gelsted,Q2625986,2586656536,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:19:08Z,ndb,person,119093758,Q1289442,2586656547,date of death (more precise); source for occupation; source for father; source for child
+2026-12-24T06:19:09Z,oebl,person,W/Wagner_Johann_1799_1832,Q55936782,2586656558,source for occupation
+2026-12-24T06:19:10Z,bpn,person,54973624,Q3230924,2586656569,place of birth
+2026-12-24T06:19:11Z,lex,person,Otto_Grotewohl,Q77210,2586656581,source for date of birth; source for date of death
+2026-12-24T06:19:12Z,ndb,person,119094010,Q105929,2586656587,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; father
+2026-12-24T06:19:13Z,oebl,person,W/Wagner_Johann_1815_1894,Q12025789,2586656598,source for date of birth; source for place of death; occupation
+2026-12-24T06:19:13Z,bpn,person,54976520,Q108316963,,no change
+2026-12-24T06:19:14Z,lex,person,Otto_Gutfreund,Q1381971,2586656611,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:19:15Z,ndb,person,119094185,Q55842770,2586656621,date of baptism; source for date of death; source for place of death; religion; father
+2026-12-24T06:19:16Z,oebl,person,W/Wagner_Josef-Franz_1856_1908,Q523794,2586656631,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:19:16Z,bpn,person,54976665,Q27949305,,no change
+2026-12-24T06:19:18Z,lex,person,Otto_Hahn,Q57065,2586656644,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:19:18Z,ndb,person,119094398,Q606757,2586656652,source for occupation
+2026-12-24T06:19:19Z,oebl,person,W/Wagner_Josef_1818_1870,Q55193411,2586656663,source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:19:19Z,bpn,person,54980252,Q110083082,,no change
+2026-12-24T06:19:20Z,lex,person,Otto_Haslund,Q5359654,2586656676,other names; source for date of birth; source for date of death
+2026-12-24T06:19:21Z,ndb,person,119095459,Q1222902,2586656689,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; father
+2026-12-24T06:20:17Z,oebl,person,W/Wagner_Joseph_1803_1861,Q56006981,2586657204,source for date of death; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-24T06:20:18Z,bpn,person,54980334,Q135704047,2586657212,place of death; sex or gender
+2026-12-24T06:20:19Z,lex,person,Otto_Heckmann,Q62016,2586657219,source for date of birth; source for date of death
+2026-12-24T06:20:20Z,ndb,person,119095548,Q255261,2586657225,source for religion; occupation; source for occupation
+2026-12-24T06:20:21Z,oebl,person,W/Wagner_Otto-Emerich_1864_1945,Q1609849,2586657235,source for place of birth; source for place of death; source for occupation
+2026-12-24T06:20:22Z,bpn,person,54982581,Q21555299,2586657245,source for place of birth
+2026-12-24T06:20:22Z,lex,person,Otto_Helms,Q12330559,,no change
+2026-12-24T06:20:23Z,ndb,person,119095645,Q124176,2586657252,source for date of birth; source for date of death; source for place of death; source for religion; source for occupation; occupation; child
+2026-12-24T06:20:24Z,oebl,person,W/Wagner_Otto-Koloman_1841_1918,Q84287,2586657257,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-24T06:20:24Z,bpn,person,54984814,Q2657342,,no change
+2026-12-24T06:20:25Z,lex,person,Otto_Hermann_Pesch,Q108194,2586657268,source for date of birth; source for date of death
+2026-12-24T06:20:26Z,ndb,person,119095785,Q96692,2586657280,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; source for father; source for sibling; sibling; source for child
+2026-12-24T06:20:27Z,oebl,person,W/Wagner_Rudolf_1822_1894,Q55193412,2586657290,source for place of death; source for occupation; occupation
+2026-12-24T06:20:28Z,bpn,person,54996033,Q18516770,2586657300,source for place of birth
+2026-12-24T06:20:28Z,lex,person,Otto_Hintze,Q86120,,no change
+2026-12-24T06:20:29Z,ndb,person,119095807,Q5111717,2586657307,religion; source for occupation
+2026-12-24T06:20:30Z,oebl,person,W/Wagnes_Eduard_1863_1936,Q336481,2586657312,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T06:20:31Z,bpn,person,54996727,Q2513200,2586657325,source for date of death; source for place of death
+2026-12-24T06:20:31Z,lex,person,Otto_Horrebow,Q5814043,,no change
+2026-12-24T06:20:32Z,ndb,person,119095823,Q98413,2586657337,source for date of birth; source for place of birth; source for place of death; religion; occupation
+2026-12-24T06:20:33Z,oebl,person,W/Wahlberg_Wilhelm-Emil_1824_1901,Q19971527,2586657347,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-24T06:20:33Z,bpn,person,55003819,Q2294063,,no change
+2026-12-24T06:20:34Z,lex,person,Otto_Jespersen,Q23870,2586657358,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:20:35Z,ndb,person,119095866,Q98781,2586657368,source for date of birth; source for religion; source for occupation
+2026-12-24T06:20:36Z,oebl,person,W/Wahle_Julius_1861_1940,Q1109076,2586657381,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:20:37Z,bpn,person,55006655,Q112161,2586657388,source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:20:38Z,lex,person,Otto_Joachim_Moltke,Q3445767,2586657402,source for date of birth; source for date of death
+2026-12-24T06:20:39Z,ndb,person,11909603X,Q1685147,2586657417,source for date of birth; source for date of death; source for place of death; place of burial; religion; source for occupation; source for father; source for sibling
+2026-12-24T06:20:40Z,oebl,person,W/Wahle_Richard_1857_1935,Q7329745,2586657428,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-24T06:20:40Z,bpn,person,55008489,Q1697969,,no change
+2026-12-24T06:20:41Z,lex,person,Otto_Kalkar,Q5897863,2586657442,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-24T06:20:42Z,ndb,person,119096447,Q106348,2586657460,source for date of birth; occupation
+2026-12-24T06:20:43Z,oebl,person,W/Wahliss_Erich-David_1876_1938,Q133801195,2586657473,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for father
+2026-12-24T06:20:44Z,bpn,person,55008645,Q98121101,2586657485,date of birth (more precise); date of death (more precise); place of birth; place of death; sex or gender
+2026-12-24T06:20:44Z,lex,person,Otto_Katharus_Lind,Q12330568,,no change
+2026-12-24T06:20:45Z,ndb,person,119096552,Q61525,2586657502,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; source for occupation; source for child
+2026-12-24T06:20:46Z,oebl,person,W/Wahliss_Ernst_1837_1900,Q1360490,2586657514,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for child
+2026-12-24T06:20:46Z,bpn,person,55009283,Q108211052,,no change
+2026-12-24T06:20:47Z,lex,person,Otto_Kierulff,Q12330570,2586657527,source for date of birth; source for date of death; source for place of birth
+2026-12-24T06:20:48Z,ndb,person,119096722,Q52150180,2586657540,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-24T06:20:49Z,oebl,person,W/Wahrmann_David-Jozsef_1793_1852,Q98925504,2586657553,source for place of death; source for occupation
+2026-12-24T06:20:49Z,bpn,person,55013073,Q213677,,no change
+2026-12-24T06:20:49Z,lex,person,Otto_Klemperer,Q155136,,no change
+2026-12-24T06:20:50Z,ndb,person,119096765,Q729188,2586657569,source for occupation
+2026-12-24T06:20:51Z,oebl,person,W/Wahrmann_Izrael_1755_1826,Q1098225,2586657579,source for date of birth; source for occupation
+2026-12-24T06:20:51Z,bpn,person,55037988,Q1864768,,no change
+2026-12-24T06:20:52Z,lex,person,Otto_Kofoed-Hansen,Q16707803,2586657590,source for date of birth; source for date of death
+2026-12-24T06:20:53Z,ndb,person,119097117,Q77304,2586657601,source for date of death; religion; source for occupation; source for child
+2026-12-24T06:20:54Z,oebl,person,W/Wahrmann_Juda_1791_1868,Q6302121,2586657609,place of birth; source for occupation
+2026-12-24T06:20:55Z,bpn,person,55040227,Q2519223,2586657621,source for place of death
