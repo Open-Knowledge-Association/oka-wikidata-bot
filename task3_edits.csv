@@ -176599,3 +176599,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-25T00:30:36Z,bpn,person,71015373,Q98966114,,no change
 2026-12-25T00:30:36Z,lex,person,Thomas_Osborne_Danby,Q333662,,no change
 2026-12-25T00:30:37Z,ndb,person,124813739,Q2173065,2587154525,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:31:03Z,bpn,person,71017316,Q113828684,2587154748,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:31:04Z,lex,person,Thomas_Otway,Q955217,2587154758,source for place of birth; source for place of death
+2026-12-25T00:31:05Z,ndb,person,124815014,Q1177426,2587154766,occupation; source for father; sibling; source for sibling
+2026-12-25T00:31:05Z,bpn,person,71024559,Q57151098,,no change
+2026-12-25T00:31:05Z,lex,person,Thomas_Overskou,Q6031489,,no change
+2026-12-25T00:31:06Z,ndb,person,124815197,Q55127082,2587154775,date of birth (more precise); date of death (more precise); source for place of birth; place of death; place of burial; source for occupation
+2026-12-25T00:31:07Z,bpn,person,71033739,Q1863225,2587154785,source for place of birth
+2026-12-25T00:31:08Z,lex,person,Thomas_P._Hejle,Q12343126,2587154794,source for date of birth; source for place of birth; source for place of death
+2026-12-25T00:31:09Z,ndb,person,124815529,Q55123609,2587154800,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:31:10Z,bpn,person,71037287,Q2605376,2587154810,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:31:11Z,lex,person,Thomas_Paine,Q126462,2587154820,source for date of death; source for place of birth
+2026-12-25T00:31:11Z,ndb,person,12481557X,Q55125064,2587154827,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-25T00:31:13Z,bpn,person,71037314,Q96950669,2587154836,source for place of birth
+2026-12-25T00:31:13Z,lex,person,Thomas_Pedersen,Q61966898,,no change
+2026-12-25T00:31:13Z,ndb,person,124816010,Q3811821,,no change
+2026-12-25T00:31:14Z,bpn,person,71048631,Q63565346,2587154848,source for place of birth; source for place of death
+2026-12-25T00:31:15Z,lex,person,Thomas_Percy,Q712930,2587154858,source for date of death
+2026-12-25T00:31:16Z,ndb,person,124816657,Q1505197,2587154867,source for religion; source for occupation; occupation
+2026-12-25T00:31:16Z,bpn,person,71049008,Q1905734,,no change
+2026-12-25T00:31:17Z,lex,person,Thomas_Piketty,Q984448,2587154880,source for date of birth
+2026-12-25T00:31:18Z,ndb,person,124818196,Q1672190,2587154892,source for date of birth; source for date of death; source for place of birth; religion; occupation; source for sibling; spouse; child
+2026-12-25T00:31:19Z,bpn,person,71051431,Q117818,2587154910,source for place of death
+2026-12-25T00:31:20Z,lex,person,Thomas_Pynchon,Q35155,2587154926,source for date of birth
+2026-12-25T00:31:21Z,ndb,person,124818226,Q1284251,2587154937,source for date of birth; source for place of birth; religion; source for occupation; source for sibling
+2026-12-25T00:31:22Z,bpn,person,71077482,Q1871607,2587154951,source for place of birth; source for place of death
+2026-12-25T00:31:23Z,lex,person,Thomas_Quasthoff,Q551473,2587154972,source for date of birth; source for place of birth
+2026-12-25T00:31:24Z,ndb,person,124818404,Q330167,2587154980,occupation
+2026-12-25T00:31:25Z,bpn,person,71083612,Q101131531,2587154992,source for place of birth; source for place of death
+2026-12-25T00:31:25Z,lex,person,Thomas_Reid,Q316347,,no change
+2026-12-25T00:31:26Z,ndb,person,124820514,Q55126140,2587155005,source for date of birth; source for date of death; religion; occupation; source for occupation
+2026-12-25T00:31:26Z,bpn,person,71087816,Q2570642,,no change
+2026-12-25T00:31:27Z,lex,person,Thomas_Robert_Cech,Q135180,2587155020,source for date of birth; source for place of birth
+2026-12-25T00:31:28Z,ndb,person,124824064,Q53499249,2587155031,source for place of birth; religion; source for occupation
+2026-12-25T00:31:29Z,bpn,person,71092117,Q61741053,2587155046,source for place of birth; source for place of death
+2026-12-25T00:31:30Z,lex,person,Thomas_Robert_Malthus,Q13526,2587155057,source for date of birth; source for date of death
+2026-12-25T00:31:31Z,ndb,person,12482448X,Q2428681,2587155067,source for date of death; source for place of death; source for occupation
+2026-12-25T00:31:31Z,bpn,person,71095571,Q28064104,,no change
+2026-12-25T00:31:32Z,lex,person,Thomas_Rohden,Q136649510,2587155077,source for date of birth
+2026-12-25T00:31:33Z,ndb,person,124825680,Q55126304,2587155090,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:31:33Z,bpn,person,71096357,Q2198345,,no change
+2026-12-25T00:31:33Z,lex,person,Thomas_Rosenboom,Q1887839,,no change
+2026-12-25T00:31:34Z,ndb,person,124825877,Q1101141,2587155103,source for occupation
+2026-12-25T00:31:35Z,bpn,person,71096476,Q15127221,2587155115,date of death (more precise); place of birth; place of death
+2026-12-25T00:31:36Z,lex,person,Thomas_Rosenlöcher,Q2426906,2587155129,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:31:37Z,ndb,person,124825907,Q17353056,2587155142,occupation
+2026-12-25T00:31:38Z,bpn,person,71096714,Q3285104,2587155163,place of birth; place of death
+2026-12-25T00:31:39Z,lex,person,Thomas_Rowlandson,Q318584,2587155183,source for place of birth; source for place of death
+2026-12-25T00:31:40Z,ndb,person,124827144,Q2119242,2587155198,source for date of birth; source for occupation
+2026-12-25T00:31:41Z,bpn,person,71101961,Q94761675,2587155214,source for date of death
+2026-12-25T00:31:42Z,lex,person,Thomas_Rørdam,Q12339243,2587155232,source for date of birth
+2026-12-25T00:31:50Z,ndb,person,124827527,Q1500659,2587155330,source for place of birth; religion; source for occupation; father
+2026-12-25T00:31:51Z,bpn,person,71105174,Q38229143,2587155339,source for place of birth
+2026-12-25T00:31:53Z,lex,person,Thomas_S._Kuhn,Q184980,2587155354,source for date of birth; source for date of death
+2026-12-25T00:31:53Z,ndb,person,124827721,Q30819217,2587155365,occupation
+2026-12-25T00:31:54Z,bpn,person,71107632,Q22246733,2587155372,source for date of birth; source for date of death
+2026-12-25T00:31:55Z,lex,person,Thomas_Sankara,Q202155,2587155384,source for date of birth; source for date of death
+2026-12-25T00:31:56Z,ndb,person,124828124,Q1598305,2587155394,source for place of birth; source for place of death; religion; source for occupation; source for father
+2026-12-25T00:31:57Z,bpn,person,71113364,Q2351550,2587155404,source for date of death; source for place of birth; source for place of death
+2026-12-25T00:31:57Z,lex,person,Thomas_Savery,Q310720,,no change
+2026-12-25T00:31:58Z,ndb,person,124828256,Q1505568,2587155417,source for occupation; occupation
+2026-12-25T00:31:59Z,bpn,person,71115505,Q24340652,2587155424,source for place of birth; source for place of death
+2026-12-25T00:32:00Z,lex,person,Thomas_Scheibitz,Q879603,2587155438,source for date of birth
+2026-12-25T00:32:01Z,ndb,person,124828493,Q19964037,2587155447,source for place of birth; source for place of death; religion; occupation; sibling
+2026-12-25T00:32:02Z,bpn,person,71117910,Q132151651,2587155457,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:32:02Z,lex,person,Thomas_Selle,Q96928,,no change
+2026-12-25T00:32:03Z,ndb,person,124833578,Q55193373,2587155469,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T00:32:05Z,bpn,person,71120478,Q720941,2587155479,source for place of birth; source for place of death
+2026-12-25T00:32:05Z,lex,person,Thomas_Sheraton,Q945180,2587155484,source for date of birth; source for date of death
+2026-12-25T00:32:06Z,ndb,person,124837247,Q721534,2587155494,source for date of birth; source for date of death; source for place of death; source for occupation; source for father
+2026-12-25T00:32:06Z,bpn,person,71120774,Q21553353,,no change
+2026-12-25T00:32:07Z,lex,person,Thomas_Slaveren,Q313838,2587155504,date of death (more precise)
+2026-12-25T00:32:08Z,ndb,person,124839169,Q92012,2587155513,source for place of death; source for religion; source for occupation
+2026-12-25T00:32:09Z,bpn,person,71121064,Q21545167,2587155521,source for place of birth; source for place of death
+2026-12-25T00:32:10Z,lex,person,Thomas_Sneum,Q4994705,2587155532,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:32:11Z,ndb,person,124839908,Q1782273,2587155542,source for religion; occupation
+2026-12-25T00:32:12Z,bpn,person,71126815,Q136471459,2587155553,source for date of birth; source for place of birth
+2026-12-25T00:32:13Z,lex,person,Thomas_Sopwith,Q1361332,2587155564,source for date of birth; source for date of death
+2026-12-25T00:32:14Z,ndb,person,124841384,Q2787750,2587155575,source for occupation
+2026-12-25T00:32:15Z,bpn,person,71127932,Q131582802,2587155583,place of birth; sex or gender
+2026-12-25T00:32:15Z,lex,person,Thomas_Stothard,Q2427494,,no change
+2026-12-25T00:32:16Z,ndb,person,12485026X,Q55123723,2587155594,place of death; religion; occupation; source for occupation
+2026-12-25T00:32:17Z,bpn,person,71129324,Q41318287,2587155606,source for place of death
+2026-12-25T00:32:17Z,lex,person,Thomas_Sydenham,Q559213,,no change
+2026-12-25T00:32:18Z,ndb,person,124853668,Q23062917,2587155618,source for place of birth; source for place of death; religion; occupation
+2026-12-25T00:32:19Z,bpn,person,71135968,Q46998202,2587155631,source for place of birth
+2026-12-25T00:32:20Z,lex,person,Thomas_Sørensen,Q211120,2587155642,source for date of birth
+2026-12-25T00:32:21Z,ndb,person,124855946,Q1566638,2587155650,source for place of death; source for religion; source for sibling
+2026-12-25T00:32:22Z,bpn,person,71136080,Q2096235,2587155664,source for place of birth; source for place of death
+2026-12-25T00:32:22Z,lex,person,Thomas_Tallis,Q207789,,no change
+2026-12-25T00:32:24Z,ndb,person,124856195,Q663613,2587155678,source for occupation
+2026-12-25T00:32:24Z,bpn,person,71138945,Q2182589,2587155692,source for place of birth
+2026-12-25T00:32:24Z,lex,person,Thomas_Telford,Q380875,,no change
+2026-12-25T00:32:25Z,ndb,person,124857701,Q1763464,2587155707,source for religion; source for occupation
+2026-12-25T00:32:26Z,bpn,person,71143358,Q110083207,2587155722,place of birth; place of death
+2026-12-25T00:32:26Z,lex,person,Thomas_Thaarup,Q6210244,,no change
+2026-12-25T00:32:27Z,ndb,person,124858147,Q2454821,2587155738,source for date of death; source for religion; source for occupation; occupation
+2026-12-25T00:32:28Z,bpn,person,71150193,Q27651584,2587155753,source for place of birth; source for place of death
+2026-12-25T00:32:28Z,lex,person,Thomas_Thomsen,Q105453928,,no change
+2026-12-25T00:32:29Z,ndb,person,124858244,Q1661647,2587155771,source for occupation
+2026-12-25T00:32:29Z,bpn,person,71155511,Q166379,,no change
+2026-12-25T00:32:39Z,lex,person,Thomas_Thorild,Q545604,2587155889,source for date of birth; source for date of death
+2026-12-25T00:32:40Z,ndb,person,124859801,Q108668,2587155902,source for date of birth; source for occupation; occupation
+2026-12-25T00:32:41Z,bpn,person,71159947,Q115792591,2587155918,source for place of birth; place of death
+2026-12-25T00:32:42Z,lex,person,Thomas_Tomkins,Q968698,2587155932,source for date of birth
+2026-12-25T00:32:43Z,ndb,person,124862748,Q55193165,2587155946,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:32:44Z,bpn,person,71163907,Q2199207,2587155961,source for place of birth; place of death (more precise)
+2026-12-25T00:32:45Z,lex,person,Thomas_Tooke,Q320600,2587155982,source for date of birth; source for date of death
+2026-12-25T00:32:46Z,ndb,person,124863752,Q55126773,2587155999,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T00:32:47Z,bpn,person,71164281,Q13725211,2587156011,source for place of birth; source for place of death
+2026-12-25T00:32:48Z,lex,person,Thomas_Troelsen,Q3121425,2587156025,source for date of birth
+2026-12-25T00:32:49Z,ndb,person,124864260,Q20741573,2587156038,source for occupation
+2026-12-25T00:32:49Z,bpn,person,71174643,Q2336675,,no change
+2026-12-25T00:32:50Z,lex,person,Thomas_Vilhelm_Garde,Q5751770,2587156051,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:32:51Z,ndb,person,124864309,Q57814,2587156062,source for date of birth; father
+2026-12-25T00:32:52Z,bpn,person,71180071,Q2264263,2587156081,source for place of birth; source for place of death
+2026-12-25T00:32:53Z,lex,person,Thomas_Vinterberg,Q314287,2587156097,source for date of birth
+2026-12-25T00:32:54Z,ndb,person,124865070,Q5550226,2587156108,source for occupation
+2026-12-25T00:32:55Z,bpn,person,71185047,Q18579560,2587156119,source for place of birth; source for place of death
+2026-12-25T00:32:56Z,lex,person,Thomas_Wassberg,Q195578,2587156131,other names; source for date of birth; source for place of birth
+2026-12-25T00:32:57Z,ndb,person,124868215,Q1692680,2587156138,source for occupation
+2026-12-25T00:32:58Z,bpn,person,71188333,Q2470843,2587156148,source for date of death; source for place of birth
+2026-12-25T00:32:59Z,lex,person,Thomas_Wedgwood,Q933545,2587156157,source for date of birth; source for date of death
+2026-12-25T00:33:00Z,ndb,person,124868304,Q55127709,2587156166,occupation
+2026-12-25T00:33:01Z,bpn,person,71188989,Q84594483,2587156172,source for place of birth
+2026-12-25T00:33:02Z,lex,person,Thomas_Weelkes,Q553908,2587156183,source for date of birth
+2026-12-25T00:33:03Z,ndb,person,124868878,Q702205,2587156193,source for date of birth; source for date of death; religion; source for father; source for mother; source for sibling; source for spouse
+2026-12-25T00:33:04Z,bpn,person,71194738,Q878674,2587156206,source for date of death
+2026-12-25T00:33:04Z,lex,person,Thomas_Weller,Q310131,,no change
+2026-12-25T00:33:05Z,ndb,person,124869084,Q1991572,2587156215,source for occupation
+2026-12-25T00:33:05Z,bpn,person,71194854,Q15407024,,no change
+2026-12-25T00:33:05Z,lex,person,Thomas_Wentworth_Strafford,Q336091,,no change
+2026-12-25T00:33:06Z,ndb,person,124869726,Q55125767,2587156225,source for place of birth; religion; source for occupation
+2026-12-25T00:33:07Z,bpn,person,71195844,Q63003100,2587156232,source for place of birth
+2026-12-25T00:33:08Z,lex,person,Thomas_White,Q7795062,2587156246,source for date of birth; source for date of death
+2026-12-25T00:33:09Z,ndb,person,124869777,Q94784906,2587156256,date of birth (more precise); date of death (more precise); source for place of birth; place of death; religion; occupation; father; child
+2026-12-25T00:33:10Z,bpn,person,71199895,Q15450432,2587156264,source for place of birth; source for place of death
+2026-12-25T00:33:10Z,lex,person,Thomas_William_Coke,Q5944748,,no change
+2026-12-25T00:33:11Z,ndb,person,124869785,Q55193021,2587156271,source for date of birth; source for date of death; religion; source for occupation; occupation
+2026-12-25T00:33:11Z,bpn,person,71203943,Q113127462,,no change
+2026-12-25T00:33:12Z,lex,person,Thomas_Willis,Q452335,2587156280,source for place of death
+2026-12-25T00:33:13Z,ndb,person,124870910,Q55125082,2587156289,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:33:13Z,bpn,person,71203982,Q108810469,,no change
+2026-12-25T00:33:14Z,lex,person,Thomas_Winding,Q613815,2587156301,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:33:15Z,ndb,person,124870961,Q55125591,2587156308,source for date of birth; source for date of death; religion; occupation
+2026-12-25T00:33:16Z,bpn,person,71210751,Q19802273,2587156319,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:33:16Z,lex,person,Thomas_Wolfe,Q314256,,no change
+2026-12-25T00:33:17Z,ndb,person,124872034,Q87572,2587156329,source for date of birth; source for date of death; religion; source for occupation; father; child
+2026-12-25T00:33:18Z,bpn,person,71211700,Q47482961,2587156337,source for date of birth; source for date of death
+2026-12-25T00:33:19Z,lex,person,Thomas_Wolsey,Q206512,2587156348,source for date of birth
+2026-12-25T00:33:20Z,ndb,person,124874614,Q1085685,2587156360,source for religion
+2026-12-25T00:50:18Z,bpn,person,71217074,Q2595451,2587162269,place of birth; place of death
+2026-12-25T00:50:19Z,lex,person,Thomas_Young,Q25820,2587162282,source for date of birth; source for date of death
+2026-12-25T00:50:20Z,ndb,person,124875130,Q55842868,2587162293,occupation
+2026-12-25T00:50:21Z,bpn,person,71218035,Q459423,2587162303,source for place of birth
+2026-12-25T00:50:22Z,lex,person,Thomas_Ziehe,Q106076,2587162310,source for date of birth; source for date of death
+2026-12-25T00:50:23Z,ndb,person,124875947,Q55126878,2587162315,source for date of birth
+2026-12-25T00:50:24Z,bpn,person,71219711,Q2652670,2587162323,source for place of death
+2026-12-25T00:50:24Z,lex,person,Thomas_de_Lally-Tollendal,Q1374634,,no change
+2026-12-25T00:50:25Z,ndb,person,124876099,Q75188931,2587162329,source for date of birth; source for date of death; source for religion
+2026-12-25T00:50:25Z,bpn,person,71222081,Q110081833,,no change
+2026-12-25T00:50:26Z,lex,person,Thomas_de_Maizière,Q57364,2587162341,source for date of birth; source for place of birth
+2026-12-25T00:50:27Z,ndb,person,124876153,Q21033602,2587162344,source for occupation; occupation
+2026-12-25T00:50:28Z,bpn,person,71228777,Q110518602,2587162354,place of death
+2026-12-25T00:50:29Z,lex,person,Thomas_de_Quincey,Q317160,2587162366,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:50:30Z,ndb,person,124878083,Q94754720,2587162372,source for occupation
+2026-12-25T00:50:31Z,bpn,person,71228985,Q1858305,2587162380,source for place of birth; source for place of death
+2026-12-25T00:50:32Z,lex,person,Thomas_von_Jessen,Q1296146,2587162389,source for date of death
+2026-12-25T00:50:33Z,ndb,person,124878687,Q99592,2587162395,source for occupation; occupation
+2026-12-25T00:50:34Z,bpn,person,71229812,Q2017832,2587162402,source for place of birth; source for place of death
+2026-12-25T00:50:34Z,lex,person,Thomas_von_Westen,Q329537,,no change
+2026-12-25T00:50:35Z,ndb,person,124879837,Q84081178,2587162412,source for date of birth; source for date of death; religion; occupation
+2026-12-25T00:50:36Z,bpn,person,71230301,Q2062041,2587162419,source for place of birth; source for place of death
+2026-12-25T00:50:37Z,lex,person,Thomasine_Gyllembourg,Q447836,2587162428,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:50:38Z,ndb,person,124880541,Q94797149,2587162434,source for place of birth; religion; occupation; source for occupation
+2026-12-25T00:50:39Z,bpn,person,71230382,Q113565360,2587162443,source for place of birth; source for place of death
+2026-12-25T00:50:39Z,lex,person,Thommy_Berggren,Q2362286,,no change
+2026-12-25T00:50:40Z,ndb,person,124881335,Q1694817,2587162452,source for date of death; source for place of death; occupation; sibling
+2026-12-25T00:50:41Z,bpn,person,71233569,Q24641225,2587162460,source for place of birth; source for place of death
+2026-12-25T00:50:42Z,lex,person,Thongloun_Sisoulith,Q58323,2587162471,source for date of birth
+2026-12-25T00:50:43Z,ndb,person,124881920,Q77539,2587162481,source for date of birth; source for date of death; religion; source for occupation; child
+2026-12-25T00:50:44Z,bpn,person,71236911,Q50285836,2587162492,place of birth
+2026-12-25T00:50:45Z,lex,person,Thor_A._Bak,Q12339262,2587162499,source for date of birth; source for date of death
+2026-12-25T00:50:46Z,ndb,person,124881947,Q1696233,2587162509,source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T00:50:47Z,bpn,person,71238063,Q6544486,2587162518,source for place of birth; source for place of death
+2026-12-25T00:50:48Z,lex,person,Thor_Bøgelund,Q110017140,2587162524,date of birth (more precise); date of death (more precise)
+2026-12-25T00:50:49Z,ndb,person,124882455,Q2416580,2587162535,source for date of birth; source for date of death; source for occupation
+2026-12-25T00:50:50Z,bpn,person,71247679,Q1698698,2587162543,source for place of birth
+2026-12-25T00:50:52Z,lex,person,Thor_Heyerdahl,Q133622,2587162555,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:50:52Z,ndb,person,124883532,Q1693260,2587162561,source for place of birth; religion; occupation
+2026-12-25T00:50:53Z,bpn,person,71253584,Q19798457,2587162568,source for place of birth; source for place of death
+2026-12-25T00:50:54Z,lex,person,Thor_Hushovd,Q209254,2587162579,source for date of birth; source for place of birth
+2026-12-25T00:50:55Z,ndb,person,124884288,Q98354,2587162590,source for date of birth; source for date of death; source for place of birth; source for place of death; source for child
+2026-12-25T00:50:56Z,bpn,person,71254847,Q1221267,2587162599,source for place of death
+2026-12-25T00:50:57Z,lex,person,Thor_Lange,Q971702,2587162608,source for date of birth; source for date of death
+2026-12-25T00:50:58Z,ndb,person,124884954,Q55123544,2587162619,religion; occupation
+2026-12-25T00:50:59Z,bpn,person,71270422,Q110082958,2587162627,source for place of birth; source for place of death
+2026-12-25T00:51:00Z,lex,person,Thor_Möger_Pedersen,Q984350,2587162635,source for date of birth
+2026-12-25T00:51:01Z,ndb,person,12488590X,Q123842,2587162647,source for place of birth; source for place of death; source for occupation; occupation; source for father
+2026-12-25T00:51:02Z,bpn,person,71270441,Q108657257,2587162657,source for date of death
+2026-12-25T00:51:03Z,lex,person,Thor_Pedersen,Q1371946,2587162666,source for date of birth
+2026-12-25T00:51:26Z,ndb,person,124886906,Q816920,2587162926,source for occupation
+2026-12-25T00:51:27Z,bpn,person,71271144,Q131618273,2587162941,place of birth; place of death; sex or gender
+2026-12-25T00:51:28Z,lex,person,Thor_Selzer,Q110721452,2587162956,source for date of birth; source for date of death
+2026-12-25T00:51:30Z,ndb,person,124887252,Q110991,2587162965,source for date of birth; source for date of death; source for place of death; religion
+2026-12-25T00:51:30Z,bpn,person,71275096,Q21637732,,no change
+2026-12-25T00:51:30Z,lex,person,Thor_Skov_Jørgensen,Q126372991,2587162972,source for date of birth; source for place of birth
+2026-12-25T00:51:31Z,ndb,person,124887589,Q1405776,2587162980,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation; father
+2026-12-25T00:51:32Z,bpn,person,71278703,Q73406014,2587162989,source for place of birth; source for place of death
+2026-12-25T00:51:33Z,lex,person,Thor_Sundby,Q15702087,2587162998,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:51:34Z,ndb,person,124888291,Q55126683,2587163010,source for date of birth; source for date of death; religion; occupation
+2026-12-25T00:51:36Z,bpn,person,71279915,Q2642895,2587163019,source for place of death
+2026-12-25T00:51:36Z,lex,person,Thor_Vilhjálmsson,Q357811,,no change
+2026-12-25T00:51:36Z,ndb,person,124888674,Q55126780,2587163027,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T00:51:37Z,bpn,person,71282029,Q74461878,2587163036,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:51:38Z,lex,person,Thora_Esche,Q20033393,2587163045,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:51:40Z,ndb,person,124889328,Q3828133,2587163059,source for date of birth; source for religion; occupation
+2026-12-25T00:51:41Z,bpn,person,71290262,Q83286328,2587163067,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:51:41Z,lex,person,Thora_Pedersen,Q60664580,,no change
+2026-12-25T00:51:42Z,ndb,person,124889379,Q698816,2587163075,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-25T00:51:42Z,bpn,person,71297215,Q1335224,,no change
+2026-12-25T00:51:42Z,lex,person,Thorald_Læssøe,Q12343137,2587163087,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:51:44Z,ndb,person,124890024,Q524105,2587163095,source for date of birth; source for date of death; religion; source for sibling
+2026-12-25T00:51:44Z,bpn,person,71297789,Q111653384,,no change
+2026-12-25T00:51:45Z,lex,person,Thoralf_Skolem,Q548080,2587163111,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:51:45Z,ndb,person,124891500,Q55194438,2587163118,occupation
+2026-12-25T00:51:46Z,bpn,person,71299211,Q113680790,2587163129,source for place of death
+2026-12-25T00:51:48Z,lex,person,Thorbjörn_Fälldin,Q53721,2587163139,other names; source for date of birth; source for date of death
+2026-12-25T00:51:49Z,ndb,person,124892698,Q1506628,2587163146,religion; occupation
+2026-12-25T00:51:50Z,bpn,person,71313441,Q13034914,2587163155,source for place of death
+2026-12-25T00:51:51Z,lex,person,Thorbjørn_Egner,Q721766,2587163167,source for date of birth; source for date of death
+2026-12-25T00:51:52Z,ndb,person,124896669,Q106084,2587163177,source for date of birth; source for date of death; source for place of death; source for occupation
+2026-12-25T00:51:53Z,bpn,person,71316324,Q69770,2587163186,source for date of birth; source for date of death
+2026-12-25T00:51:54Z,lex,person,Thorbjørn_Jagland,Q209611,2587163197,source for date of birth; source for place of birth
+2026-12-25T00:51:55Z,ndb,person,124899498,Q1873046,2587163204,source for place of death; religion; source for occupation
+2026-12-25T00:51:55Z,bpn,person,71317461,Q20031806,,no change
+2026-12-25T00:51:55Z,lex,person,Thorbjørn_Lausten,Q2428870,2587163211,source for date of birth
+2026-12-25T00:51:57Z,ndb,person,124899617,Q90469,2587163221,occupation
+2026-12-25T00:51:57Z,bpn,person,71318902,Q14519561,2587163228,source for place of death
+2026-12-25T00:51:58Z,lex,person,Thorbjørn_Olesen,Q1655711,2587163236,source for date of birth
+2026-12-25T00:51:59Z,ndb,person,124900089,Q16638328,2587163244,religion; source for occupation; source for sibling
+2026-12-25T00:52:01Z,bpn,person,71319393,Q21338894,2587163254,source for date of birth; source for date of death
+2026-12-25T00:52:01Z,lex,person,Thorkil_Kristensen,Q1668704,,no change
+2026-12-25T00:52:01Z,ndb,person,124902189,Q2367577,2587163261,source for religion
+2026-12-25T00:52:03Z,bpn,person,71323341,Q634184,2587163270,source for date of death; source for place of birth; source for place of death
+2026-12-25T00:52:04Z,lex,person,Thorkil_Vanggaard,Q12339278,2587163280,source for date of birth; source for date of death
+2026-12-25T00:52:05Z,ndb,person,124902316,Q15223279,2587163292,source for date of birth; source for date of death; source for place of death; religion; source for sibling
+2026-12-25T00:52:05Z,bpn,person,71323717,Q2797908,2587163297,place of birth; place of death
+2026-12-25T00:52:06Z,lex,person,Thorkild_Bjørnvig,Q472825,2587163308,other names; source for date of birth; source for date of death
+2026-12-25T00:52:08Z,ndb,person,124902847,Q21259693,2587163320,source for date of birth; source for occupation
+2026-12-25T00:52:08Z,bpn,person,71326221,Q2061839,2587163326,place of birth; place of death
+2026-12-25T00:52:16Z,lex,person,Thorkild_E._Jensen,Q12343140,,no change
+2026-12-25T00:52:16Z,ndb,person,124903371,Q3568238,2587163403,source for religion; source for occupation
+2026-12-25T00:52:17Z,bpn,person,71326647,Q18093124,2587163414,source for date of death; source for place of birth
+2026-12-25T00:52:18Z,lex,person,Thorkild_Fogde,Q89358501,2587163432,source for date of birth
+2026-12-25T00:52:19Z,ndb,person,12490341X,Q1037283,2587163442,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion; occupation; source for child
+2026-12-25T00:52:20Z,bpn,person,71328454,Q74461993,2587163458,source for place of birth; source for place of death
+2026-12-25T00:52:20Z,lex,person,Thorkild_Gravlund,Q5769400,,no change
+2026-12-25T00:52:21Z,ndb,person,124905137,Q29535473,2587163472,source for date of birth; religion; source for occupation
+2026-12-25T00:52:22Z,bpn,person,71329587,Q105037437,2587163485,source for date of birth; source for place of death
+2026-12-25T00:52:23Z,lex,person,Thorkild_Grosbøll,Q3894657,2587163495,source for date of birth; source for date of death
+2026-12-25T00:52:24Z,ndb,person,12490582X,Q1133878,2587163513,source for place of death; source for religion; source for occupation
+2026-12-25T00:52:25Z,bpn,person,71331058,Q96986570,2587163525,source for date of birth; source for date of death
+2026-12-25T00:52:26Z,lex,person,Thorkild_Hansen,Q370774,2587163541,source for date of birth; source for date of death
+2026-12-25T00:52:27Z,ndb,person,124906737,Q5883102,2587163554,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; father; source for child
+2026-12-25T00:52:28Z,bpn,person,71336137,Q28732609,2587163569,source for date of death; place of birth; place of death
+2026-12-25T00:52:29Z,lex,person,Thorkild_Henningsen,Q13533391,2587163579,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:52:30Z,ndb,person,124906761,Q1501644,2587163586,source for occupation
+2026-12-25T00:52:31Z,bpn,person,71338070,Q110083182,2587163593,place of birth; place of death
+2026-12-25T00:52:32Z,lex,person,Thorkild_I.A._Sørensen,Q57549603,2587163602,other names; source for date of birth; source for place of birth
+2026-12-25T00:52:33Z,ndb,person,124907075,Q94754981,2587163611,religion; occupation
+2026-12-25T00:52:34Z,bpn,person,71347242,Q2100921,2587163621,source for place of birth; source for place of death
+2026-12-25T00:52:35Z,lex,person,Thorkild_Jacobsen,Q7662926,2587163630,source for date of birth; source for date of death
+2026-12-25T00:52:36Z,ndb,person,124910726,Q55193283,2587163642,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-25T00:52:37Z,bpn,person,71348808,Q2090517,2587163653,source for date of birth; source for date of death; place of death
+2026-12-25T00:52:38Z,lex,person,Thorkild_Karring,Q59531643,2587163663,source for date of birth; source for date of death
+2026-12-25T00:52:39Z,ndb,person,124912974,Q366696,2587163673,source for date of death; source for place of death; religion; source for child
+2026-12-25T00:52:40Z,bpn,person,71356329,Q19587659,2587163685,source for place of birth; source for place of death
+2026-12-25T00:52:41Z,lex,person,Thorkild_Kjærgaard,Q12339284,2587163689,source for date of birth
+2026-12-25T00:52:42Z,ndb,person,124914632,Q1505930,2587163703,source for occupation
+2026-12-25T00:52:43Z,bpn,person,71359547,Q13428461,2587163710,source for date of death; source for place of birth; place of death
+2026-12-25T00:52:43Z,lex,person,Thorkild_Olsen,Q12339289,,no change
+2026-12-25T00:52:45Z,ndb,person,124915744,Q875076,2587163725,source for date of birth; source for occupation
+2026-12-25T00:52:45Z,bpn,person,71362903,Q13137762,2587163733,source for place of death
+2026-12-25T00:52:45Z,lex,person,Thorkild_Roose,Q6078449,,no change
+2026-12-25T00:52:47Z,ndb,person,124916430,Q1605463,2587163752,source for place of birth; religion; source for occupation; occupation; source for father; source for sibling; child
+2026-12-25T00:52:47Z,bpn,person,71365552,Q2529336,2587163758,source for place of death
+2026-12-25T00:52:48Z,lex,person,Thorkild_Rovsing,Q1390084,2587163772,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:52:49Z,ndb,person,124918255,Q26880640,2587163782,religion; source for occupation
+2026-12-25T00:52:49Z,bpn,person,71377353,Q27824839,,no change
+2026-12-25T00:52:50Z,lex,person,Thorkild_Simonsen,Q2428917,2587163795,source for date of birth; source for date of death
+2026-12-25T00:52:51Z,ndb,person,124919677,Q55194390,2587163804,source for date of death; religion; occupation
+2026-12-25T00:52:52Z,bpn,person,71378011,Q2288058,2587163816,place of birth
+2026-12-25T00:52:53Z,lex,person,Thorkild_Thyrring,Q7796248,2587163828,source for date of birth
+2026-12-25T00:52:54Z,ndb,person,124928269,Q53447,2587163838,source for date of death; religion
+2026-12-25T00:52:55Z,bpn,person,71378385,Q27276424,2587163848,place of birth; place of death
+2026-12-25T00:52:56Z,lex,person,Thorleif_Krarup,Q119891187,2587163863,source for date of birth
+2026-12-25T00:52:57Z,ndb,person,12493143X,Q2086799,2587163873,source for place of death; source for religion; source for occupation
+2026-12-25T00:52:58Z,bpn,person,71381804,Q47516548,2587163882,source for place of birth; source for place of death
+2026-12-25T00:52:59Z,lex,person,Thorleif_Schjelderup-Ebbe,Q966474,2587163893,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:53:00Z,ndb,person,124936482,Q55936713,2587163903,religion
+2026-12-25T00:53:12Z,bpn,person,71382445,Q110082832,,no change
+2026-12-25T00:53:12Z,lex,person,Thornton_Wilder,Q155087,,no change
+2026-12-25T00:53:12Z,ndb,person,124941214,Q330626,2587164029,source for place of birth; source for place of death; source for occupation
+2026-12-25T00:53:13Z,bpn,person,71387149,Q13035032,2587164041,source for date of birth; source for date of death
+2026-12-25T00:53:14Z,lex,person,Thorolf_Pedersen,Q6039339,2587164056,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:53:15Z,ndb,person,124941370,Q8016452,2587164065,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-25T00:53:16Z,bpn,person,71397063,Q131449014,2587164080,place of birth; place of death; sex or gender
+2026-12-25T00:53:16Z,lex,person,Thorstein_Petersen,Q738644,,no change
+2026-12-25T00:53:17Z,ndb,person,124946577,Q11709631,2587164097,date of baptism; religion; source for occupation
+2026-12-25T00:53:18Z,bpn,person,71397144,Q22806921,2587164114,source for place of birth; source for place of death
+2026-12-25T00:53:19Z,lex,person,Thorstein_Thomsen,Q12339297,2587164129,source for date of birth; source for date of death
+2026-12-25T00:53:20Z,ndb,person,124953204,Q15456801,2587164141,source for occupation; occupation
+2026-12-25T00:53:21Z,bpn,person,71403584,Q777165,2587164156,source for place of birth; source for place of death
+2026-12-25T00:53:23Z,lex,person,Thorstein_Veblen,Q73646,2587164172,source for date of birth; source for date of death
+2026-12-25T00:53:23Z,ndb,person,124953921,Q1728021,2587164183,source for date of birth; source for date of death; source for place of birth; source for place of death; source for father; source for child
+2026-12-25T00:53:24Z,bpn,person,71403719,Q2857055,2587164195,source for date of birth; source for place of death
+2026-12-25T00:53:25Z,lex,person,Thorsten_Jonsson,Q2429141,2587164206,other names; source for date of birth; source for date of death
+2026-12-25T00:53:26Z,ndb,person,12495748X,Q213821,2587164220,source for date of death
+2026-12-25T00:53:26Z,bpn,person,71408233,Q97927459,,no change
+2026-12-25T00:53:27Z,lex,person,Thorvald_Aagaard,Q3364096,2587164235,other names; source for date of birth; source for date of death
+2026-12-25T00:53:28Z,ndb,person,124958524,Q72364,2587164247,source for date of birth; religion
+2026-12-25T00:53:29Z,bpn,person,71408602,Q20753097,2587164259,source for place of death
+2026-12-25T00:53:30Z,lex,person,Thorvald_Bindesbøll,Q2711723,2587164270,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:53:31Z,ndb,person,12495877X,Q1959663,2587164276,religion; source for occupation; occupation
+2026-12-25T00:53:32Z,bpn,person,71414114,Q2803494,2587164285,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:53:33Z,lex,person,Thorvald_Boeck,Q3373789,2587164294,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:53:34Z,ndb,person,124962998,Q55126930,2587164300,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T00:53:35Z,bpn,person,71414268,Q56036060,2587164310,source for date of birth; source for date of death; place of death
+2026-12-25T00:53:36Z,lex,person,Thorvald_Ellegaard,Q1715455,2587164322,source for date of birth; source for date of death
+2026-12-25T00:53:37Z,ndb,person,124963722,Q105910,2587164333,source for place of birth; source for place of death; place of burial; occupation
+2026-12-25T00:53:38Z,bpn,person,71424460,Q29422259,2587164339,source for date of death; source for place of birth; source for place of death
+2026-12-25T00:53:40Z,lex,person,Thorvald_Erichsen,Q1027392,2587164349,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:53:40Z,ndb,person,12496477X,Q1308922,2587164355,source for date of birth; source for date of death; religion; occupation; child
+2026-12-25T00:53:41Z,bpn,person,71424935,Q3084097,2587164361,source for place of birth; place of death
+2026-12-25T00:53:42Z,lex,person,Thorvald_Jørgensen,Q3361858,2587164367,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:53:43Z,ndb,person,12496527X,Q6288143,2587164378,religion; source for occupation
+2026-12-25T00:53:43Z,bpn,person,71431829,Q354052,,no change
+2026-12-25T00:53:43Z,lex,person,Thorvald_Larsen,Q12343147,,no change
+2026-12-25T00:53:43Z,ndb,person,12496933X,Q55126218,,no change
+2026-12-25T00:53:44Z,bpn,person,71432020,Q133736631,2587164387,source for date of birth; place of birth; sex or gender
+2026-12-25T00:53:44Z,lex,person,Thorvald_Madsen,Q5971497,,no change
+2026-12-25T00:53:45Z,ndb,person,124969380,Q75837,2587164398,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; father
+2026-12-25T00:53:45Z,bpn,person,71441801,Q15968062,,no change
+2026-12-25T00:53:47Z,lex,person,Thorvald_Niss,Q2695064,2587164406,source for date of birth; source for date of death
+2026-12-25T00:53:48Z,ndb,person,124970826,Q57654,2587164416,source for date of birth; source for place of birth; source for religion; source for spouse; source for child
+2026-12-25T00:53:48Z,bpn,person,71442671,Q110082791,,no change
+2026-12-25T00:53:48Z,lex,person,Thorvald_Pedersen,Q12339309,2587164423,source for date of birth; source for date of death; source for place of birth
+2026-12-25T00:53:49Z,ndb,person,124971067,Q1296486,2587164432,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-25T00:53:50Z,bpn,person,71443588,Q13134788,2587164438,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:53:50Z,lex,person,Thorvald_Povlsen,Q12339312,,no change
+2026-12-25T00:55:07Z,ndb,person,124979394,Q1692655,2587164832,source for occupation
+2026-12-25T00:55:08Z,bpn,person,71443622,Q47526352,2587164848,source for place of birth
+2026-12-25T00:55:09Z,lex,person,Thorvald_Stauning,Q367557,2587164866,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:55:10Z,ndb,person,124979513,Q84855,2587164879,source for date of birth; source for date of death; occupation; source for occupation; source for child
+2026-12-25T00:55:11Z,bpn,person,71445810,Q130316404,2587164899,source for place of birth (existing reference completed); source for place of death (existing reference completed)
+2026-12-25T00:55:12Z,lex,person,Thorvald_Stoltenberg,Q377977,2587164915,source for date of birth; source for date of death
+2026-12-25T00:55:13Z,ndb,person,124982441,Q1462708,2587164935,NDB ID; source for date of birth
+2026-12-25T00:55:14Z,bpn,person,71446818,Q37508394,2587164949,source for place of birth; source for place of death
+2026-12-25T00:55:15Z,lex,person,Thorvaldur_Thoroddsen,Q3480131,2587164967,source for date of birth; source for place of death
+2026-12-25T00:55:16Z,ndb,person,124987885,Q63171,2587164984,place of burial; religion; source for father; source for sibling; source for child
+2026-12-25T00:55:17Z,bpn,person,71448549,Q18508404,2587165003,source for place of birth; source for place of death
+2026-12-25T00:55:18Z,lex,person,Thrasyllos_fra_Alexandria,Q20102083,2587165018,other names; date of death
+2026-12-25T00:55:19Z,ndb,person,124988474,Q1434600,2587165035,source for date of birth; source for occupation; father
+2026-12-25T00:55:19Z,bpn,person,71465388,Q313070,,no change
+2026-12-25T00:55:19Z,lex,person,Thrasymachos,Q320955,,no change
+2026-12-25T00:55:20Z,ndb,person,124995578,Q55194413,2587165055,religion; source for occupation
+2026-12-25T00:55:20Z,bpn,person,71471715,Q98148919,,no change
+2026-12-25T00:55:20Z,lex,person,Thue_W._Schwartz,Q51291438,,no change
+2026-12-25T00:55:21Z,ndb,person,124995802,Q1360559,2587165070,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T00:55:22Z,bpn,person,71473400,Q109997249,2587165082,source for date of birth; source for date of death
+2026-12-25T00:55:22Z,lex,person,Thukydid,Q41683,,no change
+2026-12-25T00:55:23Z,ndb,person,124996671,Q96134,2587165100,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for child
+2026-12-25T00:55:23Z,bpn,person,71474531,Q5216795,,no change
+2026-12-25T00:55:24Z,lex,person,Thure_Lindhardt,Q508739,2587165113,source for date of birth
+2026-12-25T00:55:25Z,ndb,person,124996965,Q1634422,2587165121,occupation
+2026-12-25T00:55:26Z,bpn,person,71475297,Q48080701,2587165129,source for place of birth
+2026-12-25T00:55:28Z,lex,person,Thurgood_Marshall,Q312348,2587165144,other names; source for date of birth; source for date of death
+2026-12-25T00:55:28Z,ndb,person,124997236,Q55127277,2587165151,source for date of birth; source for date of death; religion; occupation
+2026-12-25T00:55:29Z,bpn,person,71476115,Q1956212,2587165163,place of birth; place of death
+2026-12-25T00:55:30Z,lex,person,Thyge_Thygesen,Q12339333,2587165175,LEX ID Thyge_Thygesen deprecated (now LEX Thyge_Thygesen_-_operasanger); LEX ID Thyge_Thygesen_-_operasanger; source for date of death
+2026-12-25T00:55:31Z,ndb,person,124997767,Q123391,2587165186,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-25T00:55:31Z,bpn,person,71478162,Q20871134,,no change
+2026-12-25T00:55:32Z,lex,person,Thyra,Q217504,2587165192,source for date of birth; source for date of death
+2026-12-25T00:55:33Z,ndb,person,125000421,Q60730,2587165200,religion; source for occupation
+2026-12-25T00:55:33Z,bpn,person,71478573,Q3104116,,no change
+2026-12-25T00:55:34Z,lex,person,Thyra_Danebod,Q242395,2587165209,other names; source for date of death; source for place of death
+2026-12-25T00:55:35Z,ndb,person,125000820,Q2218585,2587165221,source for religion; source for occupation; occupation
+2026-12-25T00:55:36Z,bpn,person,71479044,Q3103962,2587165229,source for place of birth; source for place of death
+2026-12-25T00:55:37Z,lex,person,Thyra_Frank,Q12339343,2587165237,source for date of birth
+2026-12-25T00:55:38Z,ndb,person,12500172X,Q99435,2587165245,source for date of death; source for occupation
+2026-12-25T00:55:39Z,bpn,person,71483050,Q27660479,2587165255,source for date of birth; source for date of death
+2026-12-25T00:55:40Z,lex,person,Théodore_Aubanel,Q257956,2587165265,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:55:41Z,ndb,person,12500270X,Q55126329,2587165270,religion; source for occupation
+2026-12-25T00:55:42Z,bpn,person,71490284,Q64224580,2587165279,source for place of death
+2026-12-25T00:55:43Z,lex,person,Théodore_Chassériau,Q342467,2587165286,other names; source for date of birth; source for date of death; source for place of death
+2026-12-25T00:55:44Z,ndb,person,125002955,Q875264,2587165294,source for date of death; source for occupation; source for father; sibling
+2026-12-25T00:55:45Z,bpn,person,71494896,Q57151491,2587165301,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:55:47Z,lex,person,Théodore_Géricault,Q184212,2587165308,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T00:55:47Z,ndb,person,125003366,Q1819760,2587165320,source for date of birth; religion; source for occupation; father
+2026-12-25T00:55:48Z,bpn,person,71496010,Q21547899,2587165328,place of birth; place of death
+2026-12-25T00:56:42Z,lex,person,Théodore_Rousseau,Q310025,,no change
+2026-12-25T00:56:43Z,ndb,person,125004923,Q55125546,2587165878,source for date of birth; source for date of death; religion; occupation
+2026-12-25T00:56:43Z,bpn,person,71498005,Q3292880,,no change
+2026-12-25T00:56:44Z,lex,person,Théodore_de_Banville,Q312630,2587165888,source for date of birth; source for date of death; source for place of death
+2026-12-25T00:56:45Z,ndb,person,125007108,Q55126620,2587165893,source for date of death; religion
+2026-12-25T00:56:46Z,bpn,person,71499047,Q18093239,2587165898,source for place of birth; place of death
+2026-12-25T00:56:46Z,lex,person,Théodule_Ribot,Q768127,,no change
+2026-12-25T00:56:47Z,ndb,person,125011210,Q55126475,2587165908,religion; occupation
+2026-12-25T00:56:48Z,bpn,person,71499516,Q131480534,2587165919,place of death; sex or gender
+2026-12-25T00:56:49Z,lex,person,Théophile_Gautier,Q183713,2587165930,source for date of birth; source for date of death
+2026-12-25T00:56:50Z,ndb,person,125011296,Q2604246,2587165934,source for occupation
+2026-12-25T00:56:51Z,bpn,person,71500648,Q2428862,2587165944,place of birth; place of death
+2026-12-25T00:56:52Z,lex,person,Thøger_Birkeland,Q4992012,2587165955,source for date of birth; source for date of death
+2026-12-25T00:56:53Z,ndb,person,125021992,Q1511691,2587165964,source for date of birth; religion; source for occupation
+2026-12-25T00:56:53Z,bpn,person,71502264,Q13136515,,no change
+2026-12-25T00:56:54Z,lex,person,Thøger_Jensen,Q782317,2587165971,source for date of birth
+2026-12-25T00:56:55Z,ndb,person,125067887,Q18934839,2587165976,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T00:56:56Z,bpn,person,71510273,Q13135074,2587165985,place of birth; place of death
+2026-12-25T00:56:56Z,lex,person,Thøger_Larsen,Q323530,,no change
+2026-12-25T00:56:57Z,ndb,person,12509938X,Q55842860,2587165996,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-25T00:56:58Z,bpn,person,71510990,Q113659726,2587166009,source for place of birth; source for place of death
+2026-12-25T00:56:59Z,lex,person,Thøger_Olesen,Q12339346,2587166018,source for date of birth; source for date of death
+2026-12-25T00:57:00Z,ndb,person,125125437,Q15434426,2587166026,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; child; source for child
+2026-12-25T00:57:01Z,bpn,person,71516484,Q21708403,2587166034,source for place of birth; source for place of death
+2026-12-25T00:57:01Z,lex,person,Thøger_Thøgersen,Q12343164,,no change
+2026-12-25T00:57:02Z,ndb,person,125177828,Q1874660,2587166043,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-25T00:57:03Z,bpn,person,71516734,Q110081023,2587166052,source for place of birth; source for place of death
+2026-12-25T01:04:04Z,lex,person,Thưởng_Võ_Văn,Q10833302,2587168046,source for date of birth
+2026-12-25T01:04:05Z,ndb,person,125368402,Q55676304,2587168057,source for date of birth; source for date of death; source for place of death; source for occupation; source for sibling
+2026-12-25T01:04:05Z,bpn,person,71523022,Q2321287,,no change
+2026-12-25T01:04:05Z,lex,person,Tian_Jiyun,Q986606,,no change
+2026-12-25T01:04:06Z,ndb,person,125371063,Q95453,2587168069,source for date of birth; source for date of death; source for place of birth; source for sibling; source for child
+2026-12-25T01:04:06Z,bpn,person,71529807,Q2476024,,no change
+2026-12-25T01:04:06Z,lex,person,Tias_Eckhoff,Q497969,,no change
+2026-12-25T01:04:07Z,ndb,person,125427891,Q1732792,2587168087,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; father; source for child
+2026-12-25T01:04:08Z,bpn,person,71535749,Q13829144,2587168101,source for place of birth
+2026-12-25T01:04:08Z,lex,person,Tiberius,Q1407,,no change
+2026-12-25T01:04:09Z,ndb,person,125438508,Q1448904,2587168120,source for date of birth; source for place of birth; father; source for mother; source for child
+2026-12-25T01:04:10Z,bpn,person,71536082,Q131350312,2587168133,source for date of death; source for place of death
+2026-12-25T01:04:11Z,lex,person,Tibor_Scitovsky,Q742974,2587168155,source for date of birth; source for date of death
+2026-12-25T01:04:12Z,ndb,person,125482434,Q55842935,2587168167,source for date of birth; source for date of death; religion; occupation
+2026-12-25T01:04:13Z,bpn,person,71537734,Q109939537,2587168187,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T01:04:13Z,lex,person,Tibor_Varga,Q567359,,no change
+2026-12-25T01:04:14Z,ndb,person,125498888,Q19965249,2587168203,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T01:04:15Z,bpn,person,71548327,Q27869014,2587168223,place of birth; place of death
+2026-12-25T01:04:15Z,lex,person,Ticho_Parly,Q7800605,,no change
+2026-12-25T01:04:16Z,ndb,person,125517513,Q94785188,2587168237,date of birth (more precise); date of death (more precise); place of birth; place of death; religion; occupation
+2026-12-25T01:04:16Z,bpn,person,71556963,Q2956114,,no change
+2026-12-25T01:04:17Z,lex,person,Tiger_Woods,Q10993,2587168258,source for date of birth
+2026-12-25T01:04:18Z,ndb,person,125539444,Q30250770,2587168272,source for date of birth; source for date of death; source for place of death; occupation; father; child
+2026-12-25T01:05:12Z,bpn,person,71557520,Q95952996,2587168824,source for place of birth; source for place of death
+2026-12-25T01:05:12Z,lex,person,Tigran_Petrosjan,Q180636,,no change
+2026-12-25T01:05:13Z,ndb,person,125541600,Q55847052,2587168837,source for date of birth; source for date of death; source for place of birth
+2026-12-25T01:05:14Z,bpn,person,71565856,Q1820985,2587168849,source for place of birth; source for place of death
+2026-12-25T01:05:15Z,lex,person,Tikhon,Q469801,2587168865,other names
+2026-12-25T01:05:16Z,ndb,person,125549474,Q55847837,2587168880,date of birth (more precise); date of death (more precise); religion
+2026-12-25T01:05:17Z,bpn,person,71566822,Q18608121,2587168895,source for place of birth; source for place of death
+2026-12-25T01:05:19Z,lex,person,Tilda_Swinton,Q200534,2587168915,source for date of birth
+2026-12-25T01:05:19Z,ndb,person,12557133X,Q1466977,2587168930,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T01:05:19Z,bpn,person,71568158,Q14467107,,no change
+2026-12-25T01:05:20Z,lex,person,Tilo_Baumgärtel,Q1360374,2587168946,source for date of birth
+2026-12-25T01:05:21Z,ndb,person,1255777699,Q6179506,2587168965,source for date of birth; source for date of death; religion; occupation; source for occupation; spouse
+2026-12-25T01:05:21Z,bpn,person,71570323,Q2506040,,no change
+2026-12-25T01:05:23Z,lex,person,Tim_Berners-Lee,Q80,2587168988,other names; source for date of birth; source for place of birth
+2026-12-25T01:05:23Z,ndb,person,125599528,Q55676323,2587169003,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for father
+2026-12-25T01:05:24Z,bpn,person,71572154,Q385153,2587169025,source for place of birth; place of burial
+2026-12-25T01:05:24Z,lex,person,Tim_Buckley,Q378727,,no change
+2026-12-25T01:05:25Z,ndb,person,125603096,Q1599066,2587169045,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; source for occupation; occupation; spouse
+2026-12-25T01:05:25Z,bpn,person,71574266,Q19680772,,no change
+2026-12-25T01:05:25Z,lex,person,Tim_Burton,Q56008,,no change
+2026-12-25T01:05:26Z,ndb,person,125608012,Q102600,2587169064,source for date of birth; source for date of death; source for place of birth; source for mother; source for sibling
+2026-12-25T01:05:27Z,bpn,person,71581101,Q98155875,2587169087,source for place of birth; source for place of death
+2026-12-25T01:05:28Z,lex,person,Tim_Christensen,Q2131013,2587169104,source for date of birth
+2026-12-25T01:05:29Z,ndb,person,125608039,Q101167,2587169125,source for date of birth; source for date of death; source for place of birth; occupation; source for occupation; source for mother; source for sibling
+2026-12-25T01:05:29Z,bpn,person,71582927,Q21553354,,no change
+2026-12-25T01:05:29Z,lex,person,Tim_Feldmann,Q43236222,,no change
+2026-12-25T01:05:30Z,ndb,person,125614101,Q363690,2587169136,source for date of birth; source for date of death; source for place of birth; occupation; source for father
+2026-12-25T01:05:31Z,bpn,person,71583525,Q15882202,2587169153,source for place of birth; source for place of death
+2026-12-25T01:05:31Z,lex,person,Tim_Frederiksen,Q4492568,,no change
+2026-12-25T01:05:32Z,ndb,person,125614993,Q19243503,2587169166,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; father
+2026-12-25T01:05:33Z,bpn,person,71592657,Q5493242,2587169179,source for date of death; source for place of death
+2026-12-25T01:05:33Z,lex,person,Tim_Krabbé,Q352975,,no change
+2026-12-25T01:05:34Z,ndb,person,125623852,Q95586,2587169190,source for date of birth; source for date of death; source for place of birth; religion; source for occupation
+2026-12-25T01:05:36Z,bpn,person,71594465,Q41314403,2587169208,source for place of death
+2026-12-25T01:05:37Z,lex,person,Tim_Rice,Q298295,2587169218,other names; source for date of birth
+2026-12-25T01:05:37Z,ndb,person,125630816,Q71116,2587169226,source for date of birth; source for date of death; source for place of birth; source for occupation; source for sibling
+2026-12-25T01:05:38Z,bpn,person,71596832,Q2762845,2587169236,place of birth; place of death
+2026-12-25T01:05:38Z,lex,person,Tim_Robbins,Q95048,,no change
+2026-12-25T01:05:39Z,ndb,person,12567452X,Q55847079,2587169243,date of birth (more precise); date of death (more precise); place of birth; place of death; religion
+2026-12-25T01:05:40Z,bpn,person,71600630,Q1902844,2587169252,source for place of birth; source for place of death
+2026-12-25T01:05:40Z,lex,person,Tim_Roth,Q203804,,no change
+2026-12-25T01:05:41Z,ndb,person,125706871,Q72524,2587169267,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for father; source for child
+2026-12-25T01:05:42Z,bpn,person,71608694,Q110082973,2587169274,place of birth
+2026-12-25T01:05:42Z,lex,person,Tim_Rushton,Q7804205,,no change
+2026-12-25T01:05:43Z,ndb,person,125710844,Q55842916,2587169284,source for date of birth (existing reference completed); source for date of death (existing reference completed); source for father; source for child (existing reference completed)
+2026-12-25T01:05:44Z,bpn,person,71619051,Q2689391,2587169291,source for date of death; source for place of birth; source for place of death
+2026-12-25T01:05:46Z,lex,person,Tim_Walz,Q2434360,2587169306,source for date of birth
+2026-12-25T01:05:46Z,ndb,person,12576250X,Q110644,2587169316,source for date of birth; source for date of death; religion
+2026-12-25T01:05:47Z,bpn,person,71620820,Q110039175,2587169327,place of birth
+2026-12-25T01:05:47Z,lex,person,Tim_White,Q955500,,no change
