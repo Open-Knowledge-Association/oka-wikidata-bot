@@ -186099,3 +186099,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-25T07:45:24Z,bpn,person,85833360,Q53507256,2587378452,source for date of birth; source for place of birth; source for place of death
 2026-12-25T07:45:25Z,ndb,person,13619284X,Q1704484,2587378461,source for date of birth; source for date of death; religion; occupation; father; child
 2026-12-25T07:45:26Z,bpn,person,85837805,Q55875401,2587378470,place of birth
+2026-12-25T07:46:41Z,ndb,person,136193110,Q1511482,2587379236,source for occupation
+2026-12-25T07:46:41Z,bpn,person,85841908,Q98456471,,no change
+2026-12-25T07:46:42Z,ndb,person,136193587,Q12028681,2587379245,source for date of birth; source for date of death; source for place of birth; religion; source for occupation
+2026-12-25T07:46:43Z,bpn,person,85843052,Q27661435,2587379254,place of birth; place of death
+2026-12-25T07:46:44Z,ndb,person,136194133,Q822304,2587379266,source for place of death; religion; occupation
+2026-12-25T07:46:45Z,bpn,person,85850418,Q82571023,2587379276,date of birth (more precise); date of death (more precise); source for place of death
+2026-12-25T07:46:46Z,ndb,person,13619432X,Q506634,2587379286,source for date of death
+2026-12-25T07:46:47Z,bpn,person,85854063,Q122936671,2587379298,source for date of birth; source for date of death; place of birth
+2026-12-25T07:46:48Z,ndb,person,136194974,Q1539941,2587379309,source for date of birth; source for date of death; religion
+2026-12-25T07:46:49Z,bpn,person,85855892,Q60234520,2587379322,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:46:50Z,ndb,person,136195091,Q61967,2587379333,source for date of birth; source for place of death; religion; source for sibling; source for child
+2026-12-25T07:46:51Z,bpn,person,85865989,Q4458784,2587379349,source for place of birth
+2026-12-25T07:46:52Z,ndb,person,136197590,Q2162565,2587379356,source for place of death; religion; source for occupation
+2026-12-25T07:46:53Z,bpn,person,85870094,Q15873957,2587379368,source for place of birth; source for place of death
+2026-12-25T07:46:54Z,ndb,person,136198376,Q1694095,2587379377,source for date of birth; source for date of death; occupation
+2026-12-25T07:46:55Z,bpn,person,85871926,Q2858494,2587379390,source for place of birth; source for place of death
+2026-12-25T07:46:56Z,ndb,person,136198600,Q667966,2587379398,religion
+2026-12-25T07:46:56Z,bpn,person,85872672,Q3111759,,no change
+2026-12-25T07:46:57Z,ndb,person,136200117,Q683340,2587379408,religion
+2026-12-25T07:46:58Z,bpn,person,85876987,Q2605817,2587379416,source for place of birth
+2026-12-25T07:46:59Z,ndb,person,136200141,Q1059993,2587379426,religion; source for child
+2026-12-25T07:47:00Z,bpn,person,85878791,Q41327679,2587379437,source for place of birth
+2026-12-25T07:47:01Z,ndb,person,136200214,Q714885,2587379447,religion
+2026-12-25T07:47:02Z,bpn,person,85882464,Q29559495,2587379455,source for place of birth; source for place of death
+2026-12-25T07:47:03Z,ndb,person,136200354,Q55842827,2587379466,source for date of birth; source for date of death; source for place of death; source for occupation; father; sibling
+2026-12-25T07:47:04Z,bpn,person,85884907,Q16191396,2587379476,source for place of birth; source for place of death
+2026-12-25T07:47:05Z,ndb,person,136201172,Q313373,2587379489,religion
+2026-12-25T07:47:06Z,bpn,person,85886655,Q5125007,2587379498,source for place of birth; source for place of death
+2026-12-25T07:47:07Z,ndb,person,136201504,Q64595,2587379509,source for date of birth; source for date of death; source for father; source for child
+2026-12-25T07:47:08Z,bpn,person,85887346,Q21553424,2587379522,place of birth; place of death
+2026-12-25T07:47:09Z,ndb,person,13620161X,Q66594,2587379533,source for place of birth; religion; source for father; source for mother; source for sibling; source for child
+2026-12-25T07:47:09Z,bpn,person,85888202,Q65913627,,no change
+2026-12-25T07:47:09Z,ndb,person,136201733,Q64228,,no change
+2026-12-25T07:47:10Z,bpn,person,85893173,Q2414646,2587379542,source for place of birth; source for place of death
+2026-12-25T07:47:11Z,ndb,person,136201814,Q1460223,2587379554,source for date of birth; source for date of death; religion; father; source for child
+2026-12-25T07:47:12Z,bpn,person,85895157,Q55804845,2587379566,source for place of birth; source for place of death
+2026-12-25T07:47:13Z,ndb,person,136202268,Q896255,2587379580,source for date of death; source for religion; source for occupation
+2026-12-25T07:47:14Z,bpn,person,85916286,Q20856157,2587379592,source for place of birth; source for place of death
+2026-12-25T07:47:15Z,ndb,person,136202322,Q1696806,2587379605,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T07:47:16Z,bpn,person,85916898,Q19744441,2587379617,source for date of birth; source for place of birth
+2026-12-25T07:47:17Z,ndb,person,136202578,Q349270,2587379631,occupation
+2026-12-25T07:47:18Z,bpn,person,85921907,Q18508255,2587379643,source for place of birth; source for place of death
+2026-12-25T07:47:19Z,ndb,person,136203078,Q21515878,2587379659,source for date of birth; source for date of death; source for place of death; religion; source for occupation; occupation
+2026-12-25T07:47:19Z,bpn,person,85926129,Q57151176,,no change
+2026-12-25T07:47:20Z,ndb,person,136203280,Q595488,2587379670,date of baptism; source for date of death; religion; occupation; source for sibling
+2026-12-25T07:47:20Z,bpn,person,85928534,Q110506199,,no change
+2026-12-25T07:47:21Z,ndb,person,136213383,Q55125192,2587379686,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:47:22Z,bpn,person,85931663,Q24190630,2587379695,source for place of birth; source for place of death
+2026-12-25T07:47:22Z,ndb,person,136213782,Q94850108,,no change
+2026-12-25T07:47:23Z,bpn,person,85932167,Q2100582,2587379709,source for place of birth; source for place of death
+2026-12-25T07:48:19Z,ndb,person,136213995,Q1503418,2587380289,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; religion; occupation; father; mother; sibling; source for spouse; child
+2026-12-25T07:48:19Z,bpn,person,85937256,Q3383224,,no change
+2026-12-25T07:48:20Z,ndb,person,136214320,Q55127710,2587380302,source for date of birth; source for date of death; source for place of death; religion; occupation; source for sibling
+2026-12-25T07:48:20Z,bpn,person,85940457,Q174329,,no change
+2026-12-25T07:48:20Z,ndb,person,136214495,Q55842897,2587380315,date of birth (more precise); date of death (more precise); religion
+2026-12-25T07:48:21Z,bpn,person,85953741,Q13135858,2587380327,source for place of birth; place of death
+2026-12-25T07:48:23Z,ndb,person,136214665,Q24756867,2587380339,religion; source for occupation; father
+2026-12-25T07:48:24Z,bpn,person,85956091,Q1822742,2587380352,source for place of birth; source for place of death
+2026-12-25T07:48:25Z,ndb,person,13621486X,Q1637724,2587380362,source for date of death; source for religion; source for occupation
+2026-12-25T07:48:25Z,bpn,person,85962423,Q13137039,,no change
+2026-12-25T07:48:26Z,ndb,person,136214908,Q75231,2587380372,source for date of birth; source for occupation
+2026-12-25T07:48:27Z,bpn,person,85967026,Q21973846,2587380386,source for date of birth; source for date of death; source for place of death
+2026-12-25T07:48:28Z,ndb,person,136214924,Q19279996,2587380397,date of birth (more precise); source for date of death; source for place of death; religion; source for occupation; source for sibling; sibling
+2026-12-25T07:48:28Z,bpn,person,85969091,Q118137161,,no change
+2026-12-25T07:48:29Z,ndb,person,136215734,Q62090785,2587380409,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-25T07:48:30Z,bpn,person,85970277,Q1750379,2587380418,source for place of birth; source for place of death
+2026-12-25T07:48:31Z,ndb,person,136215742,Q55124909,2587380433,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; sibling
+2026-12-25T07:48:32Z,bpn,person,85974134,Q13137671,2587380446,source for date of death; source for place of birth; source for place of death
+2026-12-25T07:48:32Z,ndb,person,136215939,Q1466802,2587380461,source for date of birth; source for date of death; religion; source for occupation; father
+2026-12-25T07:48:32Z,bpn,person,85976542,Q983354,,no change
+2026-12-25T07:48:34Z,ndb,person,136216013,Q2060312,2587380476,source for place of birth; religion; source for occupation; source for sibling
+2026-12-25T07:48:35Z,bpn,person,85981886,Q2358741,2587380490,source for place of birth; source for place of death
+2026-12-25T07:48:36Z,ndb,person,136216080,Q65032673,2587380502,place of death; religion; source for occupation; sibling
+2026-12-25T07:48:36Z,bpn,person,85984390,Q21645701,,no change
+2026-12-25T07:48:37Z,ndb,person,136216099,Q3298757,2587380515,religion; source for occupation; sibling
+2026-12-25T07:48:38Z,bpn,person,85984567,Q18434605,2587380523,source for place of birth; source for place of death
+2026-12-25T07:48:38Z,ndb,person,136216161,Q2433248,2587380532,source for date of birth; source for place of death
+2026-12-25T07:48:38Z,bpn,person,85995443,Q768093,,no change
+2026-12-25T07:48:40Z,ndb,person,136217893,Q55847664,2587380543,source for date of death; source for place of death; source for occupation
+2026-12-25T07:48:41Z,bpn,person,86003605,Q956934,2587380552,source for place of birth; source for place of death
+2026-12-25T07:48:42Z,ndb,person,136217966,Q86877,2587380563,source for date of birth; source for place of death; source for religion; source for occupation
+2026-12-25T07:48:43Z,bpn,person,86004746,Q22674834,2587380575,source for date of birth; source for place of birth; place of burial
+2026-12-25T07:48:44Z,ndb,person,136218903,Q4197825,2587380585,religion
+2026-12-25T07:48:45Z,bpn,person,86010954,Q28869671,2587380597,source for place of birth; source for place of death
+2026-12-25T07:48:46Z,ndb,person,136219403,Q2646229,2587380604,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T07:48:47Z,bpn,person,86012205,Q3154755,2587380615,source for place of birth; place of death
+2026-12-25T07:48:48Z,ndb,person,136219519,Q55842899,2587380623,source for date of birth; source for date of death; religion; child
+2026-12-25T07:48:49Z,bpn,person,86019166,Q6149109,2587380636,source for place of birth; source for place of death
+2026-12-25T07:48:50Z,ndb,person,136220118,Q1576520,2587380645,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; father
+2026-12-25T07:48:51Z,bpn,person,86020603,Q107053150,2587380660,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:48:52Z,ndb,person,136220231,Q123125,2587380671,source for date of death; source for religion; source for occupation
+2026-12-25T07:48:53Z,bpn,person,86031792,Q57986102,2587380683,source for place of death
+2026-12-25T07:48:54Z,ndb,person,136221173,Q1871637,2587380694,source for date of birth; source for place of birth; source for occupation; source for child
+2026-12-25T07:48:54Z,bpn,person,86033944,Q247005,,no change
+2026-12-25T07:48:55Z,ndb,person,136221270,Q1607584,2587380702,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T07:48:56Z,bpn,person,86034016,Q63004291,2587380710,source for place of birth
+2026-12-25T07:48:57Z,ndb,person,136221319,Q23060799,2587380722,source for date of birth; source for date of death; source for place of death; religion; source for father; child; source for child
+2026-12-25T07:48:58Z,bpn,person,86034288,Q5233867,2587380732,source for date of death; place of birth; place of death
+2026-12-25T07:48:58Z,ndb,person,136221467,Q55842900,,no change
+2026-12-25T07:48:59Z,bpn,person,86042726,Q41264238,2587380742,source for place of birth; source for place of death
+2026-12-25T07:49:59Z,ndb,person,136221572,Q23038288,2587381356,source for date of birth; source for date of death; religion; occupation; source for occupation
+2026-12-25T07:50:00Z,bpn,person,86048306,Q43301963,2587381367,source for place of birth; source for place of death
+2026-12-25T07:50:01Z,ndb,person,136221831,Q16887990,2587381381,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation
+2026-12-25T07:50:02Z,bpn,person,86050541,Q2187364,2587381389,source for place of death
+2026-12-25T07:50:03Z,ndb,person,136221858,Q764776,2587381398,religion
+2026-12-25T07:50:03Z,bpn,person,86054775,Q19898865,,no change
+2026-12-25T07:50:04Z,ndb,person,136223044,Q11727588,2587381408,source for place of death; religion; source for occupation; source for child
+2026-12-25T07:50:05Z,bpn,person,86055556,Q59652836,2587381416,place of death
+2026-12-25T07:50:06Z,ndb,person,136223354,Q94869043,2587381425,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for father; sibling
+2026-12-25T07:50:07Z,bpn,person,86064697,Q110082300,2587381438,place of birth
+2026-12-25T07:50:08Z,ndb,person,136223699,Q55847673,2587381447,date of birth (more precise); date of death (more precise); place of birth; religion; source for occupation; occupation
+2026-12-25T07:50:08Z,bpn,person,86065882,Q58069454,,no change
+2026-12-25T07:50:09Z,ndb,person,136223753,Q1679470,2587381455,date of birth (more precise); source for date of death; source for religion; source for occupation
+2026-12-25T07:50:09Z,bpn,person,86068037,Q38120747,,no change
+2026-12-25T07:50:10Z,ndb,person,13622377X,Q1038186,2587381466,source for date of birth; source for date of death; source for place of birth; source for place of death; father
+2026-12-25T07:50:11Z,bpn,person,86070355,Q15943526,2587381478,source for place of birth; source for place of death
+2026-12-25T07:50:12Z,ndb,person,136223842,Q55904874,2587381488,source for place of birth; religion; sibling
+2026-12-25T07:50:13Z,bpn,person,86073584,Q2736340,2587381498,source for place of death
+2026-12-25T07:50:14Z,ndb,person,136230563,Q1597848,2587381507,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-25T07:50:15Z,bpn,person,86079385,Q137181393,2587381517,source for date of birth
+2026-12-25T07:50:16Z,ndb,person,136231020,Q1463315,2587381529,source for occupation
+2026-12-25T07:50:16Z,bpn,person,86079581,Q41326627,,no change
+2026-12-25T07:50:17Z,ndb,person,13623139X,Q1697615,2587381541,religion
+2026-12-25T07:50:17Z,bpn,person,86081903,Q21553425,,no change
+2026-12-25T07:50:18Z,ndb,person,136231454,Q22670780,2587381555,source for date of birth; source for date of death; source for place of birth; religion; occupation; father
+2026-12-25T07:50:19Z,bpn,person,86091584,Q104028300,2587381566,source for date of birth; place of birth
+2026-12-25T07:50:20Z,ndb,person,136231683,Q15059812,2587381579,source for date of birth; source for date of death; source for place of death; source for child
+2026-12-25T07:50:21Z,bpn,person,86094948,Q67922098,2587381590,source for place of birth; source for place of death
+2026-12-25T07:50:22Z,ndb,person,136231721,Q55125138,2587381601,source for date of birth; source for date of death; religion; occupation
+2026-12-25T07:50:22Z,bpn,person,86095785,Q112612092,,no change
+2026-12-25T07:50:23Z,ndb,person,136232213,Q15490918,2587381613,source for date of birth; source for date of death
+2026-12-25T07:50:24Z,bpn,person,86101092,Q41089640,2587381620,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:50:25Z,ndb,person,136232264,Q55123342,2587381629,religion; occupation
+2026-12-25T07:50:26Z,bpn,person,86101537,Q2375666,2587381638,source for place of birth; source for place of death
+2026-12-25T07:50:26Z,ndb,person,136233228,Q1389831,,no change
+2026-12-25T07:50:27Z,bpn,person,86104238,Q2563620,2587381647,source for place of death
+2026-12-25T07:50:28Z,ndb,person,136233244,Q1695563,2587381658,source for date of birth
+2026-12-25T07:50:29Z,bpn,person,86105610,Q133584779,2587381670,date of birth (more precise); date of death; place of birth; place of death; sex or gender
+2026-12-25T07:50:30Z,ndb,person,136233279,Q1329081,2587381678,source for occupation
+2026-12-25T07:50:30Z,bpn,person,86107275,Q24204045,,no change
+2026-12-25T07:50:31Z,ndb,person,136234518,Q1359911,2587381692,source for date of death; source for place of death; religion; father; sibling; spouse; source for child
+2026-12-25T07:50:32Z,bpn,person,86108588,Q21545520,2587381702,source for place of birth; source for place of death
+2026-12-25T07:50:33Z,ndb,person,13623920X,Q17322128,2587381712,source for occupation
+2026-12-25T07:50:34Z,bpn,person,86109825,Q13137574,2587381724,source for place of death
+2026-12-25T07:50:35Z,ndb,person,136239242,Q17322142,2587381736,religion; source for occupation
+2026-12-25T07:50:36Z,bpn,person,86114029,Q105964029,2587381747,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:50:37Z,ndb,person,136239269,Q26279967,2587381758,source for occupation
+2026-12-25T07:50:38Z,bpn,person,86115865,Q26271713,2587381767,source for date of death; source for place of birth; source for place of death
+2026-12-25T07:50:39Z,ndb,person,136240194,Q55125155,2587381780,source for date of birth; source for date of death; source for occupation; occupation
+2026-12-25T07:50:40Z,bpn,person,86116316,Q29557574,2587381795,source for place of death
+2026-12-25T07:50:48Z,ndb,person,136240666,Q2558953,2587381896,religion; source for occupation
+2026-12-25T07:50:48Z,bpn,person,86120179,Q2197654,,no change
+2026-12-25T07:50:49Z,ndb,person,136241220,Q55127727,2587381907,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:50:50Z,bpn,person,86122987,Q41310813,2587381916,source for place of birth; source for place of death
+2026-12-25T07:50:51Z,ndb,person,136241395,Q1696386,2587381927,source for occupation
+2026-12-25T07:50:51Z,bpn,person,86123325,Q104721855,,no change
+2026-12-25T07:50:52Z,ndb,person,136241484,Q4820859,2587381934,occupation
+2026-12-25T07:50:53Z,bpn,person,86124343,Q41271534,2587381944,source for place of birth
+2026-12-25T07:50:54Z,ndb,person,136241794,Q55127729,2587381954,source for date of death; source for occupation
+2026-12-25T07:50:55Z,bpn,person,86141935,Q57151126,2587381964,source for date of birth
+2026-12-25T07:50:56Z,ndb,person,136241948,Q1545110,2587381974,source for date of birth; source for date of death; source for place of death; occupation
+2026-12-25T07:50:57Z,bpn,person,86146805,Q55801589,2587381984,source for place of death
+2026-12-25T07:50:58Z,ndb,person,136244750,Q568757,2587381995,source for place of birth; source for child
+2026-12-25T07:50:59Z,bpn,person,86149039,Q1818797,2587382003,source for place of birth; source for place of death
+2026-12-25T07:51:00Z,ndb,person,136245226,Q1539311,2587382012,source for date of birth; source for occupation
+2026-12-25T07:51:01Z,bpn,person,86152591,Q82571548,2587382023,source for date of birth; source for date of death; source for place of birth
+2026-12-25T07:51:02Z,ndb,person,136249507,Q1677524,2587382030,source for date of birth; child
+2026-12-25T07:51:03Z,bpn,person,86155375,Q28924400,2587382041,source for place of birth; source for place of death
+2026-12-25T07:51:04Z,ndb,person,136250122,Q55842908,2587382049,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-25T07:51:04Z,bpn,person,86164275,Q2124674,,no change
+2026-12-25T07:51:05Z,ndb,person,136250858,Q1694838,2587382061,source for place of birth; source for place of death; religion
+2026-12-25T07:51:06Z,bpn,person,86167097,Q2611171,2587382073,date of baptism; source for place of death
+2026-12-25T07:51:07Z,ndb,person,136251323,Q1635280,2587382083,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for father; sibling
+2026-12-25T07:51:08Z,bpn,person,86181372,Q118347081,2587382095,source for date of birth
+2026-12-25T07:51:09Z,ndb,person,136251862,Q1256636,2587382106,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T07:51:10Z,bpn,person,86185781,Q108880898,2587382114,source for date of birth; source for date of death; source for place of death
+2026-12-25T07:51:11Z,ndb,person,136252362,Q120600,2587382123,source for date of death; source for place of death; religion
+2026-12-25T07:51:12Z,bpn,person,86186618,Q108098666,2587382131,source for date of death
+2026-12-25T07:51:13Z,ndb,person,13625361X,Q626385,2587382143,date of birth (more precise); source for date of death; religion; source for occupation
+2026-12-25T07:51:14Z,bpn,person,86189098,Q4974447,2587382152,place of burial
+2026-12-25T07:51:15Z,ndb,person,136254497,Q22070230,2587382164,source for date of birth; source for date of death; religion; occupation; sibling; source for child
+2026-12-25T07:51:16Z,bpn,person,86196986,Q2265635,2587382171,source for place of birth; source for place of death
+2026-12-25T07:51:17Z,ndb,person,136255582,Q121376,2587382181,source for occupation
+2026-12-25T07:51:18Z,bpn,person,86198391,Q102313344,2587382192,place of birth; place of death
+2026-12-25T07:51:19Z,ndb,person,136259928,Q567071,2587382204,source for place of death; source for occupation
+2026-12-25T07:51:20Z,bpn,person,86201789,Q2929101,2587382211,source for place of birth; source for place of death
+2026-12-25T07:51:21Z,ndb,person,136262023,Q55193191,2587382220,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:51:22Z,bpn,person,86206756,Q51883384,2587382232,source for place of birth; source for place of death
+2026-12-25T07:51:23Z,ndb,person,13626297X,Q94869756,2587382241,source for date of birth; source for date of death; source for place of birth; source for place of death; source for religion
+2026-12-25T07:51:24Z,bpn,person,86207242,Q17907840,2587382255,source for place of death
+2026-12-25T07:51:25Z,ndb,person,136263135,Q94869775,2587382268,date of birth (more precise); date of death (more precise); place of birth; place of death; source for occupation
+2026-12-25T07:51:25Z,bpn,person,86217315,Q28064418,,no change
+2026-12-25T07:51:26Z,ndb,person,13626347X,Q696784,2587382281,religion
+2026-12-25T07:51:27Z,bpn,person,86220185,Q139250641,2587382291,source for date of birth; source for date of death; source for place of death
+2026-12-25T07:51:28Z,ndb,person,136263771,Q55131057,2587382301,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:51:29Z,bpn,person,86228287,Q108874806,2587382311,source for date of birth; source for place of birth
+2026-12-25T07:51:29Z,ndb,person,136268676,Q2947695,,no change
+2026-12-25T07:51:30Z,bpn,person,86233025,Q106948999,2587382322,source for date of birth; source for date of death (existing reference completed); source for place of birth
+2026-12-25T07:51:31Z,ndb,person,136269702,Q1430021,2587382331,source for date of birth; source for date of death; source for place of birth; source for occupation; source for father
+2026-12-25T07:51:32Z,bpn,person,86233199,Q55835669,2587382341,source for place of birth; source for place of death
+2026-12-25T07:52:26Z,ndb,person,136269796,Q55842909,2587382863,date of birth (more precise); date of death (more precise); occupation
+2026-12-25T07:52:27Z,bpn,person,86237605,Q6134284,2587382872,source for date of birth; source for date of death; source for place of birth
+2026-12-25T07:52:28Z,ndb,person,136270018,Q362755,2587382885,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father
+2026-12-25T07:52:29Z,bpn,person,86249948,Q29268249,2587382897,source for place of birth; source for place of death
+2026-12-25T07:52:30Z,ndb,person,136270166,Q1228648,2587382910,source for date of birth; source for date of death; source for occupation; father
+2026-12-25T07:52:31Z,bpn,person,86255142,Q24073727,2587382925,source for place of death
+2026-12-25T07:52:32Z,ndb,person,136270557,Q106342,2587382937,source for date of death; place of burial; source for religion; source for occupation
+2026-12-25T07:52:33Z,bpn,person,86255414,Q42110535,2587382954,source for place of birth
+2026-12-25T07:52:34Z,ndb,person,136270794,Q1460052,2587382966,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T07:52:35Z,bpn,person,86257856,Q22691383,2587382982,source for place of birth; source for place of death
+2026-12-25T07:52:36Z,ndb,person,136270832,Q55847685,2587382992,date of birth (more precise); date of death (more precise); place of death; religion; occupation; child
+2026-12-25T07:52:37Z,bpn,person,86263427,Q2361366,2587383001,source for place of birth
+2026-12-25T07:52:38Z,ndb,person,136271030,Q55847686,2587383009,date of birth (more precise); date of death (more precise); religion; father
+2026-12-25T07:52:38Z,bpn,person,86263522,Q107969983,,no change
+2026-12-25T07:52:39Z,ndb,person,13627126X,Q15449434,2587383022,source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T07:52:39Z,bpn,person,86263699,Q21545618,,no change
+2026-12-25T07:52:40Z,ndb,person,136278515,Q55842911,2587383031,source for date of birth; source for date of death; father; child
+2026-12-25T07:52:41Z,bpn,person,86282527,Q2616895,2587383044,source for place of birth; source for place of death
+2026-12-25T07:52:42Z,ndb,person,136278671,Q116104,2587383054,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for father; source for child
+2026-12-25T07:52:42Z,bpn,person,86284699,Q109886454,,no change
+2026-12-25T07:52:43Z,ndb,person,136278833,Q203459,2587383064,source for date of birth; source for place of birth; source for place of death; religion; source for occupation; father
+2026-12-25T07:52:44Z,bpn,person,86286801,Q18093574,2587383070,place of death
+2026-12-25T07:52:45Z,ndb,person,136279082,Q1576462,2587383083,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; father
+2026-12-25T07:52:46Z,bpn,person,86289342,Q1999859,2587383092,place of birth; place of death
+2026-12-25T07:52:47Z,ndb,person,136279198,Q108362,2587383104,source for date of birth; source for date of death; source for place of birth; religion; source for occupation; occupation; source for father
+2026-12-25T07:52:48Z,bpn,person,86291171,Q110082933,2587383114,source for date of birth; place of death
+2026-12-25T07:52:49Z,ndb,person,136285422,Q55193193,2587383125,source for date of birth; source for date of death; religion; occupation; source for occupation
+2026-12-25T07:52:50Z,bpn,person,86293638,Q380743,2587383141,source for place of birth; source for place of death
+2026-12-25T07:52:51Z,ndb,person,136285996,Q55125187,2587383152,source for occupation
+2026-12-25T07:52:52Z,bpn,person,86294433,Q7192764,2587383167,source for place of birth; source for place of death
+2026-12-25T07:52:53Z,ndb,person,136290531,Q55125194,2587383179,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T07:52:54Z,bpn,person,86304672,Q113785544,2587383190,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:52:55Z,ndb,person,136292119,Q55847687,2587383205,source for date of birth; source for date of death; religion; source for occupation; father; sibling
+2026-12-25T07:52:56Z,bpn,person,86309362,Q3104315,2587383223,source for place of birth
+2026-12-25T07:52:57Z,ndb,person,136293131,Q1695972,2587383238,source for date of death; source for religion; source for occupation
+2026-12-25T07:52:58Z,bpn,person,86309854,Q55801446,2587383253,source for place of death
+2026-12-25T07:52:59Z,ndb,person,136293417,Q95771,2587383268,date of death (more precise); source for religion; occupation
+2026-12-25T07:53:00Z,bpn,person,86318876,Q27062504,2587383282,place of death
+2026-12-25T07:53:01Z,ndb,person,136293433,Q522239,2587383298,religion; source for father; source for sibling
+2026-12-25T07:53:02Z,bpn,person,86326308,Q23502919,2587383307,source for place of death
+2026-12-25T07:53:03Z,ndb,person,13629345X,Q471473,2587383318,source for date of birth; religion; source for father; source for sibling
+2026-12-25T07:53:03Z,bpn,person,86333265,Q41324800,,no change
+2026-12-25T07:53:04Z,ndb,person,136293646,Q1397317,2587383329,religion
+2026-12-25T07:53:04Z,bpn,person,86333475,Q110081187,,no change
+2026-12-25T07:53:05Z,ndb,person,136293654,Q1694713,2587383338,religion
+2026-12-25T07:53:06Z,bpn,person,86345070,Q15133172,2587383349,source for place of death
+2026-12-25T07:53:06Z,ndb,person,136300162,Q55125200,,no change
+2026-12-25T07:53:07Z,bpn,person,86348381,Q4684801,2587383358,date of death (more precise); source for place of death
+2026-12-25T07:53:08Z,ndb,person,136302203,Q567387,2587383369,religion; source for sibling
+2026-12-25T07:53:09Z,bpn,person,86348977,Q57151034,2587383380,source for date of birth; source for date of death
+2026-12-25T07:53:17Z,ndb,person,136302211,Q474236,2587383461,religion; source for child
+2026-12-25T07:53:18Z,bpn,person,86357006,Q17419131,2587383471,source for place of birth; source for place of death
+2026-12-25T07:53:19Z,ndb,person,136302262,Q1697742,2587383483,source for date of death; source for religion; source for occupation
+2026-12-25T07:53:20Z,bpn,person,86357941,Q21583376,2587383493,date of birth (more precise); place of birth
+2026-12-25T07:53:21Z,ndb,person,136302270,Q1123805,2587383506,source for date of death; source for religion; occupation
+2026-12-25T07:53:22Z,bpn,person,86362431,Q41276267,2587383516,source for place of death
+2026-12-25T07:53:23Z,ndb,person,136302297,Q1694685,2587383530,source for place of death; source for religion; source for occupation
+2026-12-25T07:53:24Z,bpn,person,86362809,Q113681085,2587383540,source for place of birth; place of death
+2026-12-25T07:53:25Z,ndb,person,136302440,Q1409839,2587383552,source for date of death; source for religion; source for occupation
+2026-12-25T07:53:25Z,bpn,person,86365827,Q2746378,,no change
+2026-12-25T07:53:26Z,ndb,person,136304575,Q55127560,2587383564,religion; occupation
+2026-12-25T07:53:27Z,bpn,person,86395020,Q549426,2587383575,source for date of birth
+2026-12-25T07:53:28Z,ndb,person,136306616,Q55127728,2587383587,religion; source for occupation
+2026-12-25T07:53:29Z,bpn,person,86395880,Q111355173,2587383602,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T07:53:30Z,ndb,person,13630737X,Q1556675,2587383615,religion; source for occupation
+2026-12-25T07:53:31Z,bpn,person,86400764,Q110082823,2587383627,date of baptism; place of death
+2026-12-25T07:53:32Z,ndb,person,136310087,Q94795708,2587383638,source for date of birth; source for date of death; source for place of birth; source for occupation
+2026-12-25T07:53:33Z,bpn,person,86402422,Q63258037,2587383653,source for place of birth; place of death
+2026-12-25T07:53:34Z,ndb,person,136311822,Q4255445,2587383663,source for occupation
+2026-12-25T07:53:35Z,bpn,person,86405009,Q12053152,2587383672,source for place of birth; source for place of death
+2026-12-25T07:53:36Z,ndb,person,136312543,Q365274,2587383684,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for father
+2026-12-25T07:53:37Z,bpn,person,86406444,Q57151389,2587383695,place of burial
+2026-12-25T07:53:38Z,ndb,person,136316409,Q55132908,2587383708,source for date of birth; religion
+2026-12-25T07:53:39Z,bpn,person,86407578,Q18224949,2587383724,source for place of death
+2026-12-25T07:53:40Z,ndb,person,136316808,Q1544728,2587383737,source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T07:53:41Z,bpn,person,86408346,Q2703615,2587383755,source for place of birth; source for place of death
+2026-12-25T07:53:42Z,ndb,person,136317022,Q55193525,2587383770,religion; source for occupation
+2026-12-25T07:53:43Z,bpn,person,86410748,Q4978524,2587383783,place of birth; place of death
+2026-12-25T07:53:44Z,ndb,person,136317588,Q94837974,2587383797,date of birth (more precise); date of death (more precise); place of birth; place of death; religion; occupation; father
+2026-12-25T07:53:45Z,bpn,person,86413526,Q17522120,2587383810,source for place of birth; source for place of death
+2026-12-25T07:53:46Z,ndb,person,136320465,Q1705115,2587383823,source for date of death; source for place of death; religion; occupation; source for occupation; father
+2026-12-25T07:53:47Z,bpn,person,86418509,Q213612,2587383836,source for place of birth
+2026-12-25T07:53:48Z,ndb,person,136320511,Q55125203,2587383843,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:53:49Z,bpn,person,86421757,Q18603399,2587383856,source for place of birth; source for place of death
+2026-12-25T07:53:50Z,ndb,person,136320554,Q14848233,2587383866,source for date of birth; occupation
+2026-12-25T07:53:51Z,bpn,person,86426584,Q104117345,2587383877,date of death
+2026-12-25T07:53:52Z,ndb,person,136323618,Q55127677,2587383886,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:53:53Z,bpn,person,86428258,Q87072643,2587383896,source for date of birth; source for place of birth
+2026-12-25T07:53:54Z,ndb,person,136323707,Q1529469,2587383907,source for date of birth; source for place of death; religion; source for occupation
+2026-12-25T07:53:55Z,bpn,person,86448503,Q3467031,2587383917,source for place of birth; source for place of death
+2026-12-25T07:53:56Z,ndb,person,13632374X,Q109652,2587383929,source for date of birth; source for date of death; source for place of death; religion
+2026-12-25T07:53:57Z,bpn,person,86452319,Q103821131,2587383943,place of death
+2026-12-25T07:53:58Z,ndb,person,136323758,Q18575051,2587383955,source for date of birth; source for date of death; source for place of birth; place of death (more precise); religion; occupation; sibling
+2026-12-25T07:53:59Z,bpn,person,86453268,Q2445311,2587383964,source for place of birth; source for place of death
+2026-12-25T07:54:00Z,ndb,person,13632391X,Q1115027,2587383980,occupation; source for occupation
+2026-12-25T07:54:00Z,bpn,person,86459787,Q29707953,,no change
+2026-12-25T07:54:01Z,ndb,person,136323987,Q91378,2587383995,source for occupation
+2026-12-25T07:54:01Z,bpn,person,86463037,Q459533,,no change
+2026-12-25T07:54:02Z,ndb,person,136324053,Q12024537,2587384008,source for occupation
+2026-12-25T07:54:03Z,bpn,person,86467074,Q67198255,2587384024,source for place of birth; source for place of death
+2026-12-25T07:54:59Z,ndb,person,136324088,Q55843047,2587384629,source for date of birth; source for place of birth; religion
+2026-12-25T07:55:00Z,bpn,person,86468019,Q125561481,2587384640,source for date of birth
+2026-12-25T07:55:01Z,ndb,person,136324096,Q1231266,2587384655,source for date of birth; source for date of death; source for place of death; religion; source for occupation; source for child
+2026-12-25T07:55:02Z,bpn,person,86469414,Q52234508,2587384670,source for place of birth
+2026-12-25T07:58:21Z,ndb,person,13632410X,Q55125060,2587386313,source for date of death; source for occupation
+2026-12-25T07:58:21Z,bpn,person,86471236,Q73406000,,no change
+2026-12-25T07:58:22Z,ndb,person,136324487,Q1697864,2587386323,source for date of birth; source for place of birth; source for place of death; religion; child
+2026-12-25T07:58:23Z,bpn,person,86472662,Q2155209,2587386332,place of birth; place of death
+2026-12-25T07:58:25Z,ndb,person,136324568,Q24294433,2587386344,source for date of birth; source for religion
+2026-12-25T07:58:25Z,bpn,person,86473889,Q15876198,2587386355,place of death
+2026-12-25T07:58:26Z,ndb,person,136325416,Q108044,2587386363,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; sibling
+2026-12-25T07:58:26Z,bpn,person,86474405,Q708732,,no change
+2026-12-25T07:58:27Z,ndb,person,136325866,Q55227881,2587386373,source for date of death; place of birth; place of death; source for occupation; father; sibling
+2026-12-25T07:58:28Z,bpn,person,86485634,Q41308293,2587386384,source for place of birth; source for place of death
+2026-12-25T07:58:30Z,ndb,person,136329845,Q21544933,2587386398,source for date of birth; source for occupation
+2026-12-25T07:58:31Z,bpn,person,86487422,Q2485082,2587386406,source for place of birth; source for place of death
+2026-12-25T07:58:32Z,ndb,person,136333281,Q1084862,2587386415,source for occupation
+2026-12-25T07:58:32Z,bpn,person,86491719,Q60241073,2587386426,source for place of birth; source for place of death
+2026-12-25T07:58:34Z,ndb,person,13633329X,Q1084916,2587386438,occupation
+2026-12-25T07:58:34Z,bpn,person,86497373,Q98508138,2587386445,source for place of birth; source for place of death
+2026-12-25T07:58:35Z,ndb,person,136340997,Q949113,2587386455,source for occupation
+2026-12-25T07:58:36Z,bpn,person,86501209,Q2753592,2587386465,source for place of birth; source for place of death
+2026-12-25T07:58:37Z,ndb,person,136341225,Q3497082,2587386475,source for occupation
+2026-12-25T07:58:39Z,bpn,person,86509224,Q517715,2587386483,date of death (more precise)
+2026-12-25T07:58:39Z,ndb,person,136341233,Q3760395,2587386494,religion; source for occupation
+2026-12-25T07:58:40Z,bpn,person,86518311,Q83489964,2587386503,source for date of birth; source for place of birth
+2026-12-25T07:58:42Z,ndb,person,136341306,Q55124908,2587386515,source for date of birth; source for date of death; source for occupation
+2026-12-25T07:58:42Z,bpn,person,86519521,Q41337469,2587386523,date of birth (more precise); source for place of birth; source for place of death
+2026-12-25T07:58:42Z,ndb,person,136343716,Q264258,,no change
+2026-12-25T07:58:42Z,bpn,person,86522214,Q26924916,,no change
+2026-12-25T07:58:43Z,ndb,person,136349625,Q55842787,2587386537,source for date of birth; source for date of death; place of burial; religion; source for occupation
+2026-12-25T07:58:43Z,bpn,person,86522428,Q55131016,,no change
+2026-12-25T07:58:45Z,ndb,person,136349749,Q1036843,2587386550,source for date of birth; source for date of death; religion; child
+2026-12-25T07:58:46Z,bpn,person,86522891,Q6214994,2587386558,source for place of birth; source for place of death
+2026-12-25T07:58:46Z,ndb,person,136349773,Q55842789,2587386565,date of birth (more precise); date of death (more precise); religion
+2026-12-25T07:58:47Z,bpn,person,86528254,Q110732483,2587386577,source for place of birth
+2026-12-25T07:58:48Z,ndb,person,136349919,Q15905551,2587386589,source for date of birth; source for date of death; source for place of death; source for religion; occupation
+2026-12-25T07:58:48Z,bpn,person,86529522,Q1235635,,no change
+2026-12-25T07:58:49Z,ndb,person,136349943,Q1622319,2587386597,source for date of birth; source for date of death; religion
+2026-12-25T07:58:50Z,bpn,person,86535586,Q2220279,2587386605,date of birth (more precise); date of death (more precise)
+2026-12-25T07:58:51Z,ndb,person,136349951,Q55847525,2587386616,date of birth (more precise); date of death (more precise); occupation
+2026-12-25T07:58:51Z,bpn,person,86541860,Q58507131,,no change
+2026-12-25T07:58:52Z,ndb,person,13635002X,Q1241929,2587386626,source for date of birth; source for date of death; source for place of death; religion; occupation; child
+2026-12-25T07:58:53Z,bpn,person,86547625,Q109830372,2587386637,source for date of death; source for place of birth; source for place of death
+2026-12-25T07:58:54Z,ndb,person,136350100,Q15450423,2587386648,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T07:58:55Z,bpn,person,86549781,Q20017733,2587386658,place of birth; place of death
+2026-12-25T07:58:56Z,ndb,person,13635758X,Q1695000,2587386669,source for date of birth; source for date of death; religion; occupation; sibling; source for child
+2026-12-25T07:58:57Z,bpn,person,86560949,Q616461,2587386677,source for date of birth; source for place of birth
+2026-12-25T07:58:58Z,ndb,person,136357644,Q94795557,2587386687,source for date of birth; religion; occupation
+2026-12-25T07:58:58Z,bpn,person,86560960,Q1679128,,no change
+2026-12-25T07:59:52Z,ndb,person,136357954,Q1990456,2587387283,source for occupation
+2026-12-25T07:59:53Z,bpn,person,86566764,Q110082841,2587387295,place of death
+2026-12-25T07:59:54Z,ndb,person,136358756,Q84498,2587387304,source for occupation; occupation
+2026-12-25T07:59:55Z,bpn,person,86578594,Q45034551,2587387314,place of birth
+2026-12-25T07:59:56Z,ndb,person,136365086,Q28497646,2587387325,source for occupation
+2026-12-25T07:59:57Z,bpn,person,86589710,Q41318921,2587387335,source for place of birth; source for place of death
+2026-12-25T07:59:58Z,ndb,person,13636554X,Q94795566,2587387348,source for occupation
+2026-12-25T07:59:58Z,bpn,person,86599686,Q2005598,,no change
+2026-12-25T07:59:59Z,ndb,person,136365752,Q1126802,2587387358,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for child
+2026-12-25T07:59:59Z,bpn,person,86606134,Q16070049,,no change
+2026-12-25T08:00:00Z,ndb,person,136365760,Q1686475,2587387366,source for date of birth; source for date of death; source for place of birth; source for place of death; religion
+2026-12-25T08:00:00Z,bpn,person,86613930,Q26878492,,no change
+2026-12-25T08:00:01Z,ndb,person,136366376,Q1583777,2587387379,source for occupation
+2026-12-25T08:00:02Z,bpn,person,86614916,Q55876366,2587387388,source for place of birth; source for place of death
+2026-12-25T08:00:03Z,ndb,person,136374891,Q493142,2587387399,source for date of birth; source for date of death; source for place of death; religion; occupation; father; sibling
+2026-12-25T08:00:04Z,bpn,person,86617539,Q94931216,2587387408,source for place of birth; source for place of death
+2026-12-25T08:00:05Z,ndb,person,136374948,Q61268613,2587387420,date of birth (more precise); date of death (more precise); religion; occupation
+2026-12-25T08:00:06Z,bpn,person,86619849,Q21549481,2587387432,source for date of birth; source for place of birth
+2026-12-25T08:00:07Z,ndb,person,136375839,Q2575879,2587387443,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T08:00:07Z,bpn,person,86630037,Q326680,,no change
+2026-12-25T08:00:08Z,ndb,person,136375847,Q1459200,2587387457,source for date of birth; source for date of death; source for place of death; religion; child
+2026-12-25T08:00:09Z,bpn,person,86630264,Q2287624,2587387471,source for place of birth; source for place of death
+2026-12-25T08:00:10Z,ndb,person,136377971,Q19629174,2587387479,religion; occupation
+2026-12-25T08:00:11Z,bpn,person,86633366,Q110081028,2587387495,source for place of birth; source for place of death
+2026-12-25T08:00:12Z,ndb,person,136389058,Q1624582,2587387510,source for occupation
+2026-12-25T08:00:13Z,bpn,person,86637734,Q2199149,2587387521,source for place of birth; source for place of death
+2026-12-25T08:00:14Z,ndb,person,136401066,Q90295,2587387535,source for date of birth; source for date of death; source for occupation
+2026-12-25T08:00:15Z,bpn,person,86645120,Q102327806,2587387549,date of birth (more precise); date of death (more precise); place of birth; place of death
+2026-12-25T08:00:16Z,ndb,person,136407978,Q55194155,2587387564,occupation; source for occupation
+2026-12-25T08:00:17Z,bpn,person,86646122,Q2182578,2587387578,source for place of birth; source for place of death
+2026-12-25T08:00:18Z,ndb,person,136408192,Q84585,2587387597,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T08:00:19Z,bpn,person,86651815,Q20856139,2587387614,place of death
+2026-12-25T08:00:20Z,ndb,person,136408265,Q55125072,2587387630,religion; source for occupation
+2026-12-25T08:00:20Z,bpn,person,86662435,Q29422254,,no change
+2026-12-25T08:00:21Z,ndb,person,136408753,Q55193534,2587387648,source for date of death; occupation
+2026-12-25T08:00:21Z,bpn,person,86662800,Q18639521,,no change
+2026-12-25T08:00:22Z,ndb,person,136408966,Q331567,2587387664,source for occupation; occupation
+2026-12-25T08:00:23Z,bpn,person,86668706,Q1807893,2587387674,place of death
+2026-12-25T08:00:24Z,ndb,person,136409253,Q2142581,2587387688,source for occupation
+2026-12-25T08:00:25Z,bpn,person,86669452,Q56006790,2587387703,place of death
+2026-12-25T08:00:26Z,ndb,person,136409318,Q26225796,2587387720,occupation
+2026-12-25T08:00:26Z,bpn,person,86671244,Q113162359,,no change
+2026-12-25T08:00:26Z,ndb,person,13640944X,Q25950823,,no change
+2026-12-25T08:00:27Z,bpn,person,86684959,Q20231178,2587387732,source for place of birth; place of death
+2026-12-25T08:00:27Z,ndb,person,136409504,Q55131052,,no change
+2026-12-25T08:00:28Z,bpn,person,86694292,Q3004491,2587387742,source for place of birth; source for place of death
+2026-12-25T08:00:29Z,ndb,person,136409881,Q455181,2587387752,source for place of death; source for religion; source for mother; source for sibling
+2026-12-25T08:00:30Z,bpn,person,86694848,Q2680330,2587387765,source for place of birth; source for place of death
+2026-12-25T08:00:31Z,ndb,person,136409989,Q320760,2587387771,source for date of death; source for religion; source for occupation; source for father; source for sibling
+2026-12-25T08:00:32Z,bpn,person,86699044,Q133737256,2587387783,date of birth (more precise); date of death (more precise); place of birth; sex or gender
+2026-12-25T08:01:32Z,ndb,person,136418201,Q48074702,2587388433,source for date of birth; source for place of birth; source for place of death; source for religion
+2026-12-25T08:01:32Z,bpn,person,86712173,Q14632214,,no change
+2026-12-25T08:01:33Z,ndb,person,136418287,Q1782104,2587388445,source for religion; source for occupation
+2026-12-25T08:01:34Z,bpn,person,86716484,Q96291675,2587388459,source for date of birth; date of death (more precise)
+2026-12-25T08:01:35Z,ndb,person,136418368,Q55842792,2587388474,date of birth (more precise); place of birth; religion
+2026-12-25T08:01:36Z,bpn,person,86719581,Q21289221,2587388485,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T08:01:37Z,ndb,person,136418449,Q547974,2587388500,religion; source for father; source for sibling
+2026-12-25T08:01:38Z,bpn,person,86725963,Q20856191,2587388514,place of death
+2026-12-25T08:01:39Z,ndb,person,136418473,Q90961,2587388528,source for date of death; source for religion; source for occupation
+2026-12-25T08:01:41Z,bpn,person,86745489,Q571313,2587388541,source for place of birth
+2026-12-25T08:01:41Z,ndb,person,136418538,Q697402,2587388556,source for date of death
+2026-12-25T08:01:43Z,bpn,person,86752205,Q2470388,2587388572,source for place of birth; source for place of death
+2026-12-25T08:01:43Z,ndb,person,136418554,Q2544396,2587388585,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T08:01:44Z,bpn,person,86753705,Q15883127,2587388595,place of birth; source for place of death
+2026-12-25T08:01:45Z,ndb,person,136418635,Q27861936,2587388608,religion
+2026-12-25T08:01:46Z,bpn,person,86756017,Q1925403,2587388622,source for place of birth
+2026-12-25T08:01:47Z,ndb,person,136418686,Q1782116,2587388636,source for date of death; source for place of death; place of burial; source for religion; source for occupation
+2026-12-25T08:01:48Z,bpn,person,86756219,Q20732288,2587388647,date of birth (more precise); date of death (more precise); source for place of birth
+2026-12-25T08:01:49Z,ndb,person,136418902,Q1782086,2587388656,source for place of death; place of burial; source for religion; source for occupation; source for father; source for sibling
+2026-12-25T08:01:50Z,bpn,person,86757226,Q41276526,2587388667,source for place of birth; source for place of death
+2026-12-25T08:01:51Z,ndb,person,136418988,Q1782127,2587388681,source for date of death; place of burial; source for religion; occupation; source for sibling
+2026-12-25T08:01:52Z,bpn,person,86759556,Q2681921,2587388690,source for date of death
+2026-12-25T08:01:53Z,ndb,person,136419003,Q1907239,2587388701,source for date of death; religion
+2026-12-25T08:01:53Z,bpn,person,86769130,Q110083100,,no change
+2026-12-25T08:01:54Z,ndb,person,136419178,Q1448090,2587388710,source for date of birth; source for place of death; source for religion; source for occupation
+2026-12-25T08:01:54Z,bpn,person,86784962,Q16514455,,no change
+2026-12-25T08:01:55Z,ndb,person,136419321,Q55842793,2587388723,date of birth (more precise); date of death (more precise); source for place of birth; place of death; religion
+2026-12-25T08:01:55Z,bpn,person,86787360,Q18608167,,no change
+2026-12-25T08:01:56Z,ndb,person,136419399,Q55124369,2587388732,source for occupation
+2026-12-25T08:01:56Z,bpn,person,86788371,Q138318080,,no change
+2026-12-25T08:01:57Z,ndb,person,136419593,Q2094981,2587388743,source for date of death; source for religion; source for occupation
+2026-12-25T08:01:58Z,bpn,person,86800811,Q4978620,2587388752,date of baptism; source for date of death; source for place of death
+2026-12-25T08:01:59Z,ndb,person,136420281,Q819564,2587388760,source for date of death
+2026-12-25T08:02:00Z,bpn,person,86811955,Q15429620,2587388768,source for place of birth; source for place of death
+2026-12-25T08:02:01Z,ndb,person,136420354,Q55194203,2587388780,religion; source for occupation
+2026-12-25T08:02:02Z,bpn,person,86824776,Q20017546,2587388788,place of burial
+2026-12-25T08:02:03Z,ndb,person,136420400,Q86550,2587388800,source for date of death; source for religion; source for occupation
+2026-12-25T08:02:03Z,bpn,person,86825154,Q15430949,,no change
+2026-12-25T08:02:04Z,ndb,person,136420672,Q94854646,2587388809,source for date of death; religion; occupation
+2026-12-25T08:02:05Z,bpn,person,86826513,Q125521271,2587388821,source for date of birth; date of death (more precise); source for place of death
+2026-12-25T08:02:06Z,ndb,person,136420753,Q1383217,2587388831,source for date of death; source for religion; source for occupation
+2026-12-25T08:02:06Z,bpn,person,86837850,Q22002332,,no change
+2026-12-25T08:02:07Z,ndb,person,136420796,Q1782108,2587388843,source for date of death; source for religion; source for occupation; source for father; source for sibling
+2026-12-25T08:02:07Z,bpn,person,86850034,Q2609244,,no change
+2026-12-25T08:02:08Z,ndb,person,136420818,Q1782117,2587388851,source for date of birth; source for date of death; place of burial; source for religion; source for occupation
+2026-12-25T08:02:10Z,bpn,person,86850450,Q19569428,2587388859,date of birth (more precise); source for place of birth; source for place of death
+2026-12-25T08:02:10Z,ndb,person,136421024,Q50529301,2587388866,source for date of death; source for religion
+2026-12-25T08:02:12Z,bpn,person,86863779,Q2735090,2587388878,source for date of death; source for place of birth
+2026-12-25T08:02:12Z,ndb,person,13642113X,Q1782429,2587388887,source for religion; source for occupation
+2026-12-25T08:02:14Z,bpn,person,86864171,Q845989,2587388899,source for place of birth
+2026-12-25T08:03:07Z,ndb,person,136421172,Q476738,2587389454,source for religion; source for occupation
+2026-12-25T08:03:08Z,bpn,person,86879209,Q15392252,2587389463,source for place of death
+2026-12-25T08:03:09Z,ndb,person,136421679,Q825459,2587389471,religion; source for occupation
+2026-12-25T08:03:10Z,bpn,person,86889096,Q18508445,2587389482,source for place of birth; source for place of death
+2026-12-25T08:03:11Z,ndb,person,136421768,Q14906971,2587389493,source for occupation
+2026-12-25T08:03:12Z,bpn,person,86893698,Q139576120,2587389500,place of burial
+2026-12-25T08:03:13Z,ndb,person,136421776,Q1040075,2587389512,source for occupation
+2026-12-25T08:03:14Z,bpn,person,86895361,Q21553429,2587389521,source for date of death
+2026-12-25T08:03:15Z,ndb,person,136421911,Q54889471,2587389532,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; child
+2026-12-25T08:03:16Z,bpn,person,86898083,Q136335431,2587389542,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T08:03:17Z,ndb,person,136421997,Q55125163,2587389554,source for date of death; source for occupation
+2026-12-25T08:03:18Z,bpn,person,86899422,Q57151901,2587389565,place of death
+2026-12-25T08:03:19Z,ndb,person,136423027,Q1515604,2587389572,source for date of birth; source for place of birth
+2026-12-25T08:03:19Z,bpn,person,86901105,Q110039151,,no change
+2026-12-25T08:03:20Z,ndb,person,136423124,Q2573728,2587389581,source for date of birth; source for place of death; religion
+2026-12-25T08:03:21Z,bpn,person,86902166,Q25893301,2587389595,source for place of birth; source for place of death
+2026-12-25T08:03:22Z,ndb,person,136423248,Q18222561,2587389605,source for date of birth; source for place of birth; source for place of death; source for occupation
+2026-12-25T08:03:23Z,bpn,person,86908844,Q110319115,2587389616,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T08:03:24Z,ndb,person,136423388,Q1511959,2587389627,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T08:03:24Z,bpn,person,86916167,Q2823122,,no change
+2026-12-25T08:03:25Z,ndb,person,136423507,Q55677531,2587389637,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; source for child
+2026-12-25T08:03:26Z,bpn,person,86930470,Q964993,2587389650,source for place of birth; source for place of death
+2026-12-25T08:03:27Z,ndb,person,136423701,Q1449232,2587389662,source for occupation
+2026-12-25T08:03:27Z,bpn,person,86939735,Q20031935,,no change
+2026-12-25T08:03:28Z,ndb,person,136424023,Q55125169,2587389677,source for date of death; occupation
+2026-12-25T08:03:29Z,bpn,person,86941058,Q484715,2587389689,source for place of birth; source for place of death
+2026-12-25T08:03:30Z,ndb,person,136424066,Q363012,2587389704,source for occupation
+2026-12-25T08:03:30Z,bpn,person,86942545,Q79747490,,no change
+2026-12-25T08:03:31Z,ndb,person,136424112,Q1504867,2587389718,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T08:03:31Z,bpn,person,86943097,Q110205528,,no change
+2026-12-25T08:03:32Z,ndb,person,136424783,Q55125172,2587389729,religion; occupation; source for occupation
+2026-12-25T08:03:33Z,bpn,person,86947150,Q7942584,2587389745,source for place of birth; source for place of death
+2026-12-25T08:03:34Z,ndb,person,136425046,Q55847779,2587389759,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T08:03:34Z,bpn,person,86947545,Q3658533,,no change
+2026-12-25T08:03:35Z,ndb,person,136425119,Q1635981,2587389773,occupation
+2026-12-25T08:03:36Z,bpn,person,86950158,Q2545612,2587389787,place of birth; place of death
+2026-12-25T08:03:37Z,ndb,person,136425895,Q55847781,2587389803,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; source for child
+2026-12-25T08:03:37Z,bpn,person,86950519,Q378277,,no change
+2026-12-25T08:03:38Z,ndb,person,13642631X,Q1449696,2587389817,source for occupation
+2026-12-25T08:03:39Z,bpn,person,86952407,Q630982,2587389832,source for place of birth; source for place of death
+2026-12-25T08:03:40Z,ndb,person,136426522,Q47152070,2587389843,source for date of death; occupation
+2026-12-25T08:03:41Z,bpn,person,86962965,Q65589238,2587389853,date of birth (more precise); date of death (more precise); place of birth; place of death
+2026-12-25T08:03:42Z,ndb,person,13642709X,Q94885648,2587389864,date of birth (more precise); date of death (more precise); place of birth; place of death; religion; spouse; child
+2026-12-25T08:03:43Z,bpn,person,86969351,Q4984186,2587389871,source for date of birth; place of birth; place of burial
+2026-12-25T08:03:44Z,ndb,person,136428134,Q1705354,2587389885,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T08:03:45Z,bpn,person,86977380,Q1798967,2587389896,source for place of birth; source for place of death
+2026-12-25T08:03:46Z,ndb,person,136428673,Q1544980,2587389903,religion; source for occupation
+2026-12-25T08:03:47Z,bpn,person,86995458,Q1989699,2587389915,source for place of death
+2026-12-25T08:03:48Z,ndb,person,136428754,Q248888,2587389923,source for date of death; source for place of death; place of burial; occupation
+2026-12-25T08:03:49Z,bpn,person,86995780,Q5731214,2587389933,place of birth; place of death
