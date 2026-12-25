@@ -168817,3 +168817,405 @@ ndb,130127418,Q56489606,Franz Fischler,religion 'altkatholisch' not used: not ma
 bpn,76157833,Q5492428,Frans van der Myn,"place of death 'Londen, Groot-Brittanië' not matched to one place item"
 ndb,130134783,Q1911545,Mauritius Kramer,"religion: item has a different value, left alone"
 bpn,76165920,Q2779696,Derk Roelfs Mansholt,"place of birth 'Ditzumer Hamrich, Duitsland' not matched to one place item"
+ndb,130136174,Q2641989,Alexander Dominicus,place of birth 'Straßburg (Elsaß)' not matched to one place item
+ndb,130136174,Q2641989,Alexander Dominicus,place of death 'Freiburg (Breisgau)' not matched to one place item
+bpn,76183062,Q2801572,Peter Faes,place of birth 'Meer (Hoogstraten)' not matched to one place item
+bpn,76183062,Q2801572,Peter Faes,place of death 'Antwerpen' not matched to one place item
+ndb,130136247,Q67273,David Denicke,place of birth 'Zittau (Oberlausitz)' not matched to one place item
+ndb,130136247,Q67273,David Denicke,date of birth 1603-01-31 not used: calendar unclear before 1700 there
+ndb,130136867,Q87192,Anni Rosar,"place of burial 'Wien, Zentralfriedhof' matched Q26397652, which lies 280 km from where the work places it; not used"
+ndb,130137022,Q1731237,Karl Gerstein,place of birth 'Rietberg (Westfalen)' not matched to one place item
+bpn,76205161,Q98781407,Johan Boreel,date of birth: the item has 1577-04-22 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+bpn,76205161,Q98781407,Johan Boreel,date of death 1629-11-01 not used: calendar unclear before 1701 there
+ndb,130137928,Q86847,Alfred Fröhlich,"place of death 'Cincinnati (Ohio, USA)' not matched to one place item"
+bpn,76212472,Q131290099,Abraham Meyer,date of birth: the item has 1821-09-06 with deprecated rank (marked wrong); not added again
+lex,Werner_von_Blomberg,Q70992,Werner von Blomberg,place of birth 'Stargard' not matched to one place item
+ndb,130143030,Q91686,Ludwig Dürr,place of death 'Friedrichshafen/Bodensee' not matched to one place item
+ndb,130143030,Q91686,Ludwig Dürr,occupation 'Luftschiffbauer' not mapped
+bpn,76227283,Q5139729,Willem Thybout,"the entry's life years do not fit the item's (birth 1526 in the entry, 1524 on the item; death 1599 in the entry, 1597 on the item): the identifier is probably on another person's item; nothing added"
+bpn,76227332,Q13497602,Cornelis Booth,place of birth 'Utrecht' not matched to one place item
+bpn,76227332,Q13497602,Cornelis Booth,place of death 'Utrecht' not matched to one place item
+ndb,13014505X,Q6168320,Anton Schmid,religion 'katholisch?' not used: uncertain
+lex,Wernher_von_Braun,Q57384,Wernher von Braun,"place of death 'Alexandria, Virginia, USA' not matched to one place item"
+bpn,76232738,Q60269831,Carel Hendrik de Boer,place of birth 'Batavia (hist. Indonesië)' not matched to one place item
+lex,Wes_Anderson,Q223687,Wes Anderson,"place of birth 'Houston, Texas, USA' not matched to one place item"
+ndb,130146218,Q877943,Melchior Feselein,date of birth 'um 1495 wohl Nördlingen' not used: not an exact date
+ndb,130146218,Q877943,Melchior Feselein,place of burial 'Franziskanerkirche Ingolstadt' not matched to one place item
+ndb,130146218,Q877943,Melchior Feselein,"date of death: item has a different value, left alone"
+ndb,130146218,Q877943,Melchior Feselein,"place of birth: item has a different value, left alone"
+bpn,76233667,Q21547863,Kees van der Ploeg,place of birth 'Zoeterwoude (Z.H.)' not matched to one place item
+ndb,130146897,Q3813065,Karl Schneller,date of death '(Verkehrsunfall) 24.4.1942 Wien' not used: not an exact date
+ndb,130146897,Q3813065,Karl Schneller,religion '-' not used: not mapped
+ndb,130149926,Q1556282,Gustav Rau,place of death 'Warendorf (Westfalen)' not matched to one place item
+ndb,130149926,Q1556282,Gustav Rau,occupation 'Hippologe' not mapped
+ndb,130150630,Q1706162,Josef Graf Sedlnitzky von Choltic,religion 'katholisch?' not used: uncertain
+ndb,130150630,Q1706162,Josef Graf Sedlnitzky von Choltic,occupation 'Präsident der Obersten Polizei- und Zensurhofstelle in Wien' not mapped
+bpn,76240685,Q123991148,Jan Hendrikus Guldenarm,place of birth 'Oosthem' not matched to one place item
+ndb,130152307,Q1597194,Heinrich Fahrenbrach,place of death 'Neuß/Rhein' not matched to one place item
+ndb,130152307,Q1597194,Heinrich Fahrenbrach,occupation 'christlicher Gewerkschafter' not mapped
+ndb,130152307,Q1597194,Heinrich Fahrenbrach,"date of birth: item has a different value, left alone"
+ndb,130153621,Q1733718,Karl Freiherr von Skoda,place of birth 'Pilsen (Böhmen)' not matched to one place item
+ndb,130153621,Q1733718,Karl Freiherr von Skoda,place of death 'Gaaden bei Mödling (Niederösterreich)' not matched to one place item
+ndb,130153621,Q1733718,Karl Freiherr von Skoda,occupation 'Maschinen- und Rüstungsindustrieller' not mapped
+lex,Wilbur_Smith,Q357970,Wilbur Smith,"place of birth 'Kabwe, Nord-Rhodesia' not matched to one place item"
+ndb,130154733,Q94782125,Rudolf Maresch,place of birth 'Klattau (Böhmen)' not matched to one place item
+lex,Wild_Bill_Hickok,Q44677,Wild Bill Hickok,"place of birth 'Homer, Illinois, USA' not matched to one place item"
+lex,Wild_Bill_Hickok,Q44677,Wild Bill Hickok,"place of death 'Deadwood, Dakota Territory, nu South Dakota, USA' not matched to one place item"
+ndb,130155381,Q88280,Franz Xaver Weninger,occupation 'Jesuit' not mapped
+ndb,130155381,Q88280,Franz Xaver Weninger,"religion: item has a different value, left alone"
+bpn,76260892,Q76248097,Pierre Jean Joseph Bernard ridder de Stuers,place of birth 'Turnhout' not matched to one place item
+bpn,76260892,Q76248097,Pierre Jean Joseph Bernard ridder de Stuers,place of death ''s-Heerenberg' not matched to one place item
+lex,Wilfred_Owen,Q212719,Wilfred Owen,"place of birth 'Shropshire, Storbritannien' not matched to one place item"
+lex,Wilfred_Owen,Q212719,Wilfred Owen,"place of death 'Sambre–Oise Canal, Frankrig' not matched to one place item"
+ndb,130155411,Q55127664,Edmund Zauner,occupation 'Benediktiner' not mapped
+bpn,76263416,Q55124135,Hermannus Faukelius,date of death 1625-05-09 not used: calendar unclear before 1701 there
+ndb,130156582,Q214424,Georg Adam Fürst von Starhemberg,religion 'katholisch?' not used: uncertain
+ndb,130156582,Q214424,Georg Adam Fürst von Starhemberg,occupation 'Staats- und Konferenzminister' not mapped
+ndb,130159433,Q1363514,Erwin Stransky,"place of birth 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,130159433,Q1363514,Erwin Stransky,"place of death 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,130159433,Q1363514,Erwin Stransky,"place of burial 'Wien, Zentralfriedhof' matched Q26397652, which lies 280 km from where the work places it; not used"
+ndb,130159433,Q1363514,Erwin Stransky,religion 'mehrkonfessionell' not used: not mapped
+bpn,76281851,Q2885982,Bartholomeus Latomus,"place of birth 'Arlon, Luxemburg' not matched to one place item"
+ndb,130162574,Q18916752,Franziska Gräfin von Tauffkirchen-Engelburg,religion 'katholisch?' not used: uncertain
+bpn,76283548,Q1606153,Henriëtte Christine van Brunswijk-Luneburg-Wolfenbuttel,date of birth 1669-09-19 not used: calendar unclear before 1701 there
+ndb,130163554,Q18916648,Anna Antonie von Thaler,religion 'katholisch?' not used: uncertain
+ndb,130169412,Q55193412,Rudolf Wagner,religion 'evangelisch?' not used: uncertain
+ndb,130170011,Q88605,Ludwig Haberlandt,religion 'evangelisch?' not used: uncertain
+ndb,130172863,Q90442,Franz Wallack,"place of birth 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,130172863,Q90442,Franz Wallack,place of death 'Sankt Johann im Pongau (Salzburg)' not matched to one place item
+ndb,130172863,Q90442,Franz Wallack,"place of burial 'Salzburg, Kommunalfriedhof, Ehrengrab' matched Q694307, which lies 485 km from where the work places it; not used"
+ndb,130172863,Q90442,Franz Wallack,occupation 'Bauleiter der Großglockner-Hochalpenstraße' not mapped
+bpn,76308792,Q2517464,Wijnand Otto Jan (1874-1950) Nieuwenkamp,place of death 'San Domenico di Fiesole (Italië)' not matched to one place item
+ndb,130174165,Q55127170,Vincenz Weber,religion 'katholisch?' not used: uncertain
+ndb,130175161,Q18411746,Franz Karl Weidmann,date of birth '1787 oder 1788' not used: not an exact date
+ndb,130175161,Q18411746,Franz Karl Weidmann,religion 'katholisch?' not used: uncertain
+ndb,130175587,Q15709561,Theodor Ritter von Weinzierl,"place of birth 'Bergstadtl (Hory Matky Boži, Böhmen)' not matched to one place item"
+ndb,130175587,Q15709561,Theodor Ritter von Weinzierl,"place of death 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,130175587,Q15709561,Theodor Ritter von Weinzierl,"date of death: item has a different value, left alone"
+lex,Wilhelm_Busch,Q109540,Wilhelm Busch,"date of birth: item has a different value, left alone"
+ndb,130176354,Q1066616,Karl de Visch,date of birth 'um 1600' not used: not an exact date
+ndb,130176354,Q1066616,Karl de Visch,occupation 'Zisterzienser' not mapped
+bpn,76319439,Q112688513,Cornelis Jozef Verbruggen,place of birth 'Antwerpen' not matched to one place item
+ndb,130179884,Q3808873,Johann Josef Maria Graf von Wilczek,date of birth: the item has 1787-00-00 with deprecated rank (marked wrong); not added again
+bpn,76320494,Q110081889,Jan van Weerden,place of birth 'Jogjakarta' not matched to one place item
+ndb,130181226,Q807492,Barbara Juliana Penzlin,date of birth 'um 1640' not used: not an exact date
+ndb,130181226,Q807492,Barbara Juliana Penzlin,"date of death: item has a different value, left alone"
+bpn,76323416,Q1877973,Tjeerd Kuipers,place of death 'Laren' not matched to one place item
+ndb,130183431,Q1298322,Franz Chasôt,occupation 'Lübecker Stadtkommandant' not mapped
+ndb,130183431,Q1298322,Franz Chasôt,"place of death: item has a different value, left alone"
+bpn,76324045,Q22806909,Lambertus van den Wildenbergh,place of death 'Antwerpen' not matched to one place item
+ndb,130186554,Q55847656,Otto von Hoym-Söllingen,date of death 'geändert aus: 29.11.1876 [d.' not used: not an exact date
+ndb,130192392,Q1688520,Joseph Miller,place of birth 'Scheppach (Bayerisch-Schwaben)' not matched to one place item
+ndb,130192392,Q1688520,Joseph Miller,religion 'mehrkonfessionell' not used: not mapped
+bpn,76327992,Q3907905,Paulus de Swaaf,"place of birth 'Ginneken en Bavel (Breda, hist.)' not matched to one place item"
+bpn,76327992,Q3907905,Paulus de Swaaf,"date of death: item has a different value, left alone"
+bpn,76333705,Q107696317,Jacob Arnold Drieling,place of birth 'Utrecht' not matched to one place item
+ndb,130198943,Q1449056,Franz Seraph Stirnbrand,date of birth 'um 1788' not used: not an exact date
+ndb,130199087,Q105510,Melchior Bauer,date of death '18. Jahrhundert' not used: not an exact date
+ndb,130199087,Q105510,Melchior Bauer,place of birth 'Lehnitzsch bei Altenburg' not matched to one place item
+ndb,130199087,Q105510,Melchior Bauer,occupation 'Flugmaschinenkonstrukteur' not mapped
+ndb,130209538,Q23317136,Leo Kirste,religion 'evangelisch?' not used: uncertain
+ndb,130210196,Q633550,Josef Klieber,"date of death: item has a different value, left alone"
+ndb,130212962,Q1167412,Ferdinand Kögl,place of birth 'Linz/Donau' not matched to one place item
+ndb,130213209,Q85228,Emil Körner,place of birth 'Wegnitz Kreis Merseburg' not matched to one place item
+ndb,130213209,Q85228,Emil Körner,occupation 'Reorganisator des chilenischen Heeres' not mapped
+ndb,130215511,Q84882,Alexander Freiherr von Krobatin,place of birth 'Olmütz (Mähren)' not matched to one place item
+ndb,130217328,Q212630,Ferdinand Laufberger,place of birth 'Mariaschein (Böhmen)' not matched to one place item
+bpn,76371956,Q18516502,Evert Maaskamp,place of birth 'Vollenhove (Brederwiede)' not matched to one place item
+lex,Wilhelm_Heinse,Q64489,Wilhelm Heinse,place of birth 'Ilmenau' not matched to one place item
+lex,Wilhelm_Heinse,Q64489,Wilhelm Heinse,place of death 'Aschaffenburg' not matched to one place item
+ndb,130217700,Q104584,Philipp Jakob Becker,religion 'evangelisch?' not used: uncertain
+ndb,130217700,Q104584,Philipp Jakob Becker,"date of birth: item has a different value, left alone"
+lex,Wilhelm_Herrmann,Q67495,Wilhelm Herrmann,place of birth: the item has Q1733 with deprecated rank (marked wrong); not added again
+ndb,130218650,Q1712829,Julius Meinl,place of death 'Alt-Prerau (Niederösterreich)' not matched to one place item
+ndb,130218650,Q1712829,Julius Meinl,occupation 'Lebensmittelkaufmann' not mapped
+ndb,13022054X,Q55126977,Leopold Trautmann,religion 'katholisch?' not used: uncertain
+ndb,13022054X,Q55126977,Leopold Trautmann,occupation 'Landwirtschaftslehrer' not mapped
+ndb,130223735,Q94791621,Kaspar Lang,"religion: item has a different value, left alone"
+bpn,76383536,Q1362671,Johannes Murmellius,date of death: the item has 1517-10-02 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,130227676,Q26964309,Alois Fürst von und zu Liechtenstein,religion 'katholisch?' not used: uncertain
+bpn,76394835,Q21289681,Pieter Jan Guise,place of birth 'Utrecht' not matched to one place item
+bpn,76394835,Q21289681,Pieter Jan Guise,"date of death: item has a different value, left alone"
+lex,Wilhelm_Homberg,Q71619,Wilhelm Homberg,date of birth 8.1.1652 not used: calendar before 1700 unclear
+ndb,130234737,Q18220008,Karl Lustig-Prean von Preanfeld,place of birth 'Prachatitz (Böhmerwald)' not matched to one place item
+bpn,76402411,Q105824690,Adriaen Jansz. van Witvelt,date of death 1638-09-20 not used: calendar unclear before 1701 there
+ndb,130234958,Q86285,Heinrich Ritter von Zeißberg,religion 'katholisch?' not used: uncertain
+ndb,130235547,Q347485,Martin Dobrizhoffer,occupation 'Jesuitenmissionar' not mapped
+ndb,130235547,Q347485,Martin Dobrizhoffer,"religion: item has a different value, left alone"
+ndb,130237868,Q76618,Arthur Eichengrün,place of death 'Bad Wiessee (Oberbayern). (freireligiös)' not matched to one place item
+ndb,130237868,Q76618,Arthur Eichengrün,religion 'andere' not used: not mapped
+ndb,130237868,Q76618,Arthur Eichengrün,occupation 'pharmazeutischer Chemiker' not mapped
+ndb,130237868,Q76618,Arthur Eichengrün,occupation 'chemischer Technologe' not mapped
+ndb,130237868,Q76618,Arthur Eichengrün,occupation 'Photochemiker' not mapped
+ndb,130237868,Q76618,Arthur Eichengrün,occupation 'Kunststoffpionier' not mapped
+ndb,13023804X,Q5236169,David Köler,religion 'evangelisch?' not used: uncertain
+ndb,13023804X,Q5236169,David Köler,"the entry's life years do not fit the item's (death 1567 in the entry, 1565 on the item): the identifier is probably on another person's item; nothing added"
+ndb,130246719,Q55127717,Anton Kühnelt,occupation 'Generaldirektor der österreichischen Nordbahn' not mapped
+lex,Wilhelm_Leibl,Q704661,Wilhelm Leibl,"date of birth: item has a different value, left alone"
+lex,Wilhelm_Leibl,Q704661,Wilhelm Leibl,"date of death: item has a different value, left alone"
+ndb,130248789,Q1337096,Emil,occupation 'Prinz von Hessen und bei Rhein' not mapped
+ndb,130248789,Q1337096,Emil,"date of death: item has a different value, left alone"
+ndb,13024905X,Q63000,Ferdinand,religion 'lutherisch?' not used: uncertain
+ndb,13024905X,Q63000,Ferdinand,occupation 'Herzog von Sachsen-Coburg und Gotha' not mapped
+ndb,13024905X,Q63000,Ferdinand,occupation 'österreichischer General der Kavon' not mapped
+ndb,13024905X,Q63000,Ferdinand,occupation 'Begründer der Linie Coburg-Kohary' not mapped
+bpn,76443739,Q6705882,Jacob Jongbloed,place of death 'Utrecht' not matched to one place item
+ndb,130249424,Q454473,Friedrich II.,place of death 'Weißenstein bei Kassel' not matched to one place item
+ndb,130249424,Q454473,Friedrich II.,religion 'mehrkonfessionell' not used: not mapped
+ndb,130249424,Q454473,Friedrich II.,occupation 'Landgraf von Hessen-Kassel' not mapped
+ndb,130252166,Q27861549,Wolfgang Lachner,date of birth 'um 1465 Neuburg/Donau' not used: not an exact date
+ndb,130252166,Q27861549,Wolfgang Lachner,place of birth 'Neuburg/Donau' not matched to one place item
+ndb,130252166,Q27861549,Wolfgang Lachner,"place of death: item has a different value, left alone"
+ndb,130252476,Q55126322,Johann Rehle,religion 'katholisch?' not used: uncertain
+bpn,76458614,Q2069984,Matthijs de Castelein,place of birth 'Pamele' not matched to one place item
+bpn,76458614,Q2069984,Matthijs de Castelein,place of death 'Pamele' not matched to one place item
+ndb,130252697,Q55125380,Anton Oehms,date of birth 'um 1735' not used: not an exact date
+lex,Wilhelm_Meyer-Lübke,Q124090,Wilhelm Meyer-Lübke,"place of birth 'Dübendorf (nær Zürich), Schweiz' not matched to one place item"
+ndb,130256080,Q97103,Heinrich von Kalden,date of birth 'um 1145' not used: not an exact date
+ndb,130256080,Q97103,Heinrich von Kalden,date of death 'nach 1214' not used: not an exact date
+ndb,130256080,Q97103,Heinrich von Kalden,occupation 'Reichshofmarschall' not mapped
+bpn,76470758,Q116047247,Mr. A.A. van Tets,place of birth 'dordrecht' not matched to one place item
+bpn,76470758,Q116047247,Mr. A.A. van Tets,place of death 'dordrecht' not matched to one place item
+ndb,130256811,Q111975,Ludwig,"date of death: the article's head gives 21.12.1804, the index 1864; not used"
+ndb,130256811,Q111975,Ludwig,occupation 'Erzherzog von Österreich' not mapped
+ndb,130256811,Q111975,Ludwig,occupation 'Generaldirektor der Artillerie' not mapped
+ndb,130256811,Q111975,Ludwig,occupation 'Chef der Staatskonferenz Kaiser Ferdinands' not mapped
+ndb,130256811,Q111975,Ludwig,"place of birth: item has a different value, left alone"
+ndb,130256811,Q111975,Ludwig,"religion: item has a different value, left alone"
+lex,Wilhelm_Müller,Q57879,Wilhelm Müller,place of birth 'Dessau' not matched to one place item
+lex,Wilhelm_Müller,Q57879,Wilhelm Müller,place of death 'Dessau' not matched to one place item
+ndb,130257397,Q702090,Wilhelm,occupation 'Erzherzog von Österreich' not mapped
+ndb,130257397,Q702090,Wilhelm,occupation 'Hoch- und Deutschmeister' not mapped
+ndb,130257397,Q702090,Wilhelm,occupation 'Generalinspekteur der Artillerie' not mapped
+ndb,130257397,Q702090,Wilhelm,"religion: item has a different value, left alone"
+bpn,76476030,Q3004142,Jacobus Gerhardus van Niftrik,place of birth 'Ooij' not matched to one place item
+ndb,130261084,Q78549,Maximilian Joseph,place of death 'Ebenzweier (Oberösterreich)' not matched to one place item
+ndb,130261084,Q78549,Maximilian Joseph,place of burial 'Friedhof von Altmünster (Oberösterreich)' not matched to one place item
+ndb,130261084,Q78549,Maximilian Joseph,occupation 'Hochmeister des Deutschen Ordens' not mapped
+ndb,130261084,Q78549,Maximilian Joseph,occupation 'Erzherzog von Österreich-Este' not mapped
+ndb,130261084,Q78549,Maximilian Joseph,"place of birth: item has a different value, left alone"
+ndb,130262617,Q98682,Carl Ludwig Frischen,occupation 'Telegraphen-' not mapped
+lex,Wilhelm_Pieck,Q65917,Wilhelm Pieck,place of birth 'Guben i Det Tyske Kejserrige (nu Gubin i Polen)' not matched to one place item
+lex,Wilhelm_Pieck,Q65917,Wilhelm Pieck,place of death 'Østberlin i DDR (nu Berlin i Tyskland)' not matched to one place item
+ndb,130266884,Q836646,Ladislaus von Bortkiewicz,place of birth 'Petersburg' not matched to one place item
+bpn,76497543,Q113678323,Hermanus Honing,place of death 'Batavia (hist. Indonesië)' not matched to one place item
+ndb,13027299X,Q117620,Eduard Locher-Freuler,"religion: item has a different value, left alone"
+lex,Wilhelm_Reich,Q84412,Wilhelm Reich,"place of birth 'Dobrzynica, Galizien (Østrig-Ungarn) (nu Dobrianychi, Ukraine)' not matched to one place item"
+lex,Wilhelm_Reich,Q84412,Wilhelm Reich,"place of death 'Lewisburg, Pennsylvania, USA' not matched to one place item"
+ndb,130274569,Q94787105,Friedrich Löhmann,date of birth 'vermutlich 1787 Wildschütz bei' not used: not an exact date
+ndb,130274569,Q94787105,Friedrich Löhmann,place of birth 'Wildschütz bei Zeitz (Provinz Sachsen)' not matched to one place item
+ndb,130274569,Q94787105,Friedrich Löhmann,occupation 'Wirtschaftsmathematiker' not mapped
+ndb,130295167,Q15436965,Gideon Bacher,place of death 'Neuburg/Donau' not matched to one place item
+ndb,130295167,Q15436965,Gideon Bacher,date of death 1619-10-20 not used: calendar unclear before 1700 there
+ndb,130296139,Q55847392,Augustin von Baumgartner,date of birth 'um 1531 München' not used: not an exact date
+ndb,130296139,Q55847392,Augustin von Baumgartner,date of death 1599-04-18 not used: calendar unclear before 1700 there
+ndb,130296163,Q55125252,Arnold Alexander Pagenstecher,religion 'evangelisch?' not used: uncertain
+bpn,76528738,Q120633940,Roelof Hendriks Graadt Jonckers,place of death 'Huisen' not matched to one place item
+ndb,130302171,Q322359,Heinrich,place of death 'Capo Colonne (Unteritalien)' not matched to one place item
+bpn,76539401,Q14101146,Pieter Jacob Andriessen,place of birth ''s Gravenhage' not matched to one place item
+ndb,130302287,Q1679094,Jakob Herbrot,date of birth 'circa 1493 Augsburg' not used: not an exact date
+ndb,130302287,Q1679094,Jakob Herbrot,place of death 'Neuburg/Donau' not matched to one place item
+ndb,130302287,Q1679094,Jakob Herbrot,religion 'mehrkonfessionell' not used: not mapped
+ndb,130302287,Q1679094,Jakob Herbrot,date of death: the item has 1564-04-21 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+bpn,76544427,Q16069015,Florimond Heuvelmans,place of birth 'Antwerpen' not matched to one place item
+bpn,76544427,Q16069015,Florimond Heuvelmans,"date of birth: item has a different value, left alone"
+ndb,130302414,Q1609862,Heribert,occupation 'Hymnendichter' not mapped
+ndb,130313858,Q94797479,Gottfried Böhm,place of birth 'Dorpat' not matched to one place item
+ndb,130313858,Q94797479,Gottfried Böhm,place of death 'Bad Kreuth (Oberbayern)' not matched to one place item
+bpn,76550209,Q22330655,Jean Gustave Schoup,place of birth 'Antwerpen' not matched to one place item
+ndb,130314854,Q108804,Nicolaus Listenius,date of death '16. Jahrhundert' not used: not an exact date
+ndb,130314854,Q108804,Nicolaus Listenius,religion 'evangelisch?' not used: uncertain
+bpn,76552502,Q21547450,Aarnoud Jan Westreenen van Leeuwenberg,place of birth 'Utrecht' not matched to one place item
+bpn,76552502,Q21547450,Aarnoud Jan Westreenen van Leeuwenberg,place of death 'Utrecht' not matched to one place item
+lex,Wilhelm_Steinitz,Q102648,Wilhelm Steinitz,"date of birth: item has a different value, left alone"
+ndb,130318256,Q94799640,Simon Baruch,date of birth 'um 1716 Oedheim bei' not used: not an exact date
+ndb,130318256,Q94799640,Simon Baruch,place of birth 'Oedheim bei Neckarsulm' not matched to one place item
+ndb,130318256,Q94799640,Simon Baruch,occupation 'Hoffaktor' not mapped
+bpn,76559290,Q708603,Erasmus Quellinus,place of death 'Antwerpen' not matched to one place item
+bpn,76559290,Q708603,Erasmus Quellinus,"date of birth: item has a different value, left alone"
+bpn,76559290,Q708603,Erasmus Quellinus,"place of birth: item has a different value, left alone"
+ndb,130324078,Q55847375,Johannes Appel,date of birth 'um 22.5.1645 Grünsfeld bei' not used: not an exact date
+ndb,130324078,Q55847375,Johannes Appel,place of birth 'Grünsfeld bei Tauberbischofsheim' not matched to one place item
+ndb,130324078,Q55847375,Johannes Appel,occupation 'Bartholomäer' not mapped
+ndb,130331481,Q101864,Joseph Anton Gall,place of birth 'Weilderstadt (Württemberg)' not matched to one place item
+ndb,130331481,Q101864,Joseph Anton Gall,place of death 'Linz/Donau' not matched to one place item
+bpn,76560940,Q136385456,Reynier Johannes Koppenol,place of birth 'Soerabaja (Ned. Indië)' not matched to one place item
+lex,Wilhelm_Troll,Q121525,Wilhelm Troll,"date of death: item has a different value, left alone"
+ndb,130334669,Q1511054,Gerd Anton Graf Rehnschild,religion 'evangelisch?' not used: uncertain
+ndb,130334995,Q55843106,Georg Kränzlein,place of death 'Frankfurt/Main – Höchst' not matched to one place item
+bpn,76561953,Q3099484,Wouter IV BERTHOUT,"the entry's life years do not fit the item's (death 1201 in the entry, 1220 on the item): the identifier is probably on another person's item; nothing added"
+ndb,13034236X,Q2263201,Sebastian Vogelsberger,occupation 'Kriegsoberst' not mapped
+ndb,130345210,Q1698462,Johannes Sturm,religion 'evangelisch?' not used: uncertain
+bpn,76564966,Q605799,Jakob Stella,date of death 1657-04-29 not used: calendar unclear before 1701 there
+ndb,130349763,Q2508503,Valten Voith,date of birth 'um 1487 / 88' not used: not an exact date
+ndb,130349763,Q2508503,Valten Voith,date of death 'nach 1558 Magdeburg. (lutherisch)' not used: not an exact date
+ndb,130352462,Q6719033,Anton Edler von Schmid,place of birth 'Zwettl (Niederösterreich)' not matched to one place item
+ndb,130353159,Q94796985,David Baumgartner,date of death: the item has 1567-04-18 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+bpn,76575763,Q3025440,Pieter Defesche,"place of death: item has a different value, left alone"
+ndb,13035743X,Q2486261,Wilhelm Panneels,date of birth 'um 1600' not used: not an exact date
+ndb,13035743X,Q2486261,Wilhelm Panneels,date of death '17. Jahrhundert' not used: not an exact date
+ndb,13035760X,Q1375792,Fridolin Rothermel,date of death '(Unfall) 6.10.1955 Sankt Dizier' not used: not an exact date
+ndb,13035760X,Q1375792,Fridolin Rothermel,place of birth 'Oberrohr (Allgäu)' not matched to one place item
+ndb,13035760X,Q1375792,Fridolin Rothermel,place of death 'Sankt Dizier (Frankreich)' not matched to one place item
+ndb,13035760X,Q1375792,Fridolin Rothermel,place of burial 'Ursberg-Bayersried' not matched to one place item
+ndb,13035760X,Q1375792,Fridolin Rothermel,religion '-' not used: not mapped
+ndb,13035760X,Q1375792,Fridolin Rothermel,occupation 'Agrarpolitiker' not mapped
+ndb,13035760X,Q1375792,Fridolin Rothermel,occupation 'Präsident des Bayerischen Bauernverbandes' not mapped
+lex,Wilhelm_af_Tyrus,Q311822,Wilhelm af Tyrus,"date of death: item has a different value, left alone"
+ndb,130367257,Q595741,Anton Woensam,date of birth 'um 1495' not used: not an exact date
+ndb,130367257,Q595741,Anton Woensam,date of death 'spätestens 1541' not used: not an exact date
+ndb,130367257,Q595741,Anton Woensam,place of birth 'wohl Worms' not matched to one place item
+bpn,76593078,Q65589234,George Frederik Willem Baehr,place of death ''s Gravenhage' not matched to one place item
+bpn,76593078,Q65589234,George Frederik Willem Baehr,"date of birth: item has a different value, left alone"
+ndb,130368725,Q709038,Hendrik Steenwijck,date of birth 'um 1550' not used: not an exact date
+ndb,130368725,Q709038,Hendrik Steenwijck,date of death 'nach 1604' not used: not an exact date
+ndb,130368725,Q709038,Hendrik Steenwijck,religion 'evangelisch?' not used: uncertain
+bpn,76599491,Q80678218,Cornelis Boy,date of birth 1611-01-11 not used: calendar unclear before 1701 there
+bpn,76599491,Q80678218,Cornelis Boy,date of death 1665-02-02 not used: calendar unclear before 1701 there
+ndb,130368768,Q2041204,Otto Ritter von Gruber,"place of birth 'Salzburg' matched Q694307, which lies 483 km from where the work places it; not used"
+ndb,130368768,Q2041204,Otto Ritter von Gruber,religion 'konfessionslos' not used: not mapped
+ndb,130368768,Q2041204,Otto Ritter von Gruber,occupation 'Bildmeßfachmann' not mapped
+ndb,130368792,Q596352,Peeter Neeffs,date of death 'um 1656' not used: not an exact date
+ndb,130368792,Q596352,Peeter Neeffs,occupation 'Architekturmaler' not mapped
+ndb,130368792,Q596352,Peeter Neeffs,"the entry's life years do not fit the item's (birth 1570 in the entry, 1568/1578 on the item): the identifier is probably on another person's item; nothing added"
+bpn,76606285,Q4817828,Leen Vleggeert,place of birth 'Gouderak (Z.H.)' not matched to one place item
+lex,Wilhelm_von_Kobell,Q878197,Wilhelm von Kobell,"date of death: item has a different value, left alone"
+ndb,130373958,Q97306,Ernst Schneppenhorst,date of death '(erschossen) 24.4.1945 Berlin. (konfessionslos)' not used: not an exact date
+ndb,130373958,Q97306,Ernst Schneppenhorst,religion 'konfessionslos' not used: not mapped
+ndb,130375381,Q1085131,Christoph Heinrich von Berger,religion 'evangelisch?' not used: uncertain
+ndb,13038030X,Q1689977,Joachim Bernhard Steinbrück,"religion: item has a different value, left alone"
+ndb,130384429,Q15429141,Johann Baptist Reinert,place of birth 'Oberdorf (Kanton Solothurn)' not matched to one place item
+ndb,130384429,Q15429141,Johann Baptist Reinert,place of death 'Solothurn' not matched to one place item
+ndb,130384429,Q15429141,Johann Baptist Reinert,"religion: item has a different value, left alone"
+ndb,130387975,Q1694779,Johann von Haugwitz,religion 'mehrkonfessionell' not used: not mapped
+ndb,130387975,Q1694779,Johann von Haugwitz,occupation 'letzter Bischof von Meißen' not mapped
+ndb,130387991,Q77986,Fritz Ullmann,religion '-' not used: not mapped
+bpn,76627951,Q21214749,Judy Kessenich,"place of death: item has a different value, left alone"
+ndb,130388254,Q3876454,Nicolaus van Aelst,date of death 'nach 1613' not used: not an exact date
+ndb,130388254,Q3876454,Nicolaus van Aelst,religion 'katholisch?' not used: uncertain
+ndb,130388254,Q3876454,Nicolaus van Aelst,occupation 'Kunstverleger' not mapped
+bpn,76633869,Q6148717,Jan Coulembier,date of death 1680-05-04 not used: calendar unclear before 1701 there
+lex,Willard_Frank_Libby,Q190486,Willard Frank Libby,"place of birth 'Grand Valley, Colorado, USA' not matched to one place item"
+lex,Willard_Frank_Libby,Q190486,Willard Frank Libby,"place of death 'Los Angeles, Californien, USA' not matched to one place item"
+bpn,76640445,Q117322732,Fritz Mayer,place of birth 'München-Gladbach (Duitschland)' not matched to one place item
+lex,Willard_Motley,Q2576637,Willard Motley,"date of birth: item has a different value, left alone"
+ndb,130390666,Q121005,Mangold von Berg,date of birth 'vor 1160/65' not used: not an exact date
+ndb,130390666,Q121005,Mangold von Berg,"date of death: item has a different value, left alone"
+lex,Willard_Van_Orman_Quine,Q214969,Willard Van Orman Quine,"place of birth 'Akron, Ohio, USA' not matched to one place item"
+ndb,130393533,Q123459,Karl Imhoff,occupation 'Wasserwirtschaftler' not mapped
+bpn,76670833,Q2007424,Robbert Hendrik Arntzenius,"date of birth: item has a different value, left alone"
+bpn,76670833,Q2007424,Robbert Hendrik Arntzenius,"date of death: item has a different value, left alone"
+ndb,130406139,Q50378280,Franz Weidmann,occupation 'St. Galler Stiftsbibliothekar' not mapped
+bpn,76678045,Q83286925,Frans Johannes Frederik van Hasselt,"place of birth 'Ternate, Nederlands-Indië' not matched to one place item"
+ndb,130410691,Q1463252,Friedrich Wilhelm Wagner,religion 'andere' not used: not mapped
+ndb,130410691,Q1463252,Friedrich Wilhelm Wagner,occupation 'Bundesverfassungsrichter' not mapped
+ndb,130417653,Q388619,Jakob van Oost,date of birth 'um 1600' not used: not an exact date
+ndb,130433039,Q55123876,Eucharius Cervicornus,date of death 'nach 1547' not used: not an exact date
+bpn,76700019,Q1682176,Jan RUBENS,date of birth: the item has 1530-03-13 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+lex,Willem_Einthoven,Q189488,Willem Einthoven,"place of birth 'Semarang, Java i det daværende Hollandsk Ostindien, nu Indonesien' not matched to one place item"
+ndb,130434647,Q94791808,Johannes Freysleben,date of death 'um 1550 Wilchenreuth bei' not used: not an exact date
+ndb,130434647,Q94791808,Johannes Freysleben,place of death 'Wilchenreuth bei Neustadt/Waldnaab' not matched to one place item
+ndb,130434647,Q94791808,Johannes Freysleben,religion 'mehrkonfessionell' not used: not mapped
+ndb,130434973,Q1596684,Johann Heinrich Beck,religion 'evangelisch?' not used: uncertain
+bpn,76707154,Q1416903,Heinrich von dem BIRNBAUM,"date of birth: item has a different value, left alone"
+ndb,130439983,Q1237823,Hendrik Martensz Zorg,date of birth 'vermutlich 1611' not used: not an exact date
+ndb,130439983,Q1237823,Hendrik Martensz Zorg,date of death '1669 oder 1670' not used: not an exact date
+ndb,130449903,Q1678992,Jakob Elsner,"religion: item has a different value, left alone"
+bpn,76714603,Q14851833,Jacoba Victoria Bartolotti van den Heuvel,date of baptism 1639-10-30 not used: calendar unclear before 1701 there
+ndb,130452696,Q55847395,Hans Wilhelm Behaim,occupation 'Schnitzer' not mapped
+ndb,130452696,Q55847395,Hans Wilhelm Behaim,occupation 'Kunstschreiner' not mapped
+ndb,130452696,Q55847395,Hans Wilhelm Behaim,date of death 1619-11-17 not used: calendar unclear before 1700 there
+ndb,130453676,Q1503529,Georg Alt,date of birth 'um 1450 (wohl Augsburg)' not used: not an exact date
+ndb,130453676,Q1503529,Georg Alt,place of birth '(wohl Augsburg)' not matched to one place item
+ndb,130453676,Q1503529,Georg Alt,occupation 'Losungsschreiber in Nürnberg' not mapped
+ndb,130453676,Q1503529,Georg Alt,date of death: the item has 1510-07-28 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+ndb,130461199,Q1446300,Franz Birckmann,place of birth 'Hinsbeck bei Venlo' not matched to one place item
+ndb,130461199,Q1446300,Franz Birckmann,occupation 'Kölner Buchdrucker' not mapped
+ndb,130461199,Q1446300,Franz Birckmann,"date of death: item has a different value, left alone"
+ndb,130466042,Q107698,Johann Aurifaber,place of birth 'Breslau' not matched to one place item
+ndb,130466042,Q107698,Johann Aurifaber,place of death 'Breslau' not matched to one place item
+ndb,130466042,Q107698,Johann Aurifaber,occupation 'Präsident des Samländischen Bistums' not mapped
+ndb,130466042,Q107698,Johann Aurifaber,"religion: item has a different value, left alone"
+bpn,76719560,Q2157811,Thérèse Marie Sophie Cornips,place of birth 'Amby' not matched to one place item
+ndb,13047486X,Q2086877,Philipp Jakob Baudrexel,date of birth 1627-05-02 not used: calendar unclear before 1700 there
+ndb,13047486X,Q2086877,Philipp Jakob Baudrexel,date of death 1691-03-23 not used: calendar unclear before 1700 there
+ndb,13047486X,Q2086877,Philipp Jakob Baudrexel,"place of death: item has a different value, left alone"
+ndb,130475025,Q1707413,Joseph Klug,place of death 'Wittenberg' not matched to one place item
+ndb,130475025,Q1707413,Joseph Klug,religion 'mehrkonfessionell' not used: not mapped
+lex,Willem_van_Aelst,Q553273,Willem van Aelst,date of birth 16.5.1627 not used: calendar before 1700 unclear
+lex,Willem_van_Aelst,Q553273,Willem van Aelst,date of death 22.5.1683 not used: calendar before 1700 unclear
+ndb,130475513,Q2656472,Augustin Schurff,date of birth '1494 oder 1495' not used: not an exact date
+ndb,130475513,Q2656472,Augustin Schurff,religion 'mehrkonfessionell' not used: not mapped
+bpn,76728150,Q1697685,Johannes Heijkamp,place of birth 'Utrecht' not matched to one place item
+bpn,76728150,Q1697685,Johannes Heijkamp,place of death 'Utrecht' not matched to one place item
+ndb,130481602,Q17126643,Werner Strothmann,occupation 'Syrologe' not mapped
+ndb,130481602,Q17126643,Werner Strothmann,"religion: item has a different value, left alone"
+ndb,130500909,Q55847945,Ignaz Müller,place of birth 'Feldsberg (Mähren)' not matched to one place item
+ndb,130500909,Q55847945,Ignaz Müller,occupation 'Augustinerchorherr' not mapped
+ndb,130500909,Q55847945,Ignaz Müller,occupation 'Beichtvater Maria Theresias' not mapped
+ndb,130506184,Q2543833,Walter Graf von Butler,place of death 'Schorndorf (Württemberg)' not matched to one place item
+ndb,130506184,Q2543833,Walter Graf von Butler,date of death 1634-12-25 not used: calendar unclear before 1700 there
+ndb,130506664,Q115219,Hans von und zu Loewenstein,occupation 'Bergbauverbandspolitiker' not mapped
+lex,Willi_Marxsen,Q2577295,Willi Marxsen,"place of death 'Münster, Westfalen' not matched to one place item"
+ndb,130508632,Q101277,Jacob Mayer,place of birth 'Dunningen bei Rottweil (Württemberg)' not matched to one place item
+ndb,130509264,Q1539557,Gottfried von Cappenberg,date of birth 'um 1096' not used: not an exact date
+ndb,130509264,Q1539557,Gottfried von Cappenberg,place of death 'Kloster Ilbenstadt bei Friedberg (Oberhessen)' not matched to one place item
+ndb,130509264,Q1539557,Gottfried von Cappenberg,occupation 'Prämonstratenser' not mapped
+ndb,130509264,Q1539557,Gottfried von Cappenberg,occupation 'Heiliger' not mapped
+ndb,130509264,Q1539557,Gottfried von Cappenberg,occupation 'Graf von Cappenberg' not mapped
+ndb,130509264,Q1539557,Gottfried von Cappenberg,date of death: the item has 1127-01-13 in the Gregorian calendar model and the entry the same digits in the Julian one; left alone: one of the two calendar models is wrong
+lex,Willi_Stoph,Q2610,Willi Stoph,"place of birth 'Schöneberg, Berlin' not matched to one place item"
+ndb,130510955,Q466780,Johann Valentin Meder,date of death 'Ende Juli 1719 Riga.' not used: not an exact date
+ndb,130510955,Q466780,Johann Valentin Meder,date of baptism 1649-05-03 not used: calendar unclear before 1700 there
+bpn,76736146,Q16738131,Willem Reuter,date of death 1681-09-26 not used: calendar unclear before 1701 there
+ndb,130511323,Q5550685,Gerhard Hoffmann,"place of birth: item has a different value, left alone"
+ndb,13051800X,Q1607278,Pauline Staegemann,place of birth 'Oderberg (Oderbruch)' not matched to one place item
+ndb,13051800X,Q1607278,Pauline Staegemann,religion '-' not used: not mapped
+bpn,76750037,Q3103917,Gerard Troost,place of birth ''s Hertogenbosch' not matched to one place item
+bpn,76750037,Q3103917,Gerard Troost,"date of birth: item has a different value, left alone"
+ndb,130523275,Q55842778,Adolf Frei,place of birth 'Weisslingen Kanton Zürich' not matched to one place item
+ndb,130523275,Q55842778,Adolf Frei,occupation 'Maschinenindustrieller' not mapped
+bpn,76755332,Q110083009,Jacob Elisa Doornik,"place of death 'New-Orleans, Verenigde Staten' not matched to one place item"
+ndb,130524301,Q3460795,Erwin Musger,place of birth 'Neumarktl (Krain)' not matched to one place item
+ndb,130524301,Q3460795,Erwin Musger,occupation 'Flugzeug- und Fahrzeugkonstrukteur' not mapped
+lex,William_Bateson,Q297302,William Bateson,"place of birth 'Whitby, Yorkshire' not matched to one place item"
+ndb,130530166,Q98130,Johann Hermann Hüffer,place of birth 'Münster (Westfalen)' not matched to one place item
+ndb,130530166,Q98130,Johann Hermann Hüffer,place of death 'Münster (Westfalen)' not matched to one place item
+ndb,130530166,Q98130,Johann Hermann Hüffer,religion 'katholisch?' not used: uncertain
+bpn,76769188,Q511289,Charles de Marguetel de Saint-Denis sr. de Saint-Evremond,"date of death: item has a different value, left alone"
+ndb,130531324,Q5753298,Hieronymus Andreae,date of death '7. oder 8.5.1556 Nürnberg.' not used: not an exact date
+ndb,130531324,Q5753298,Hieronymus Andreae,occupation 'Stempelschneider' not mapped
+ndb,130531324,Q5753298,Hieronymus Andreae,occupation 'Münzeisenschneider' not mapped
+ndb,130534889,Q55193179,Albert Jacob Kraut,religion 'lutherisch?' not used: uncertain
+ndb,130534889,Q55193179,Albert Jacob Kraut,occupation 'Obersyndikus in Lüneburg' not mapped
+ndb,130534994,Q702473,Friedrich III. der Strenge,occupation 'Markgraf von Meißen' not mapped
+ndb,130534994,Q702473,Friedrich III. der Strenge,occupation 'Landgraf von Thüringen' not mapped
+ndb,130535184,Q179421,Balthasar,occupation 'Landgraf von Thüringen' not mapped
+ndb,130540854,Q121884,Dietrich von Bülow,place of birth 'Herzogtum Mecklenburg' not matched to one place item
+ndb,130540854,Q121884,Dietrich von Bülow,place of death 'Burg Lebus bei Frankfurt/Oder' not matched to one place item
+ndb,130540854,Q121884,Dietrich von Bülow,"date of death: item and entry give the same day in the Julian and the Gregorian calendar, one of them without saying so; left alone"
+ndb,130540919,Q1733716,Karl Reichsgraf von Zeppelin,religion 'evangelisch?' not used: uncertain
+ndb,130540919,Q1733716,Karl Reichsgraf von Zeppelin,occupation 'württembergischer General-Feldzeugmeister und Minister' not mapped
+ndb,130543268,Q161615,Adam Gottlob Schirach,occupation 'Bienenzüchter' not mapped
+ndb,130543268,Q161615,Adam Gottlob Schirach,"religion: item has a different value, left alone"
+bpn,76784391,Q133042575,Zeger van Dort,date of birth 1590-08-18 not used: calendar unclear before 1701 there
+ndb,13054485X,Q1592210,Joachim von Ahlefeldt,place of death 'Buckhagen (Angeln)' not matched to one place item
+ndb,13054485X,Q1592210,Joachim von Ahlefeldt,occupation 'holstein-gottorfischer und dänischer Staatsmann' not mapped
+lex,William_Butler_Yeats,Q40213,William Butler Yeats,"place of birth 'Sandymount, County Dublin, Irland' not matched to one place item"
+ndb,130548677,Q466309,Samson Wertheimer,"place of death 'Wien' matched Q26397652, which lies 276 km from where the work places it; not used"
+ndb,130548677,Q466309,Samson Wertheimer,"place of burial 'Wien, Jüdischer Friedhof Rossau (Seegasse)' not matched to one place item"
+ndb,130548677,Q466309,Samson Wertheimer,occupation 'Hoffaktor' not mapped
+ndb,130548677,Q466309,Samson Wertheimer,date of birth 1658-01-17 not used: calendar unclear before 1700 there
+bpn,76818302,Q27306838,Johann Potheuck,date of baptism 1626-12-25 not used: calendar unclear before 1701 there
+lex,William_Byrd,Q208375,William Byrd,"date of birth: item has a different value, left alone"
+bpn,76827308,Q8003639,Willem van Ingen,place of birth 'Utrecht' not matched to one place item
+lex,William_C._Bullitt,Q734436,William C. Bullitt,"place of birth 'Philadelphia, Pennsylvania, USA' not matched to one place item"
+ndb,130552976,Q15117694,Karl Appold,religion 'evangelisch?' not used: uncertain
+lex,William_C._Campbell,Q21061212,William C. Campbell,"place of birth 'Ramilton, Irland' not matched to one place item"
+ndb,130553093,Q3048892,Ulrich der Ältere Apt,date of birth 'um 1460 Augsburg' not used: not an exact date
+ndb,130555789,Q94755359,Wolfgang Sommer,"date of death: item has a different value, left alone"
+bpn,76834820,Q6077456,Isaack van Ruysdael,place of birth 'Naarden' not matched to one place item
+ndb,130559164,Q55847397,Johann Michael Benger,place of birth 'Verberg bei Krefeld (heute Krefeld-Verberg)' not matched to one place item
+ndb,130559164,Q55847397,Johann Michael Benger,place of death 'Vilsbiburg (Bayern)' not matched to one place item
+ndb,130559164,Q55847397,Johann Michael Benger,occupation 'Redemptorist' not mapped
+ndb,130559164,Q55847397,Johann Michael Benger,occupation 'Pastoraltheologe' not mapped
