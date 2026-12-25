@@ -178599,3 +178599,503 @@ time,work,kind,entry,item,revid,changes
 2026-12-25T02:57:18Z,ndb,person,128785683,Q55127465,2587220270,source for date of birth; source for date of death
 2026-12-25T02:57:19Z,bpn,person,73603185,Q2481752,2587220280,source for place of death
 2026-12-25T02:57:20Z,lex,person,Valborg_Borchsenius,Q4940065,2587220300,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T02:58:30Z,ndb,person,128789395,Q55126106,2587221040,source for date of birth; source for date of death; religion; occupation
+2026-12-25T02:58:31Z,bpn,person,73603648,Q2943366,2587221053,place of birth; place of death
+2026-12-25T02:58:32Z,lex,person,Valdas_Adamkus,Q153167,2587221064,source for date of birth; source for place of birth
+2026-12-25T02:58:33Z,ndb,person,12879108X,Q1616190,2587221078,religion; source for occupation
+2026-12-25T02:58:33Z,bpn,person,73605280,Q29575412,,no change
+2026-12-25T02:58:34Z,lex,person,Valdemar_-_prins_af_Danmark,Q310533,2587221091,source for date of birth; source for date of death
+2026-12-25T02:58:35Z,ndb,person,128791225,Q2076075,2587221100,source for occupation
+2026-12-25T02:58:35Z,bpn,person,73605544,Q2206426,,no change
+2026-12-25T02:58:36Z,lex,person,Valdemar_3._Abelsen,Q551210,2587221109,source for date of birth; source for date of death
+2026-12-25T02:58:37Z,ndb,person,128791640,Q2149383,2587221118,source for date of birth; source for date of death; religion; source for occupation; occupation; father; child
+2026-12-25T02:58:38Z,bpn,person,73613413,Q19974848,2587221129,source for date of death; source for place of birth; source for place of death
+2026-12-25T02:58:39Z,lex,person,Valdemar_3._Eriksen,Q381082,2587221140,LEX ID Valdemar_3._Eriksen deprecated (now LEX Valdemar_3.); LEX ID Valdemar_3.; source for date of death
+2026-12-25T02:58:40Z,ndb,person,128794380,Q809310,2587221150,source for date of death; source for occupation
+2026-12-25T02:58:41Z,bpn,person,73627425,Q3275655,2587221158,place of death
+2026-12-25T02:58:42Z,lex,person,Valdemar_Ammundsen,Q5548987,2587221169,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T02:58:43Z,ndb,person,128796766,Q2575541,2587221180,source for religion
+2026-12-25T02:58:44Z,bpn,person,73629785,Q57151135,2587221190,place of birth; place of death
+2026-12-25T02:58:44Z,lex,person,Valdemar_Andersen,Q12340451,,no change
+2026-12-25T02:58:45Z,ndb,person,128799536,Q77423,2587221204,source for date of birth; source for date of death; source for place of death
+2026-12-25T02:58:46Z,bpn,person,73629966,Q59698573,2587221213,place of birth; source for place of death
+2026-12-25T02:58:47Z,lex,person,Valdemar_Bandolowski,Q7909368,2587221226,source for date of birth
+2026-12-25T02:58:48Z,ndb,person,128800720,Q47789177,2587221238,source for occupation
+2026-12-25T02:58:48Z,bpn,person,73630925,Q2473687,,no change
+2026-12-25T02:58:48Z,lex,person,Valdemar_Christian,Q391053,,no change
+2026-12-25T02:58:49Z,ndb,person,128808578,Q1853508,2587221248,source for date of birth; source for date of death; occupation; source for occupation; father
+2026-12-25T02:58:50Z,bpn,person,73632825,Q73412285,2587221259,source for place of birth; source for place of death
+2026-12-25T02:58:51Z,lex,person,Valdemar_Hansen,Q110222798,2587221271,source for date of birth; source for date of death
+2026-12-25T02:58:52Z,ndb,person,128811404,Q2476003,2587221282,occupation
+2026-12-25T02:58:53Z,bpn,person,73637249,Q110017397,2587221293,date of birth (more precise); date of death (more precise)
+2026-12-25T02:58:53Z,lex,person,Valdemar_Irminger,Q5824034,,no change
+2026-12-25T02:58:54Z,ndb,person,128811625,Q1613511,2587221302,source for date of death; occupation; father; source for child
+2026-12-25T02:58:55Z,bpn,person,73647438,Q23062442,2587221312,source for place of birth; source for place of death
+2026-12-25T02:58:56Z,lex,person,Valdemar_Knudsen,Q573277,2587221321,source for date of birth
+2026-12-25T02:58:57Z,ndb,person,128811668,Q13101479,2587221334,source for date of death; religion; occupation; father; child
+2026-12-25T02:58:58Z,bpn,person,73649861,Q21711384,2587221344,source for place of birth; source for place of death
+2026-12-25T02:58:59Z,lex,person,Valdemar_Mikkelsen,Q66311577,2587221355,source for date of birth
+2026-12-25T02:59:00Z,ndb,person,128813873,Q60391434,2587221364,place of birth; occupation; sibling
+2026-12-25T02:59:01Z,bpn,person,73660297,Q2296422,2587221378,place of death
+2026-12-25T02:59:02Z,lex,person,Valdemar_Møller,Q6001300,2587221388,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T02:59:03Z,ndb,person,128814985,Q23061895,2587221399,source for date of birth; source for date of death; place of death (more precise); place of burial; occupation; father
+2026-12-25T02:59:04Z,bpn,person,73663939,Q3261031,2587221409,source for date of birth; source for date of death
+2026-12-25T02:59:04Z,lex,person,Valdemar_Neiiendam,Q6004721,,no change
+2026-12-25T02:59:05Z,ndb,person,128816961,Q1350862,2587221420,source for date of birth; source for date of death; sibling; source for child
+2026-12-25T02:59:06Z,bpn,person,73668157,Q27268197,2587221430,source for place of birth; source for place of death
+2026-12-25T02:59:07Z,lex,person,Valdemar_Nordmann,Q110222799,2587221442,source for date of birth; source for date of death
+2026-12-25T02:59:08Z,ndb,person,128818182,Q16937745,2587221452,religion
+2026-12-25T02:59:09Z,bpn,person,73669525,Q93253147,2587221461,source for date of birth (existing reference completed); place of birth
+2026-12-25T02:59:10Z,lex,person,Valdemar_Poulsen,Q442681,2587221469,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T02:59:11Z,ndb,person,128818522,Q55123502,2587221483,source for date of birth; occupation
+2026-12-25T02:59:11Z,bpn,person,73673726,Q38286875,,no change
+2026-12-25T03:00:07Z,lex,person,Valdemar_Psilander,Q722230,2587222090,source for date of birth; source for date of death
+2026-12-25T03:00:08Z,ndb,person,12881893X,Q1294769,2587222103,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation; source for child; child
+2026-12-25T03:00:08Z,bpn,person,73675123,Q576258,,no change
+2026-12-25T03:00:09Z,lex,person,Valdemar_Rørdam,Q4994383,2587222112,source for date of birth; source for date of death
+2026-12-25T03:00:10Z,ndb,person,12881926X,Q1706870,2587222123,source for date of birth; source for place of death; religion; source for occupation
+2026-12-25T03:00:11Z,bpn,person,73675721,Q928195,2587222131,source for place of death
+2026-12-25T03:00:12Z,lex,person,Valdemar_Schiøler_Linck,Q4994527,2587222140,other names
+2026-12-25T03:00:13Z,ndb,person,128822228,Q96196,2587222151,source for date of birth; source for date of death; source for place of birth; religion; source for occupation
+2026-12-25T03:00:14Z,bpn,person,73678830,Q13575394,2587222160,source for date of birth; source for place of death
+2026-12-25T03:00:15Z,lex,person,Valdemar_Schmidt,Q12117475,2587222169,source for date of birth; source for date of death
+2026-12-25T03:00:16Z,ndb,person,128823666,Q78823,2587222180,source for date of birth; source for date of death; source for place of death; occupation; source for occupation
+2026-12-25T03:00:16Z,bpn,person,73680103,Q114065812,,no change
+2026-12-25T03:00:17Z,lex,person,Valdemar_Schønheyder_Møller,Q12340470,2587222190,source for date of birth; source for date of death
+2026-12-25T03:00:18Z,ndb,person,128823844,Q52149151,2587222199,date of baptism; source for place of death; religion; source for occupation; sibling
+2026-12-25T03:00:19Z,bpn,person,73684964,Q19756165,2587222208,place of burial
+2026-12-25T03:00:20Z,lex,person,Valdemar_Vedel,Q3434171,2587222222,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:00:21Z,ndb,person,128824026,Q55126721,2587222236,source for date of death; occupation
+2026-12-25T03:00:22Z,bpn,person,73685430,Q656776,2587222249,source for place of birth; place of burial
+2026-12-25T03:00:23Z,lex,person,Valdemar_den_Unge,Q481439,2587222262,source for date of birth
+2026-12-25T03:00:23Z,ndb,person,128827327,Q94831577,,no change
+2026-12-25T03:00:25Z,bpn,person,73709234,Q13571686,2587222276,source for place of birth; source for place of death
+2026-12-25T03:00:25Z,lex,person,Valdemar_Østerberg,Q113297067,,no change
+2026-12-25T03:00:25Z,ndb,person,128831146,Q1448439,2587222284,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; occupation; source for father; source for sibling; source for child
+2026-12-25T03:00:26Z,bpn,person,73714027,Q2738369,2587222296,source for place of death
+2026-12-25T03:00:27Z,lex,person,Valdis_Zatlers,Q182673,2587222310,source for date of birth
+2026-12-25T03:00:28Z,ndb,person,128831715,Q710747,2587222327,source for date of birth; source for date of death; source for place of death; occupation; father; source for child
+2026-12-25T03:00:29Z,bpn,person,73722781,Q20965943,2587222339,source for place of birth
+2026-12-25T03:00:29Z,lex,person,Valentin_Katajev,Q333873,,no change
+2026-12-25T03:00:30Z,ndb,person,128832827,Q55126312,2587222351,source for date of birth; source for date of death; religion
+2026-12-25T03:00:31Z,bpn,person,73724605,Q2384728,2587222363,source for place of birth; source for place of death
+2026-12-25T03:00:32Z,lex,person,Valentin_Rasputin,Q529309,2587222380,source for date of birth; source for date of death
+2026-12-25T03:00:33Z,ndb,person,128833165,Q1365727,2587222389,source for occupation
+2026-12-25T03:00:34Z,bpn,person,73727926,Q27096243,2587222397,source for place of birth; source for place of death
+2026-12-25T03:00:36Z,lex,person,Valentin_Serov,Q217128,2587222404,source for date of death
+2026-12-25T03:00:36Z,ndb,person,12884230X,Q28360045,2587222412,source for occupation
+2026-12-25T03:00:37Z,bpn,person,73728785,Q110082134,2587222420,source for place of death
+2026-12-25T03:00:38Z,lex,person,Valentin_Yves_Mudimbe,Q3056528,2587222430,source for date of birth; source for date of death
+2026-12-25T03:00:39Z,ndb,person,128842598,Q96673,2587222440,religion
+2026-12-25T03:00:39Z,bpn,person,73730478,Q2483554,,no change
+2026-12-25T03:00:41Z,lex,person,Valentina_Teresjkova,Q44371,2587222450,source for date of birth
+2026-12-25T03:00:41Z,ndb,person,12884678X,Q106596,2587222458,source for occupation; occupation
+2026-12-25T03:00:42Z,bpn,person,73739233,Q109997256,2587222468,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:00:42Z,lex,person,Valentinian_2.,Q46846,,no change
+2026-12-25T03:00:43Z,ndb,person,128847093,Q15446461,2587222478,source for place of death; religion; source for occupation
+2026-12-25T03:00:43Z,bpn,person,73748388,Q63003757,,no change
+2026-12-25T03:00:44Z,lex,person,Valentinian_3.,Q170026,2587222491,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:00:45Z,ndb,person,12884731X,Q1693652,2587222495,occupation; source for occupation
+2026-12-25T03:00:45Z,bpn,person,73751580,Q66311009,,no change
+2026-12-25T03:00:47Z,lex,person,Valentino,Q379664,2587222508,LEX ID Valentino deprecated (now LEX Valentino_Garavani); LEX ID Valentino_Garavani; other names; source for date of birth; source for date of death; source for place of death
+2026-12-25T03:00:47Z,ndb,person,12885068X,Q1174512,2587222516,source for date of birth; source for date of death; occupation; source for occupation
+2026-12-25T03:01:44Z,bpn,person,73751763,Q19576244,,no change
+2026-12-25T03:01:44Z,lex,person,Valentinos,Q309864,,no change
+2026-12-25T03:01:45Z,ndb,person,128850744,Q3470064,2587223078,source for occupation
+2026-12-25T03:01:46Z,bpn,person,73753145,Q13138300,2587223088,source for place of birth
+2026-12-25T03:01:47Z,lex,person,Valerij_Brjusov,Q316374,2587223096,other names
+2026-12-25T03:01:48Z,ndb,person,128852208,Q1079232,2587223107,source for date of birth; source for date of death; source for place of death; religion; sibling
+2026-12-25T03:01:49Z,bpn,person,73753512,Q94908223,2587223117,source for date of birth; source for date of death
+2026-12-25T03:01:49Z,lex,person,Valerij_Gergiev,Q165693,,no change
+2026-12-25T03:01:49Z,ndb,person,128854391,Q2627622,,no change
+2026-12-25T03:01:50Z,bpn,person,73755180,Q2152442,2587223129,source for place of birth; source for place of death
+2026-12-25T03:01:50Z,lex,person,Valerio_Adami,Q562139,,no change
+2026-12-25T03:01:51Z,ndb,person,128858745,Q139583,2587223138,source for date of birth; source for occupation
+2026-12-25T03:01:52Z,bpn,person,73760535,Q15956791,2587223149,source for place of birth; source for place of death
+2026-12-25T03:01:53Z,lex,person,Valfrid_Palmgren_Munch-Petersen,Q4971784,2587223161,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:01:54Z,ndb,person,128861290,Q55124174,2587223170,religion; occupation
+2026-12-25T03:01:54Z,bpn,person,73763422,Q28857891,,no change
+2026-12-25T03:01:55Z,lex,person,Vallabha,Q2343604,2587223181,source for date of birth; source for date of death
+2026-12-25T03:01:56Z,ndb,person,128862610,Q18222817,2587223189,source for date of death; source for occupation; occupation
+2026-12-25T03:01:57Z,bpn,person,73766889,Q2244513,2587223200,source for place of birth; source for place of death
+2026-12-25T03:01:58Z,lex,person,Valtýr_Guðmundsson,Q5775274,2587223209,source for date of birth; source for date of death
+2026-12-25T03:01:59Z,ndb,person,128862815,Q55123942,2587223220,source for date of birth; source for date of death; source for occupation
+2026-12-25T03:02:00Z,bpn,person,73771746,Q2616688,2587223226,place of death
+2026-12-25T03:02:01Z,lex,person,Van_Cliburn,Q366355,2587223237,source for date of birth; source for date of death
+2026-12-25T03:02:02Z,ndb,person,128863544,Q67160,2587223247,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father; sibling
+2026-12-25T03:02:02Z,bpn,person,73775413,Q108294789,,no change
+2026-12-25T03:02:03Z,lex,person,Van_Dyke_Parks,Q339031,2587223257,source for date of birth
+2026-12-25T03:02:04Z,ndb,person,128867779,Q28004827,2587223265,source for place of death; religion; source for occupation; occupation
+2026-12-25T03:02:04Z,bpn,person,73782723,Q20013534,,no change
+2026-12-25T03:02:05Z,lex,person,Van_Morrison,Q272203,2587223280,source for date of birth; source for place of birth
+2026-12-25T03:02:05Z,ndb,person,128868929,Q380704,,no change
+2026-12-25T03:02:06Z,bpn,person,73791115,Q55073064,2587223287,source for place of birth
+2026-12-25T03:02:07Z,lex,person,Vanessa_Bell,Q255294,2587223300,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:02:08Z,ndb,person,128872616,Q18600781,2587223308,source for date of birth; source for date of death; source for place of death; religion; occupation; child
+2026-12-25T03:02:09Z,bpn,person,73792962,Q2657355,2587223317,source for date of death; source for place of birth; source for place of death
+2026-12-25T03:02:09Z,lex,person,Vanessa_Redgrave,Q347879,,no change
+2026-12-25T03:02:10Z,ndb,person,128873248,Q6212340,2587223326,religion; source for occupation; occupation
+2026-12-25T03:02:10Z,bpn,person,73794086,Q110082123,,no change
+2026-12-25T03:02:11Z,lex,person,Vangelis,Q153172,2587223335,other names; source for date of birth; source for date of death
+2026-12-25T03:02:12Z,ndb,person,128873574,Q1698081,2587223343,source for date of birth; source for occupation; occupation
+2026-12-25T03:02:13Z,bpn,person,73794919,Q2460704,2587223352,source for place of birth; source for place of death
+2026-12-25T03:02:14Z,lex,person,Varlam_Sjalamov,Q220816,2587223363,other names; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:02:15Z,ndb,person,128874546,Q216689,2587223371,source for occupation
+2026-12-25T03:02:16Z,bpn,person,73796430,Q3017739,2587223381,source for place of death
+2026-12-25T03:02:17Z,lex,person,Varvara_Hasselbalch,Q15944294,2587223393,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:02:18Z,ndb,person,128874619,Q1037297,2587223401,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T03:02:19Z,bpn,person,73806398,Q16162501,2587223409,source for place of death
+2026-12-25T03:02:20Z,lex,person,Vasco_Pratolini,Q558295,2587223417,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:02:21Z,ndb,person,128874708,Q2038964,2587223428,source for place of birth; source for place of death; source for occupation; sibling; source for child
+2026-12-25T03:02:21Z,bpn,person,73808781,Q68668,,no change
+2026-12-25T03:02:22Z,lex,person,Vasco_da_Gama,Q7328,2587223440,source for date of birth
+2026-12-25T03:03:15Z,ndb,person,128884347,Q1382827,2587223989,source for date of death; source for place of birth; religion; source for occupation; father; sibling
+2026-12-25T03:03:16Z,bpn,person,73820861,Q2129563,2587223995,source for place of death
+2026-12-25T03:03:16Z,lex,person,Vasgen_1.,Q739349,,no change
+2026-12-25T03:03:17Z,ndb,person,128884479,Q1357627,2587224007,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; father; source for sibling
+2026-12-25T03:03:18Z,bpn,person,73823986,Q27670118,2587224017,source for place of death
+2026-12-25T03:03:18Z,lex,person,Vasile_Alecsandri,Q352004,,no change
+2026-12-25T03:03:19Z,ndb,person,128889268,Q1692339,2587224029,source for date of death; source for place of birth; source for place of death; religion; source for occupation
+2026-12-25T03:03:20Z,bpn,person,73824126,Q5217436,2587224035,source for place of death
+2026-12-25T03:03:21Z,lex,person,Vasilij_3.,Q49686,2587224049,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:03:22Z,ndb,person,12889010X,Q125071,2587224056,source for place of birth; source for place of death; source for occupation; child
+2026-12-25T03:03:23Z,bpn,person,73824536,Q57728534,2587224064,source for date of death
+2026-12-25T03:03:24Z,lex,person,Vasilij_Aksjonov,Q315185,2587224076,other names; source for date of birth; source for date of death
+2026-12-25T03:03:25Z,ndb,person,128890355,Q59711100,2587224087,source for date of birth; source for date of death; source for religion; source for occupation
+2026-12-25T03:03:26Z,bpn,person,73825095,Q113183910,2587224097,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:03:27Z,lex,person,Vasilij_Belov,Q26412,2587224110,source for date of birth; source for date of death
+2026-12-25T03:03:27Z,ndb,person,128894571,Q55131115,,no change
+2026-12-25T03:03:28Z,bpn,person,73829818,Q2698892,2587224119,source for place of birth; source for place of death
+2026-12-25T03:03:29Z,lex,person,Vasilij_Blokhin,Q83855,2587224129,other names; source for date of birth; source for date of death; source for place of death
+2026-12-25T03:03:30Z,ndb,person,128896124,Q16945502,2587224137,source for occupation; occupation
+2026-12-25T03:03:31Z,bpn,person,73835046,Q131705969,2587224148,place of birth; sex or gender
+2026-12-25T03:03:31Z,lex,person,Vasilij_Davydov,Q82944,,no change
+2026-12-25T03:03:32Z,ndb,person,128899573,Q43285374,2587224165,occupation
+2026-12-25T03:03:33Z,bpn,person,73835263,Q441255,2587224179,source for place of birth; source for place of death
+2026-12-25T03:03:34Z,lex,person,Vasilij_Grossman,Q313767,2587224198,other names; source for date of death; source for place of death
+2026-12-25T03:03:35Z,ndb,person,128911085,Q543132,2587224212,source for occupation
+2026-12-25T03:03:35Z,bpn,person,73836890,Q110082771,,no change
+2026-12-25T03:03:36Z,lex,person,Vasilij_Kljutjevskij,Q379584,2587224225,source for date of birth; source for date of death
+2026-12-25T03:03:37Z,ndb,person,128912006,Q98546,2587224241,religion; source for occupation
+2026-12-25T03:03:38Z,bpn,person,73845130,Q57151541,2587224253,source for date of birth; source for date of death; place of birth; place of death
+2026-12-25T03:03:39Z,lex,person,Vasilij_Konstantinovitj_Bljukher,Q48129,2587224271,source for date of birth; source for date of death
+2026-12-25T03:03:40Z,ndb,person,128912766,Q1631048,2587224281,source for date of death; source for place of death; source for occupation; father; sibling
+2026-12-25T03:03:41Z,bpn,person,73847216,Q1553394,2587224295,source for date of death; source for place of death
+2026-12-25T03:03:42Z,lex,person,Vasilij_Lukitj_Dolgorukij,Q957071,2587224307,source for date of birth; source for place of death
+2026-12-25T03:03:43Z,ndb,person,128916737,Q21544944,2587224318,date of death; religion
+2026-12-25T03:03:44Z,bpn,person,73855101,Q110318208,2587224330,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:03:44Z,lex,person,Vasilij_Perov,Q315237,,no change
+2026-12-25T03:03:45Z,ndb,person,128918268,Q6776130,2587224344,source for date of birth; source for date of death; source for place of death; source for religion; occupation; sibling
+2026-12-25T03:03:46Z,bpn,person,73857297,Q42911429,2587224354,source for date of death; place of birth; source for place of death
+2026-12-25T03:03:46Z,lex,person,Vasilij_Polenov,Q318393,,no change
+2026-12-25T03:03:47Z,ndb,person,12891954X,Q22019103,2587224363,source for date of birth; religion; source for occupation
+2026-12-25T03:03:47Z,bpn,person,73868039,Q726327,,no change
+2026-12-25T03:03:47Z,lex,person,Vasilij_Rozanov,Q719418,,no change
+2026-12-25T03:03:48Z,ndb,person,128928395,Q15445056,2587224376,religion; occupation
+2026-12-25T03:03:49Z,bpn,person,73869845,Q41272661,2587224389,source for place of birth; source for place of death
+2026-12-25T03:03:49Z,lex,person,Vasilij_Sjuksjin,Q316086,,no change
+2026-12-25T03:03:50Z,ndb,person,128928697,Q1617596,2587224401,source for religion; source for occupation
+2026-12-25T03:03:51Z,bpn,person,73874881,Q3527144,2587224411,date of death (more precise); source for place of birth; place of death
+2026-12-25T03:03:51Z,lex,person,Vasilij_Smyslov,Q104148,,no change
+2026-12-25T03:03:52Z,ndb,person,128935561,Q2433244,2587224422,source for occupation
+2026-12-25T03:03:52Z,bpn,person,73881836,Q553773,,no change
+2026-12-25T03:04:49Z,lex,person,Vasilij_Surikov,Q110228,2587224957,other names
+2026-12-25T03:04:50Z,ndb,person,128937270,Q1677488,2587224972,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation
+2026-12-25T03:04:51Z,bpn,person,73882201,Q124408769,2587224985,source for date of birth (existing reference completed); source for date of death (existing reference completed); place of birth; place of death
+2026-12-25T03:04:51Z,lex,person,Vasilij_Tatisjtjev,Q333232,,no change
+2026-12-25T03:04:52Z,ndb,person,128938757,Q94758317,2587225000,source for date of birth; source for date of death; religion; father; spouse
+2026-12-25T03:04:53Z,bpn,person,73890353,Q21466596,2587225016,source for place of birth; source for place of death
+2026-12-25T03:04:54Z,lex,person,Vasilij_Veresjtjagin,Q127017,2587225030,other names; source for date of birth; source for date of death
+2026-12-25T03:04:55Z,ndb,person,12893882X,Q55847430,2587225047,place of birth; place of death; religion; occupation
+2026-12-25T03:04:56Z,bpn,person,73896029,Q19832263,2587225057,source for place of birth; source for place of death
+2026-12-25T03:04:56Z,lex,person,Vasilij_Zjukovskij,Q157623,,no change
+2026-12-25T03:04:57Z,ndb,person,128941286,Q2040626,2587225065,place of burial; religion; source for occupation; occupation
+2026-12-25T03:04:58Z,bpn,person,73897925,Q76244467,2587225074,source for date of death
+2026-12-25T03:04:58Z,lex,person,Vasko_Popa,Q1264021,,no change
+2026-12-25T03:04:59Z,ndb,person,12894191X,Q1503917,2587225085,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; occupation; source for occupation
+2026-12-25T03:05:00Z,bpn,person,73906102,Q38121539,2587225097,source for date of baptism; source for place of death
+2026-12-25T03:05:01Z,lex,person,Vassilis_Vassilikos,Q1362809,2587225106,source for date of birth; source for place of birth
+2026-12-25T03:05:02Z,ndb,person,12895356X,Q15452502,2587225116,source for occupation
+2026-12-25T03:05:03Z,bpn,person,73911334,Q55976381,2587225125,source for place of birth; source for place of death
+2026-12-25T03:05:04Z,lex,person,Vaughan_Jones,Q369638,2587225134,source for date of birth; source for date of death
+2026-12-25T03:05:05Z,ndb,person,128954124,Q94806600,2587225142,religion
+2026-12-25T03:05:06Z,bpn,person,73912109,Q2186799,2587225152,source for place of birth; source for place of death
+2026-12-25T03:05:06Z,lex,person,Vegetius,Q4298,,no change
+2026-12-25T03:05:07Z,ndb,person,128955856,Q99622,2587225165,source for date of birth; source for date of death
+2026-12-25T03:05:08Z,bpn,person,73913658,Q7192793,2587225174,source for place of birth; source for place of death
+2026-12-25T03:05:09Z,lex,person,Veijo_Meri,Q543798,2587225188,source for date of birth; source for date of death; source for place of death
+2026-12-25T03:05:10Z,ndb,person,128958677,Q96842,2587225197,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father; child
+2026-12-25T03:05:11Z,bpn,person,73921813,Q52154025,2587225205,place of birth; place of death
+2026-12-25T03:05:11Z,lex,person,Veit_Dietrich,Q70919,,no change
+2026-12-25T03:05:12Z,ndb,person,128961708,Q15391860,2587225213,source for date of birth; source for date of death; source for place of birth; source for place of death; occupation; father
+2026-12-25T03:05:13Z,bpn,person,73923664,Q2464781,2587225223,source for place of birth
+2026-12-25T03:05:14Z,lex,person,Veit_Harlan,Q60525,2587225234,source for date of birth; source for date of death
+2026-12-25T03:05:15Z,ndb,person,128961899,Q3089797,2587225246,source for date of death; occupation
+2026-12-25T03:05:16Z,bpn,person,73926682,Q2245711,2587225255,source for date of birth; source for place of birth; source for place of death
+2026-12-25T03:05:17Z,lex,person,Veit_Stoss,Q163800,2587225267,source for place of death
+2026-12-25T03:05:18Z,ndb,person,128962127,Q1913374,2587225273,source for date of birth; source for date of death; source for place of death; religion; source for occupation; father
+2026-12-25T03:05:19Z,bpn,person,73929921,Q2368623,2587225284,place of birth; place of death
+2026-12-25T03:05:20Z,lex,person,Velimir_Khlebnikov,Q35733,2587225292,other names; source for date of death
+2026-12-25T03:05:21Z,ndb,person,128962143,Q312865,2587225300,source for date of birth; source for date of death; source for occupation
+2026-12-25T03:05:22Z,bpn,person,73929967,Q26925185,2587225309,source for place of birth
+2026-12-25T03:05:23Z,lex,person,Velupillai_Prabhakaran,Q204016,2587225320,source for date of birth; source for date of death
+2026-12-25T03:05:24Z,ndb,person,128962291,Q1657407,2587225330,date of baptism; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T03:05:24Z,bpn,person,73932544,Q4669279,,no change
+2026-12-25T03:05:24Z,lex,person,Venantius_Fortunatus,Q44934,,no change
+2026-12-25T03:05:25Z,ndb,person,128962518,Q1731984,2587225339,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation
+2026-12-25T03:05:26Z,bpn,person,73941627,Q55911417,2587225347,source for date of birth; source for place of birth
+2026-12-25T03:05:26Z,lex,person,Venedikt_Jerofejev,Q366503,,no change
+2026-12-25T03:05:27Z,ndb,person,128962658,Q2476887,2587225356,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T03:05:28Z,bpn,person,73942153,Q84228295,2587225362,source for date of birth; source for place of death
+2026-12-25T03:05:28Z,lex,person,Veniamin_Kaverin,Q467741,,no change
+2026-12-25T03:05:29Z,ndb,person,128963247,Q2017903,2587225372,source for date of birth; source for date of death; source for place of birth; source for occupation; source for father; source for mother
+2026-12-25T03:06:24Z,bpn,person,73945129,Q2452464,,no change
+2026-12-25T03:06:25Z,lex,person,Venus_Williams,Q11578,2587225946,source for date of birth
+2026-12-25T03:06:26Z,ndb,person,12896359X,Q63884,2587225957,source for date of death; religion; source for father
+2026-12-25T03:06:27Z,bpn,person,73947596,Q28064046,2587225967,source for date of birth; source for date of death
+2026-12-25T03:06:28Z,lex,person,Venustiano_Carranza,Q313122,2587225975,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:06:29Z,ndb,person,128964251,Q55847608,2587225987,date of birth (more precise); date of death (more precise); religion
+2026-12-25T03:06:30Z,bpn,person,73951033,Q41325754,2587225998,source for place of birth; source for place of death
+2026-12-25T03:06:31Z,lex,person,Vera_C._Rubin,Q234888,2587226010,source for date of birth
+2026-12-25T03:06:32Z,ndb,person,128964294,Q107068,2587226021,source for date of birth; source for date of death; source for place of death; religion; occupation
+2026-12-25T03:06:33Z,bpn,person,73956778,Q420055,2587226031,source for place of death
+2026-12-25T03:06:34Z,lex,person,Vera_Gebuhr,Q284923,2587226047,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:06:35Z,ndb,person,128964421,Q702209,2587226058,source for place of birth; religion
+2026-12-25T03:06:36Z,bpn,person,73962627,Q115838522,2587226066,source for date of birth
+2026-12-25T03:06:36Z,lex,person,Vera_Inber,Q256354,,no change
+2026-12-25T03:06:37Z,ndb,person,128964944,Q87297,2587226078,source for date of birth; source for date of death; source for place of birth; source for place of death; religion; source for occupation; father; sibling; spouse
+2026-12-25T03:06:38Z,bpn,person,73964660,Q2342220,2587226087,source for place of birth; source for place of death
+2026-12-25T03:06:39Z,lex,person,Vera_Lynn,Q229330,2587226104,source for date of birth; source for date of death
+2026-12-25T03:06:40Z,ndb,person,128965606,Q94867850,2587226114,date of birth (more precise); date of death (more precise); religion; child
+2026-12-25T03:06:41Z,bpn,person,73969744,Q3063533,2587226129,place of birth; place of death
+2026-12-25T03:06:41Z,lex,person,Vera_Mukhina,Q234601,,no change
+2026-12-25T03:06:42Z,ndb,person,128965770,Q1449279,2587226141,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; religion; source for occupation; occupation; mother; child
+2026-12-25T03:06:43Z,bpn,person,73972071,Q52154052,2587226151,source for place of birth; source for place of death
+2026-12-25T03:06:43Z,lex,person,Vera_Myhre,Q12340722,,no change
+2026-12-25T03:06:44Z,ndb,person,128967943,Q276526,2587226159,source for date of birth; source for date of death; religion; source for sibling
+2026-12-25T03:06:45Z,bpn,person,73975965,Q24754376,2587226173,source for place of birth; source for place of death
+2026-12-25T03:06:46Z,lex,person,Vera_Nilsson,Q4969725,2587226183,source for date of birth; source for date of death
+2026-12-25T03:06:47Z,ndb,person,128971800,Q62023962,2587226193,source for date of death; source for place of birth; source for place of death; father; sibling
+2026-12-25T03:06:48Z,bpn,person,73979715,Q4511991,2587226203,place of birth; place of death
+2026-12-25T03:06:49Z,lex,person,Vera_Skalts,Q12340721,2587226213,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:06:50Z,ndb,person,128973706,Q55123371,2587226224,religion
+2026-12-25T03:06:51Z,bpn,person,73988032,Q110941963,2587226232,place of birth
+2026-12-25T03:06:51Z,lex,person,Vera_Volkova,Q4123372,,no change
+2026-12-25T03:06:52Z,ndb,person,128974362,Q7484786,2587226240,religion; source for occupation; occupation
+2026-12-25T03:06:53Z,bpn,person,73991767,Q2728890,2587226254,source for place of birth
+2026-12-25T03:06:54Z,lex,person,Vera_Wang,Q230728,2587226262,source for date of birth
+2026-12-25T03:06:55Z,ndb,person,128974672,Q1360680,2587226274,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; source for father
+2026-12-25T03:06:56Z,bpn,person,73996600,Q13137807,2587226282,source for place of birth; place of death
+2026-12-25T03:06:57Z,lex,person,Vera_Zasulitj,Q234980,2587226296,source for date of birth; source for place of death
+2026-12-25T03:06:58Z,ndb,person,128975415,Q77319518,2587226307,source for sibling
+2026-12-25T03:06:59Z,bpn,person,73998357,Q16070095,2587226320,place of birth
+2026-12-25T03:07:00Z,lex,person,Vercingetorix,Q178953,2587226332,source for date of death
+2026-12-25T03:07:01Z,ndb,person,128976292,Q552883,2587226345,source for date of death; source for place of death; source for occupation; occupation
+2026-12-25T03:07:02Z,bpn,person,74002075,Q450383,2587226360,source for place of death
+2026-12-25T03:07:02Z,lex,person,Vere_Gordon_Childe,Q154655,,no change
+2026-12-25T03:07:03Z,ndb,person,128979968,Q2303634,2587226376,source for occupation
+2026-12-25T03:07:03Z,bpn,person,74003377,Q116694887,,no change
+2026-12-25T03:07:04Z,lex,person,Vergílio_Ferreira,Q643437,2587226389,other names; source for date of birth; source for date of death
+2026-12-25T03:07:05Z,ndb,person,128982470,Q110148,2587226403,source for date of death; source for religion; source for occupation
+2026-12-25T03:07:06Z,bpn,person,74007041,Q21553363,2587226415,source for place of birth; source for place of death
+2026-12-25T03:07:06Z,lex,person,Verner_Dahlerup,Q5615407,,no change
+2026-12-25T03:07:59Z,ndb,person,128982918,Q1692678,2587226946,source for religion; source for occupation
+2026-12-25T03:08:00Z,bpn,person,74007506,Q2189580,2587226955,source for place of birth; source for place of death
+2026-12-25T03:08:01Z,lex,person,Verner_Goldschmidt,Q12343815,2587226968,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:08:02Z,ndb,person,128983434,Q55193485,2587226980,source for date of death; religion; source for occupation; occupation
+2026-12-25T03:08:03Z,bpn,person,74013593,Q21531627,2587226994,source for place of death
+2026-12-25T03:08:03Z,lex,person,Verner_Nicolet,Q15944237,,no change
+2026-12-25T03:08:04Z,ndb,person,128983574,Q66516,2587227004,source for date of death; source for place of death; source for child; child
+2026-12-25T03:08:05Z,bpn,person,74014049,Q27868243,2587227019,place of birth; place of death
+2026-12-25T03:08:06Z,lex,person,Verner_Panton,Q510955,2587227036,source for date of birth; source for date of death
+2026-12-25T03:08:07Z,ndb,person,128984724,Q55123579,2587227048,source for date of death; source for occupation
+2026-12-25T03:08:08Z,bpn,person,74019429,Q19842197,2587227063,source for place of birth; source for place of death
+2026-12-25T03:08:09Z,lex,person,Verner_von_Heidenstam,Q129173,2587227079,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:08:10Z,ndb,person,128988991,Q1695279,2587227090,source for date of birth; source for date of death; source for place of death; source for religion; source for occupation; occupation; father; source for sibling; sibling
+2026-12-25T03:08:10Z,bpn,person,74027860,Q46434,,no change
+2026-12-25T03:08:11Z,lex,person,Verney_Lovett_Cameron,Q919145,2587227106,source for date of birth; source for date of death
+2026-12-25T03:08:12Z,ndb,person,128989017,Q1504347,2587227121,source for occupation
+2026-12-25T03:08:13Z,bpn,person,74029414,Q21553364,2587227134,place of birth; place of death
+2026-12-25T03:08:13Z,lex,person,Vernon_Hilton_Heywood,Q444382,,no change
+2026-12-25T03:08:14Z,ndb,person,128991089,Q55194192,2587227152,source for date of death; religion; occupation
+2026-12-25T03:08:15Z,bpn,person,74030391,Q74621888,2587227169,source for date of death; source for place of birth
+2026-12-25T03:08:16Z,lex,person,Vernon_L._Smith,Q295717,2587227179,source for date of birth
+2026-12-25T03:08:17Z,ndb,person,128991666,Q55123607,2587227198,source for date of birth; source for date of death; religion; occupation
+2026-12-25T03:08:18Z,bpn,person,74038927,Q109981413,2587227208,source for date of birth; source for place of birth
+2026-12-25T03:08:19Z,lex,person,Veronica_Gambara,Q437615,2587227218,source for date of death; source for place of death
+2026-12-25T03:08:20Z,ndb,person,128994371,Q55126704,2587227226,source for date of birth; source for occupation
+2026-12-25T03:08:21Z,bpn,person,74044965,Q4488649,2587227234,source for place of birth
+2026-12-25T03:08:22Z,lex,person,Veronica_Lake,Q84232,2587227244,other names; source for date of birth; source for date of death
+2026-12-25T03:08:23Z,ndb,person,12899620X,Q88978,2587227256,source for date of birth; source for date of death; source for occupation
+2026-12-25T03:08:23Z,bpn,person,74046307,Q699481,,no change
+2026-12-25T03:08:24Z,lex,person,Ves_Harper,Q12340742,2587227265,source for date of birth; source for date of death; source for place of death
+2026-12-25T03:08:25Z,ndb,person,129000736,Q103074,2587227276,source for occupation; sibling; child
+2026-12-25T03:08:26Z,bpn,person,74047192,Q2395328,2587227286,source for date of death; source for place of birth; source for place of death
+2026-12-25T03:08:27Z,lex,person,Vespasian,Q1419,2587227295,source for date of birth
+2026-12-25T03:08:28Z,ndb,person,129001295,Q7412264,2587227302,source for date of death; occupation
+2026-12-25T03:08:29Z,bpn,person,74048280,Q2393995,2587227315,source for place of birth
+2026-12-25T03:08:30Z,lex,person,Vesselina_Kasarova,Q441867,2587227323,other names; source for date of birth; source for place of birth
+2026-12-25T03:08:31Z,ndb,person,129003972,Q1372556,2587227330,source for date of birth; source for date of death; source for place of birth; source for place of death; source for occupation; father; source for child
+2026-12-25T03:08:32Z,bpn,person,74055973,Q131625093,2587227342,source for place of birth; source for place of death; sex or gender
+2026-12-25T03:08:33Z,lex,person,Vibeke_Alfelt,Q110721455,2587227351,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:08:34Z,ndb,person,129004421,Q109296127,2587227361,place of death; source for occupation; occupation; child
+2026-12-25T03:08:35Z,bpn,person,74059287,Q2160035,2587227371,source for date of death
+2026-12-25T03:08:36Z,lex,person,Vibeke_Ammundsen,Q62081536,2587227381,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:08:37Z,ndb,person,129004847,Q120942,2587227391,occupation
+2026-12-25T03:08:38Z,bpn,person,74059621,Q106799847,2587227402,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:08:39Z,lex,person,Vibeke_Bjelke,Q4939167,2587227412,source for date of birth
+2026-12-25T03:08:39Z,ndb,person,129005029,Q641734,,no change
+2026-12-25T03:08:40Z,bpn,person,74065418,Q544264,2587227421,source for date of birth; source for place of death
+2026-12-25T03:08:40Z,lex,person,Vibeke_Brix,Q56558163,,no change
+2026-12-25T03:08:41Z,ndb,person,129008419,Q55124338,2587227433,source for date of death; religion; source for occupation; occupation
+2026-12-25T03:08:42Z,bpn,person,74073593,Q13428987,2587227442,place of birth; place of death
+2026-12-25T03:09:36Z,lex,person,Vibeke_Gamst,Q131350431,2587227985,source for date of birth; place of birth
+2026-12-25T03:09:37Z,ndb,person,129009040,Q27825190,2587228003,source for occupation
+2026-12-25T03:09:38Z,bpn,person,74074281,Q107386304,2587228016,source for date of birth; source for date of death; source for place of death
+2026-12-25T03:09:39Z,lex,person,Vibeke_Grønfeldt,Q3719964,2587228032,source for date of birth
+2026-12-25T03:09:40Z,ndb,person,129016489,Q17325064,2587228044,source for place of death; religion
+2026-12-25T03:09:41Z,bpn,person,74076172,Q28942420,2587228051,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:09:42Z,lex,person,Vibeke_Klint,Q19590089,2587228062,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:09:43Z,ndb,person,129018953,Q1406105,2587228073,source for occupation
+2026-12-25T03:09:44Z,bpn,person,74077517,Q3840054,2587228082,source for place of death
+2026-12-25T03:09:44Z,lex,person,Vibeke_Mencke_Nielsen,Q12340870,,no change
+2026-12-25T03:09:45Z,ndb,person,129021962,Q1636271,2587228088,source for occupation
+2026-12-25T03:09:46Z,bpn,person,74085039,Q1601756,2587228098,source for place of birth
+2026-12-25T03:09:47Z,lex,person,Vibeke_Storm_Rasmussen,Q3374478,2587228108,source for date of birth
+2026-12-25T03:09:48Z,ndb,person,129023566,Q15406896,2587228117,source for date of birth; source for place of birth; source for place of death; source for occupation; occupation
+2026-12-25T03:09:49Z,bpn,person,74088517,Q2181121,2587228128,place of birth
+2026-12-25T03:09:50Z,lex,person,Vibeke_Tøjner,Q29024959,2587228138,source for date of birth
+2026-12-25T03:09:51Z,ndb,person,129025305,Q549426,2587228149,source for date of birth; source for occupation
+2026-12-25T03:09:52Z,bpn,person,74088579,Q133710533,2587228155,source for date of birth; source for date of death; sex or gender
+2026-12-25T03:09:53Z,lex,person,Vibeke_Vasbo,Q15627844,2587228162,source for date of birth
+2026-12-25T03:09:53Z,ndb,person,129027006,Q100441,,no change
+2026-12-25T03:09:55Z,bpn,person,74089516,Q55802715,2587228178,source for place of birth; source for place of death
+2026-12-25T03:09:55Z,lex,person,Vibeke_Windeløv,Q3556804,2587228185,source for date of birth
+2026-12-25T03:09:56Z,ndb,person,129029181,Q3017374,2587228196,source for religion; source for occupation; occupation
+2026-12-25T03:09:57Z,bpn,person,74091022,Q2251734,2587228206,place of birth; place of death
+2026-12-25T03:09:58Z,lex,person,Vibeke_Wrede,Q105359162,2587228218,source for date of birth
+2026-12-25T03:09:59Z,ndb,person,129029742,Q5283668,2587228231,occupation
+2026-12-25T03:10:00Z,bpn,person,74091547,Q51953091,2587228239,source for place of birth; source for place of death
+2026-12-25T03:10:01Z,lex,person,Vic_Carmen_Sonne,Q37491109,2587228246,source for date of birth; source for place of birth
+2026-12-25T03:10:02Z,ndb,person,129031275,Q1599170,2587228258,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; religion; source for occupation; occupation
+2026-12-25T03:10:03Z,bpn,person,74091660,Q52156922,2587228266,source for place of birth; source for place of death
+2026-12-25T03:10:05Z,lex,person,Vicente_Aleixandre,Q134644,2587228278,source for date of birth; source for date of death; source for place of death
+2026-12-25T03:10:05Z,ndb,person,129031925,Q29110342,2587228285,religion; source for occupation
+2026-12-25T03:10:06Z,bpn,person,74093901,Q2183929,2587228293,source for place of birth; source for place of death
+2026-12-25T03:10:08Z,lex,person,Vicente_Blasco_Ibáñez,Q219646,2587228305,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:10:08Z,ndb,person,129032050,Q94861096,2587228313,date of death (more precise); place of death; occupation; source for occupation
+2026-12-25T03:10:09Z,bpn,person,74098589,Q50189899,2587228325,source for place of birth; source for place of death
+2026-12-25T03:10:10Z,lex,person,Vicente_Carducho,Q369521,2587228332,other names; source for date of birth; source for date of death
+2026-12-25T03:10:11Z,ndb,person,129032077,Q55131036,2587228345,religion; occupation; source for occupation
+2026-12-25T03:10:12Z,bpn,person,74098631,Q3215378,2587228355,source for place of birth; source for place of death
+2026-12-25T03:10:14Z,lex,person,Vicente_Fox,Q190572,2587228363,source for date of birth; source for place of birth
+2026-12-25T03:10:14Z,ndb,person,129032182,Q20980246,2587228371,source for date of death; source for place of birth; source for place of death; religion; source for occupation; father; sibling
+2026-12-25T03:10:15Z,bpn,person,74102736,Q21244969,2587228386,source for place of death
+2026-12-25T03:10:15Z,lex,person,Vicente_Huidobro,Q117018,,no change
+2026-12-25T03:10:16Z,ndb,person,129032611,Q215960,2587228396,source for date of birth; source for date of death; source for place of death; religion; source for occupation
+2026-12-25T03:10:17Z,bpn,person,74112016,Q611232,2587228411,source for place of death
+2026-12-25T03:10:19Z,lex,person,Vicki_Baum,Q93444,2587228424,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:10:19Z,ndb,person,129032921,Q108155367,2587228434,place of death; religion; source for occupation
+2026-12-25T03:10:20Z,bpn,person,74115832,Q116051657,2587228446,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:10:21Z,lex,person,Vicki_Berlin,Q12340919,2587228459,source for date of birth
+2026-12-25T03:10:22Z,ndb,person,129033480,Q86049,2587228468,source for date of birth; source for religion; occupation; source for occupation
+2026-12-25T03:11:19Z,bpn,person,74116357,Q124156598,2587229001,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:11:20Z,lex,person,Victor_4.,Q241387,2587229013,other names; source for date of death
+2026-12-25T03:11:21Z,ndb,person,129033642,Q55124089,2587229020,source for date of birth; source for date of death; source for religion; source for occupation
+2026-12-25T03:11:21Z,bpn,person,74117338,Q51320809,,no change
+2026-12-25T03:11:22Z,lex,person,Victor_Adler,Q366845,2587229038,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:11:23Z,ndb,person,129033782,Q55125769,2587229045,source for date of birth; source for date of death; religion
+2026-12-25T03:11:24Z,bpn,person,74121404,Q20017538,2587229056,place of birth; place of death
+2026-12-25T03:11:25Z,lex,person,Victor_Ambros,Q983858,2587229065,other names; source for date of birth
+2026-12-25T03:11:26Z,ndb,person,129035882,Q1044631,2587229075,source for date of birth; source for date of death; source for occupation
+2026-12-25T03:11:27Z,bpn,person,74129749,Q52149344,2587229090,source for place of birth
+2026-12-25T03:11:28Z,lex,person,Victor_Andreasen,Q12340920,2587229103,source for date of birth; source for date of death
+2026-12-25T03:11:29Z,ndb,person,12903651X,Q1279489,2587229115,source for date of birth; source for date of death; religion; source for occupation
+2026-12-25T03:11:30Z,bpn,person,74133638,Q21545190,2587229124,place of burial
+2026-12-25T03:11:31Z,lex,person,Victor_Balaguer,Q713246,2587229134,source for date of birth; source for date of death
+2026-12-25T03:11:32Z,ndb,person,129037028,Q1582977,2587229146,source for date of birth; source for date of death; source for place of birth; source for place of death; place of burial; occupation
+2026-12-25T03:11:32Z,bpn,person,74134103,Q18516577,,no change
+2026-12-25T03:11:32Z,lex,person,Victor_Basch,Q573584,,no change
+2026-12-25T03:11:33Z,ndb,person,129037435,Q123985,2587229157,source for date of birth; source for date of death; religion; source for occupation; source for child
+2026-12-25T03:11:34Z,bpn,person,74146365,Q14514713,2587229166,source for place of birth; source for place of death
+2026-12-25T03:11:35Z,lex,person,Victor_Bendix,Q1251002,2587229175,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:11:36Z,ndb,person,129037702,Q99262,2587229186,source for date of birth; source for date of death; source for place of death; religion; source for occupation; occupation
+2026-12-25T03:11:37Z,bpn,person,74150614,Q19280624,2587229197,source for place of birth; source for place of death
+2026-12-25T03:11:38Z,lex,person,Victor_Borge,Q251417,2587229206,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:11:39Z,ndb,person,129037737,Q2174109,2587229217,source for place of birth; source for place of death; place of burial; religion; source for occupation
+2026-12-25T03:11:40Z,bpn,person,74152233,Q12013275,2587229225,source for place of birth; source for place of death
+2026-12-25T03:11:40Z,lex,person,Victor_Bourgeois,Q291159,,no change
+2026-12-25T03:11:41Z,ndb,person,129038563,Q55193537,2587229233,source for date of death; religion; source for occupation
+2026-12-25T03:11:42Z,bpn,person,74157925,Q76248103,2587229244,source for date of birth; source for place of birth; source for place of death
+2026-12-25T03:11:43Z,lex,person,Victor_Brauner,Q558060,2587229254,other names; source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:11:44Z,ndb,person,129039462,Q5162643,2587229269,source for date of death; religion; occupation; source for occupation
+2026-12-25T03:11:45Z,bpn,person,74160313,Q86735347,2587229276,source for place of birth
+2026-12-25T03:11:46Z,lex,person,Victor_Brockdorff,Q18207527,2587229288,source for date of birth; source for date of death; source for place of death
+2026-12-25T03:11:47Z,ndb,person,129040797,Q41780025,2587229298,source for date of birth; source for date of death; source for occupation; child
+2026-12-25T03:11:48Z,bpn,person,74162522,Q312215,2587229313,source for place of birth
+2026-12-25T03:11:48Z,lex,person,Victor_Burgin,Q450764,,no change
+2026-12-25T03:11:49Z,ndb,person,129040827,Q1875310,2587229325,source for date of death; place of burial; source for religion; occupation; father; sibling
+2026-12-25T03:11:50Z,bpn,person,74175714,Q24190321,2587229335,source for place of birth
+2026-12-25T03:11:51Z,lex,person,Victor_Christian_Madsen,Q5971500,2587229346,source for date of birth
+2026-12-25T03:11:52Z,ndb,person,129042242,Q3783164,2587229363,religion; source for occupation
+2026-12-25T03:11:53Z,bpn,person,74186451,Q16070017,2587229378,source for place of birth; source for place of death
+2026-12-25T03:11:53Z,lex,person,Victor_Considérant,Q2628355,,no change
+2026-12-25T03:11:54Z,ndb,person,129042463,Q21089470,2587229390,source for occupation
+2026-12-25T03:11:54Z,bpn,person,74187392,Q1636271,,no change
+2026-12-25T03:11:55Z,lex,person,Victor_Cornelins,Q15944238,2587229402,other names; source for date of birth; source for date of death; source for place of death
+2026-12-25T03:11:56Z,ndb,person,129042951,Q6272294,2587229420,source for date of birth; religion; source for occupation; occupation
+2026-12-25T03:11:57Z,bpn,person,74189989,Q968254,2587229431,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:11:58Z,lex,person,Victor_Cornelius,Q4994724,2587229441,other names; source for date of birth; source for date of death
+2026-12-25T03:11:59Z,ndb,person,129042978,Q324128,2587229449,source for date of birth; source for date of death; source for occupation
+2026-12-25T03:12:00Z,bpn,person,74192745,Q113374893,2587229460,place of birth; place of death; sex or gender
+2026-12-25T03:12:01Z,lex,person,Victor_Cousin,Q434346,2587229468,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:12:56Z,ndb,person,129043044,Q876719,2587229991,religion; source for occupation
+2026-12-25T03:12:56Z,bpn,person,74196850,Q12497730,,no change
+2026-12-25T03:12:57Z,lex,person,Victor_Duruy,Q583868,2587230004,source for date of death
+2026-12-25T03:12:57Z,ndb,person,12904363X,Q2287049,,no change
+2026-12-25T03:12:58Z,bpn,person,74200360,Q19755825,2587230018,place of burial
+2026-12-25T03:12:58Z,lex,person,Victor_Eisenmenger,Q114161,,no change
+2026-12-25T03:12:59Z,ndb,person,129044342,Q869616,2587230033,source for place of death; source for religion; source for occupation; sibling
+2026-12-25T03:13:00Z,bpn,person,74210315,Q21638872,2587230046,source for place of birth; source for place of death
+2026-12-25T03:13:02Z,lex,person,Victor_Emanuel_2.,Q168691,2587230063,source for date of birth; source for date of death
+2026-12-25T03:13:02Z,ndb,person,129047015,Q1696459,2587230074,source for date of birth; source for date of death; occupation
+2026-12-25T03:13:03Z,bpn,person,74210323,Q55682744,2587230082,source for place of birth; source for place of death
+2026-12-25T03:13:05Z,lex,person,Victor_Emanuel_3.,Q150642,2587230094,other names; source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:13:05Z,ndb,person,129052094,Q110089,2587230098,place of death; religion; source for occupation; spouse
+2026-12-25T03:13:06Z,bpn,person,74217402,Q19729684,2587230109,source for place of birth
+2026-12-25T03:13:07Z,lex,person,Victor_Feddersen,Q6962124,2587230120,source for date of birth; source for place of birth
+2026-12-25T03:13:08Z,ndb,person,129057959,Q37766308,2587230128,source for date of birth; source for date of death; source for place of death; religion; source for occupation; father; sibling
+2026-12-25T03:13:09Z,bpn,person,74221022,Q3532814,2587230137,source for place of birth; source for place of death
+2026-12-25T03:13:09Z,lex,person,Victor_Fleming,Q62503,,no change
+2026-12-25T03:13:10Z,ndb,person,129059072,Q18223621,2587230147,source for date of death; religion; occupation
+2026-12-25T03:13:11Z,bpn,person,74221880,Q97011190,2587230154,date of birth (more precise); date of death (more precise); source for place of birth; source for place of death
+2026-12-25T03:13:13Z,lex,person,Victor_Franz_(Francis)_Hess,Q78520,2587230167,source for date of birth; source for date of death
+2026-12-25T03:13:13Z,ndb,person,129059242,Q55131083,2587230174,religion; source for occupation
+2026-12-25T03:13:14Z,bpn,person,74236179,Q131463843,2587230185,source for date of birth
+2026-12-25T03:13:16Z,lex,person,Victor_François_de_Broglie,Q695929,2587230197,source for date of birth; source for date of death
+2026-12-25T03:13:16Z,ndb,person,129061115,Q105165,2587230206,source for date of birth; source for date of death; source for place of death; religion; source for occupation; father; source for spouse; child
+2026-12-25T03:13:16Z,bpn,person,74241271,Q63003169,,no change
+2026-12-25T03:13:17Z,lex,person,Victor_Froholdt,Q123349034,2587230218,source for date of birth
+2026-12-25T03:13:18Z,ndb,person,129064505,Q1098311,2587230229,source for date of death; source for place of death; religion
+2026-12-25T03:13:18Z,bpn,person,74241989,Q122890881,,no change
+2026-12-25T03:13:19Z,lex,person,Victor_Gram,Q5767592,2587230236,source for date of birth; source for date of death
+2026-12-25T03:13:20Z,ndb,person,129066265,Q828034,2587230251,religion; source for occupation
+2026-12-25T03:13:20Z,bpn,person,74245579,Q94768374,,no change
+2026-12-25T03:13:22Z,lex,person,Victor_Grignard,Q104582,2587230260,source for date of birth; source for date of death
+2026-12-25T03:13:22Z,ndb,person,129066524,Q643708,,no change
+2026-12-25T03:13:22Z,bpn,person,74248034,Q84594157,2587230267,source for date of birth; source for date of death; source for place of birth
+2026-12-25T03:13:23Z,lex,person,Victor_Gruen,Q78680,2587230278,other names; source for date of birth; source for date of death
+2026-12-25T03:13:24Z,ndb,person,129068225,Q1086231,2587230286,place of burial; occupation
+2026-12-25T03:13:25Z,bpn,person,74253639,Q76252452,2587230295,source for date of birth; place of birth; place of death
+2026-12-25T03:13:25Z,lex,person,Victor_Haagen-Müller,Q20895050,,no change
+2026-12-25T03:13:26Z,ndb,person,129069167,Q55131061,2587230306,source for date of birth; source for date of death
+2026-12-25T03:13:27Z,bpn,person,74259290,Q27075507,2587230314,source for date of death
+2026-12-25T03:13:28Z,lex,person,Victor_Haderup,Q2522377,2587230325,source for date of birth; source for date of death; source for place of birth; source for place of death
+2026-12-25T03:13:29Z,ndb,person,129069957,Q350894,2587230333,source for occupation
+2026-12-25T03:13:30Z,bpn,person,74261406,Q20977814,2587230344,source for place of birth; source for place of death
+2026-12-25T03:13:31Z,lex,person,Victor_Hansen,Q13512849,2587230354,source for date of birth; source for date of death
+2026-12-25T03:13:32Z,ndb,person,129070092,Q18333190,2587230364,source for date of death; source for occupation
+2026-12-25T03:13:33Z,bpn,person,74261569,Q27068003,2587230375,source for place of birth; source for place of death
+2026-12-25T03:13:33Z,lex,person,Victor_Hermansen,Q12340931,,no change
+2026-12-25T03:13:34Z,ndb,person,129070149,Q125556,2587230387,source for date of death; source for religion; source for occupation
+2026-12-25T03:13:35Z,bpn,person,74267968,Q73412355,2587230397,source for place of birth; source for place of death
